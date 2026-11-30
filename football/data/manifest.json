@@ -60,14 +60,14 @@
     "12": {
       "path": "2026/week-12.json",
       "status": "refreshed-open",
-      "researchVersion": "2026-11-28-week12-weekend-1",
-      "dataVersion": "2026-11-28-week12-weekend-1",
-      "resultsVersion": "2026-11-28-week12-early-finals"
+      "researchVersion": "2026-11-29-week12-sunday-1",
+      "dataVersion": "2026-11-29-week12-sunday-1",
+      "resultsVersion": "2026-11-29-week12-sunday-1-scores"
     }
   },
-  "lastSuccessfulPublication": "2026-11-28T07:58:52-05:00",
-  "notice": "Week 12: all 11 Sunday/Monday games researched; five early finals verified. Week remains open.",
-  "scoresCheckedAt": "2026-11-28T07:57:19-05:00",
-  "marketsCheckedAt": "2026-11-28T07:58:29-05:00",
-  "recordsCheckedAt": "2026-11-28T07:57:19-05:00"
+  "lastSuccessfulPublication": "2026-11-29T22:59:56-05:00",
+  "notice": "Week 12: 9 Sunday finals verified; 1 Sunday game live; Monday scheduled. Original picks preserved.",
+  "scoresCheckedAt": "2026-11-29T22:59:24-05:00",
+  "marketsCheckedAt": "2026-11-29T22:59:48-05:00",
+  "recordsCheckedAt": "2026-11-29T22:59:24-05:00"
 }
