@@ -84,41 +84,56 @@ const { chromium } = require('playwright');
     if (anyMoney) throw new Error(anyMoney + ' family rows print a figure');
   });
 
-  await step('members are hidden until the row is opened', async () => {
-    const kids = await pg.evaluate(() => document.querySelectorAll('.row.child').length);
-    if (kids) throw new Error(kids + ' member rows visible while every family is shut');
-  });
-
-  await step('opening one reveals exactly its members', async () => {
-    const f = fams[0];
-    const r = await pg.evaluate(fam => {
-      document.querySelector('.famrow[data-fam="' + fam + '"]').click();
-      return null;
-    }, f);
-    await pg.waitForTimeout(350);
+  await step('every member is visible without tapping anything', async () => {
+    /* Collapsed-by-default cost the owner items on a real shop: a family
+       looked like one line and the rest of the kinds sat behind a chevron
+       nobody thought to tap. Open is the default now, and this is the
+       assertion that keeps it that way. */
     const got = await pg.evaluate(() => document.querySelectorAll('.row.child').length);
-    const want = await pg.evaluate(fam =>
-      Object.values(S.items).filter(i => i.fam === fam && i.active).length, f);
-    if (got !== want) throw new Error(got + ' children for a family of ' + want);
-    console.log('      opened ' + f + ': ' + got + ' members');
+    const want = await pg.evaluate(() => {
+      const n = {};
+      Object.values(S.items).forEach(i => { if (i.fam && i.active) n[i.fam] = (n[i.fam] || 0) + 1; });
+      return Object.keys(n).reduce((s, f) => s + (n[f] >= 2 ? n[f] : 0), 0);
+    });
+    if (got !== want) throw new Error(got + ' member rows showing, ' + want + ' expected');
+    console.log('      ' + got + ' members visible on load, nothing hidden');
   });
 
-  await step('and closing it hides them again', async () => {
+  await step('the chevron collapses one, and only that one', async () => {
+    const f = fams[0];
+    const before = await pg.evaluate(() => document.querySelectorAll('.row.child').length);
+    const mine = await pg.evaluate(fam =>
+      Object.values(S.items).filter(i => i.fam === fam && i.active).length, f);
+    await pg.click('.famrow[data-fam="' + f + '"]');
+    await pg.waitForTimeout(350);
+    const after = await pg.evaluate(() => document.querySelectorAll('.row.child').length);
+    if (before - after !== mine)
+      throw new Error('collapsing ' + f + ' hid ' + (before - after) + ' rows, not ' + mine);
+    console.log('      collapsed ' + f + ': ' + before + ' -> ' + after);
+  });
+
+  await step('and the chevron opens it again', async () => {
     await pg.click('.famrow[data-fam="' + fams[0] + '"]');
     await pg.waitForTimeout(350);
     const kids = await pg.evaluate(() => document.querySelectorAll('.row.child').length);
-    if (kids) throw new Error(kids + ' still visible');
+    const want = await pg.evaluate(() => {
+      const n = {};
+      Object.values(S.items).forEach(i => { if (i.fam && i.active) n[i.fam] = (n[i.fam] || 0) + 1; });
+      return Object.keys(n).reduce((s, f) => s + (n[f] >= 2 ? n[f] : 0), 0);
+    });
+    if (kids !== want) throw new Error(kids + ' of ' + want + ' back');
   });
 
-  await step('open state is not written to the store', async () => {
+  await step('a collapse is not written to the store, and does not survive a reload', async () => {
     await pg.click('.famrow[data-fam="' + fams[0] + '"]');
     await pg.waitForTimeout(300);
-    const leaked = await pg.evaluate(() => JSON.stringify(S).indexOf('openFams') >= 0);
-    if (leaked) throw new Error('openFams reached S');
+    const leaked = await pg.evaluate(() =>
+      JSON.stringify(S).indexOf('shutFams') >= 0 || JSON.stringify(S).indexOf('openFams') >= 0);
+    if (leaked) throw new Error('the open/shut set reached S');
     await pg.reload(); await pg.waitForTimeout(1000);
     await pg.click('#tabs [data-go="cat"]'); await pg.waitForTimeout(400);
     const kids = await pg.evaluate(() => document.querySelectorAll('.row.child').length);
-    if (kids) throw new Error('a tap in the aisle survived a reload');
+    if (!kids) throw new Error('a tap in the aisle survived a reload and left the list collapsed');
   });
 
   console.log('--- it holds no money ---');
@@ -158,20 +173,24 @@ const { chromium } = require('playwright');
         Object.values(S.items).filter(i => i.fam === x && i.active).length >= 2);
       const one = Object.values(S.items).filter(i => i.fam === fam && i.active)[0];
       S.active.lines[one.id] = { state: 'need', q: 1, paid: null };
-      openFams = {};
+      shutFams[fam] = 1;        /* shut it, to prove the ticked one still shows */
       save(); render();
       return fam;
     });
     await pg.click('#tabs [data-go="trip"]');
     await pg.waitForTimeout(500);
+    /* Count only THIS family's children: the other thirteen are open by
+       default now, so a screen-wide count would be meaningless. */
     const r = await pg.evaluate(fam => ({
       row: !!document.querySelector('.famrow[data-fam="' + fam + '"]'),
       meta: (document.querySelector('.famrow[data-fam="' + fam + '"]') || {}).innerText || '',
-      children: document.querySelectorAll('.row.child').length
+      mine: [...document.querySelectorAll('.row.child')]
+              .filter(e => S.items[e.dataset.id] && S.items[e.dataset.id].fam === fam).length
     }), f);
     if (!r.row) throw new Error('no family row while planning');
     if (!/on the list/.test(r.meta)) throw new Error('shut family does not say what is ticked');
-    if (r.children !== 1) throw new Error(r.children + ' members shown; the ticked one should stay');
+    if (r.mine !== 1)
+      throw new Error(r.mine + ' of its members shown while shut; only the ticked one should stay');
     console.log('      ' + r.meta.replace(/\n/g, ' · '));
   });
 

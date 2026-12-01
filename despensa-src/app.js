@@ -1,5 +1,5 @@
 "use strict";
-var APP_VERSION = "4.27.1";
+var APP_VERSION = "4.28.0";
 var KEY = "despensa_v2";
 var LEGACY_KEY = "despensa_v1";
 
@@ -1335,8 +1335,8 @@ function viewTrip(){
       if(g.fam){
         var on=g.items.filter(function(x){ return t.lines[x.id]; }).length;
         html+=famRow(g.fam, g.items, on);
-        if(!openFams[g.fam] && !on) return;   /* anything ticked stays visible */
-        if(!openFams[g.fam]){
+        if(shutFams[g.fam] && !on) return;    /* anything ticked stays visible */
+        if(shutFams[g.fam]){
           g.items.filter(function(x){ return t.lines[x.id]; })
                  .forEach(function(it){ html+=tripRow(it, t.lines[it.id], planning, t.shop, true); });
           return;
@@ -1364,10 +1364,17 @@ function viewTrip(){
    a price history or a trip record, so a wrong family is a cosmetic
    annoyance rather than a number going quietly wrong.
 
-   Which items are open is deliberately NOT in S. It is how the screen looks
-   right now, not something about the household, and persisting it would mean
-   a tap in the aisle survives into next month for no reason. */
-var openFams = {};
+   Families open by default and the chevron collapses them, which is the
+   reverse of how this shipped. Collapsed-by-default cost the owner items on
+   a real shop: a family they had ticked something into looked like one line,
+   and the rest of the kinds were behind a chevron they did not think to tap.
+   A list you have to open to read is worse than a long list. So the shut set
+   is what gets tracked, and it starts empty.
+
+   Which families are shut is deliberately NOT in S. It is how the screen
+   looks right now, not something about the household, and persisting it
+   would carry a tap in the aisle into next month for no reason. */
+var shutFams = {};
 
 /* Rows in, rows and groups out. A family only forms when two or more of its
    members are actually on screen: one ticked egg is a row, not a group of
@@ -1390,7 +1397,7 @@ function groupRows(rows){
    same lie `p` told for weighed items, one level up. A count says what is
    inside; opening it says what each one costs. */
 function famRow(f, items, on){
-  var open = !!openFams[f];
+  var open = !shutFams[f];
   return '<div class="row famrow'+(open?" open":"")+'" data-fam="'+f+'">'
     +'<div class="namewrap"><div class="nm">'+esc(FAMS[f])+'</div>'
     +'<div class="meta">'+items.length+' kinds'
@@ -1484,7 +1491,7 @@ function viewCatalogue(){
     groupRows(rows).forEach(function(g){
       if(g.fam){
         html+=famRow(g.fam, g.items, 0);
-        if(!openFams[g.fam]) return;
+        if(shutFams[g.fam]) return;
       }
       (g.fam ? g.items : [g.solo]).forEach(function(it){
       var chart=(it.hist&&it.hist.length>1)
@@ -1843,7 +1850,7 @@ document.getElementById("main").addEventListener("click", function(e){
   if((el=e.target.closest("#addMore"))){ addMoreSheet(); return; }
   if((el=e.target.closest("[data-fam]"))){
     var f=el.dataset.fam;
-    if(openFams[f]) delete openFams[f]; else openFams[f]=1;
+    if(shutFams[f]) delete shutFams[f]; else shutFams[f]=1;
     render(); return;                     /* not saved: this is how the screen
                                              looks now, not a fact about the
                                              household */
