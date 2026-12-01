@@ -14,6 +14,14 @@ const { chromium } = require('playwright');
 const fs = require('fs');
 
 const PATCH = JSON.parse(fs.readFileSync('/home/claude/despensa/sync/latest.json', 'utf8'));
+/* The printed figures for every trip reconciled so far. This replaces a
+   hardcoded 14 Nov total, which did its job once and then went stale the
+   moment the next shop happened — and a literal that must be edited monthly
+   gets edited to match whatever the patch says, which is no check at all.
+   Keyed by trip id, so it also catches a patch overwriting the wrong trip:
+   the figures simply will not match. */
+const PAPER = JSON.parse(fs.readFileSync(
+  '/home/claude/despensa/despensa-test/receipts.json', 'utf8'));
 const CAT   = fs.readFileSync('/home/claude/despensa-src/catalogue.js', 'utf8');
 
 (async () => {
@@ -68,24 +76,37 @@ const CAT   = fs.readFileSync('/home/claude/despensa-src/catalogue.js', 'utf8');
   });
 
   await step('its lines tie to the receipt total, to the centavo', async () => {
-    const t = PATCH.trips[Object.keys(PATCH.trips)[0]];
+    const id = Object.keys(PATCH.trips)[0];
+    const t = PATCH.trips[id];
+    const paper = PAPER[id];
+    if (!paper)
+      throw new Error('trip ' + id + ' is not in receipts.json — record its ' +
+                      'printed figures there as part of the reconciliation, or ' +
+                      'this suite is checking the patch against itself');
     const sum = Math.round(t.lines.reduce((s, l) => s + l.lineMXN, 0) * 100) / 100;
     if (Math.abs(sum - t.receiptTotal) > 0.005)
       throw new Error('lines ' + sum.toFixed(2) + ' vs receipt ' + t.receiptTotal.toFixed(2));
-    if (Math.abs(t.receiptTotal - 4754.00) > 0.005)
-      throw new Error('receipt total is ' + t.receiptTotal + ', the 14 Nov paper says 4754.00');
+    if (Math.abs(t.receiptTotal - paper.total) > 0.005)
+      throw new Error('patch says ' + t.receiptTotal + ', the ' + paper.date +
+                      ' paper says ' + paper.total);
+    const pos = Math.round(t.lines.filter(l => l.lineMXN > 0)
+                  .reduce((s, l) => s + l.lineMXN, 0) * 100) / 100;
+    if (Math.abs(pos - paper.subtotal) > 0.005)
+      throw new Error('subtotal ' + pos.toFixed(2) + ', the paper says ' + paper.subtotal);
     if (t.offList !== 0) throw new Error('offList is ' + t.offList + ', a reconciled trip owes nothing');
     if (Math.abs(t.listed - t.receiptTotal) > 0.005) throw new Error('listed != receiptTotal');
-    console.log('      ' + t.lines.length + ' lines · MX$' + sum.toFixed(2) + ' · US$' + t.totalUSD);
+    console.log('      ' + paper.date + ': ' + t.lines.length + ' lines · MX$' +
+                sum.toFixed(2) + ' · US$' + t.totalUSD);
   });
 
   await step('a discount is its own line, never netted into an item', async () => {
     const t = PATCH.trips[Object.keys(PATCH.trips)[0]];
     const neg = t.lines.filter(l => l.lineMXN < 0);
     if (!neg.length) throw new Error('no discount lines at all');
+    const paper = PAPER[Object.keys(PATCH.trips)[0]];
     const sum = Math.round(-neg.reduce((s, l) => s + l.lineMXN, 0) * 100) / 100;
-    if (Math.abs(sum - 209.85) > 0.005)
-      throw new Error('discounts total ' + sum.toFixed(2) + ', the paper says 209.85');
+    if (Math.abs(sum - paper.discount) > 0.005)
+      throw new Error('discounts total ' + sum.toFixed(2) + ', the paper says ' + paper.discount);
     console.log('      ' + neg.length + ' discount lines, MX$' + sum.toFixed(2));
   });
 
@@ -115,7 +136,9 @@ const CAT   = fs.readFileSync('/home/claude/despensa-src/catalogue.js', 'utf8');
                spend: spendOf(S.trips.filter(t => t.id === id)[0]) };
     }, PATCH);
     if (r.hits !== 1) throw new Error('the trip appears ' + r.hits + ' times');
-    if (Math.abs(r.spend - 4754.00) > 0.005) throw new Error('spend reads ' + r.spend);
+    const want = PAPER[Object.keys(PATCH.trips)[0]].total;
+    if (Math.abs(r.spend - want) > 0.005)
+      throw new Error('spend reads ' + r.spend + ', paper says ' + want);
     console.log('      ' + r.before + ' trips -> ' + r.after + ', counted once at MX$' + r.spend.toFixed(2));
   });
 
