@@ -3755,6 +3755,36 @@
       "archivedAt": "2026-11-28T07:58:52.658486-05:00",
       "archiveMode": "prospective",
       "researchVersion": "2026-11-28-week12-weekend-1"
+    },
+    {
+      "id": "2026:13:single:kc-lar",
+      "kind": "single",
+      "title": "Los Angeles Rams",
+      "publishedAt": "2026-12-03T07:59:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Los Angeles Rams lean based on recent form, home field and Kansas City offensive-line absences; independent of market prices.",
+      "legs": [
+        {
+          "gameId": "kc-lar",
+          "team": "Los Angeles Rams",
+          "side": "YES",
+          "kickoff": "2026-12-03T20:15:00-05:00",
+          "record": "7-4-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC03KCLAR-LAR",
+        "capturedAt": "2026-12-03T07:59:37-05:00",
+        "price": 0.48,
+        "payout": 4.166666666666667,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-03T08:00:23.131822-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-03-week13-thursday-1"
     }
   ]
 }

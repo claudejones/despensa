@@ -63,11 +63,17 @@
       "researchVersion": "2026-11-29-week12-sunday-1",
       "dataVersion": "2026-11-29-week12-sunday-1",
       "resultsVersion": "2026-11-29-week12-sunday-1-scores"
+    },
+    "13": {
+      "path": "2026/week-13.json",
+      "status": "preliminary",
+      "researchVersion": "2026-12-03-week13-thursday-1",
+      "dataVersion": "2026-12-03-week13-thursday-1"
     }
   },
-  "lastSuccessfulPublication": "2026-11-29T22:59:56-05:00",
-  "notice": "Week 12: 9 Sunday finals verified; 1 Sunday game live; Monday scheduled. Original picks preserved.",
-  "scoresCheckedAt": "2026-11-29T22:59:24-05:00",
-  "marketsCheckedAt": "2026-11-29T22:59:48-05:00",
-  "recordsCheckedAt": "2026-11-29T22:59:24-05:00"
+  "lastSuccessfulPublication": "2026-12-03T08:00:23-05:00",
+  "notice": "Week 13: Thursday Chiefs–Rams researched; all 14 games prepared. Prior Week 12 closeout outstanding.",
+  "scoresCheckedAt": "2026-12-03T07:58:36-05:00",
+  "marketsCheckedAt": "2026-12-03T07:59:49-05:00",
+  "recordsCheckedAt": "2026-12-03T07:58:36-05:00"
 }
