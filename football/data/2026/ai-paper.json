@@ -3785,6 +3785,520 @@
       "archivedAt": "2026-12-03T08:00:23.131822-05:00",
       "archiveMode": "prospective",
       "researchVersion": "2026-12-03-week13-thursday-1"
+    },
+    {
+      "id": "2026:13:single:det-atl",
+      "kind": "single",
+      "title": "Detroit Lions",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Detroit Lions lean. Detroit won four of five; Atlanta lost four straight and lists Michael Penix Jr. questionable.",
+      "legs": [
+        {
+          "gameId": "det-atl",
+          "team": "Detroit Lions",
+          "side": "YES",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "record": "8-3-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC06DETATL-DET",
+        "capturedAt": "2026-12-05T08:01:37-05:00",
+        "price": 0.75,
+        "payout": 2.6666666666666665,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:single:jax-chi",
+      "kind": "single",
+      "title": "Chicago Bears",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Chicago Bears lean. Chicago won five straight and has home field; Jacksonville is missing Walker Little, Wyatt Milum and several receiving options.",
+      "legs": [
+        {
+          "gameId": "jax-chi",
+          "team": "Chicago Bears",
+          "side": "YES",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "record": "9-2-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC06JACCHI-CHI",
+        "capturedAt": "2026-12-05T08:01:37-05:00",
+        "price": 0.61,
+        "payout": 3.278688524590164,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:single:cin-cle",
+      "kind": "single",
+      "title": "Cincinnati Bengals",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Cincinnati Bengals lean. Cincinnati won four of five and averages 28.8 points; Cleveland lost three of five.",
+      "legs": [
+        {
+          "gameId": "cin-cle",
+          "team": "Cincinnati Bengals",
+          "side": "YES",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "record": "8-3-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC06CINCLE-CIN",
+        "capturedAt": "2026-12-05T08:01:37-05:00",
+        "price": 0.76,
+        "payout": 2.6315789473684212,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:single:wsh-ten",
+      "kind": "single",
+      "title": "Washington Commanders",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Washington Commanders lean. Washington won four of five; Tennessee lost five straight and is missing three offensive linemen.",
+      "legs": [
+        {
+          "gameId": "wsh-ten",
+          "team": "Washington Commanders",
+          "side": "YES",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "record": "5-5-1"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC06WASTEN-WAS",
+        "capturedAt": "2026-12-05T08:01:43-05:00",
+        "price": 0.66,
+        "payout": 3.0303030303030303,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:single:gb-no",
+      "kind": "single",
+      "title": "Green Bay Packers",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Green Bay Packers lean. New Orleans has Tyler Shough ruled out and lost four of five, giving Green Bay a tentative edge.",
+      "legs": [
+        {
+          "gameId": "gb-no",
+          "team": "Green Bay Packers",
+          "side": "YES",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "record": "6-5-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC06GBNO-GB",
+        "capturedAt": "2026-12-05T08:01:43-05:00",
+        "price": 0.73,
+        "payout": 2.73972602739726,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:single:sf-nyg",
+      "kind": "single",
+      "title": "San Francisco 49ers",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "San Francisco 49ers lean. San Francisco won four straight and averages 30.5 points per game.",
+      "legs": [
+        {
+          "gameId": "sf-nyg",
+          "team": "San Francisco 49ers",
+          "side": "YES",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "record": "10-1-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC06SFNYG-SF",
+        "capturedAt": "2026-12-05T08:01:43-05:00",
+        "price": 0.73,
+        "payout": 2.73972602739726,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:single:lac-tb",
+      "kind": "single",
+      "title": "Tampa Bay Buccaneers",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Tampa Bay Buccaneers lean. Home field and the Chargers' extensive absences favor Tampa Bay in a low-confidence matchup.",
+      "legs": [
+        {
+          "gameId": "lac-tb",
+          "team": "Tampa Bay Buccaneers",
+          "side": "YES",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "record": "3-8-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC06LACTB-TB",
+        "capturedAt": "2026-12-05T08:01:43-05:00",
+        "price": 0.73,
+        "payout": 2.73972602739726,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:single:mia-den",
+      "kind": "single",
+      "title": "Denver Broncos",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Denver Broncos lean. Denver won four of five; Miami lost five straight and averages 15.4 points.",
+      "legs": [
+        {
+          "gameId": "mia-den",
+          "team": "Denver Broncos",
+          "side": "YES",
+          "kickoff": "2026-12-06T16:05:00-05:00",
+          "record": "8-3-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC06MIADEN-DEN",
+        "capturedAt": "2026-12-05T08:01:46-05:00",
+        "price": 0.92,
+        "payout": 2.1739130434782608,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:single:phi-ari",
+      "kind": "single",
+      "title": "Philadelphia Eagles",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Philadelphia Eagles lean. Philadelphia won its last two; Arizona lost four straight and has Carson Beck ruled out.",
+      "legs": [
+        {
+          "gameId": "phi-ari",
+          "team": "Philadelphia Eagles",
+          "side": "YES",
+          "kickoff": "2026-12-06T16:05:00-05:00",
+          "record": "4-7-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC06PHIARI-PHI",
+        "capturedAt": "2026-12-05T08:01:46-05:00",
+        "price": 0.66,
+        "payout": 3.0303030303030303,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:single:car-min",
+      "kind": "single",
+      "title": "Minnesota Vikings",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Minnesota Vikings lean. Minnesota's home field and defense provide a narrow lean against Carolina's improving offense.",
+      "legs": [
+        {
+          "gameId": "car-min",
+          "team": "Minnesota Vikings",
+          "side": "YES",
+          "kickoff": "2026-12-06T16:25:00-05:00",
+          "record": "8-3-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC06CARMIN-MIN",
+        "capturedAt": "2026-12-05T08:01:46-05:00",
+        "price": 0.74,
+        "payout": 2.7027027027027026,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:single:buf-ne",
+      "kind": "single",
+      "title": "Buffalo Bills",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Buffalo Bills lean. Buffalo won five straight; New England has Drake Maye, Christian Barmore and Carlton Davis III ruled out.",
+      "legs": [
+        {
+          "gameId": "buf-ne",
+          "team": "Buffalo Bills",
+          "side": "YES",
+          "kickoff": "2026-12-06T16:25:00-05:00",
+          "record": "10-1-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC06BUFNE-BUF",
+        "capturedAt": "2026-12-05T08:01:46-05:00",
+        "price": 0.8,
+        "payout": 2.5,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:single:hou-pit",
+      "kind": "single",
+      "title": "Houston Texans",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Houston Texans lean. Houston won its last two and has a tentative passing-matchup edge through C.J. Stroud.",
+      "legs": [
+        {
+          "gameId": "hou-pit",
+          "team": "Houston Texans",
+          "side": "YES",
+          "kickoff": "2026-12-06T20:20:00-05:00",
+          "record": "5-6-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC06HOUPIT-HOU",
+        "capturedAt": "2026-12-05T08:01:49-05:00",
+        "price": 0.55,
+        "payout": 3.6363636363636362,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:single:dal-sea",
+      "kind": "single",
+      "title": "Seattle Seahawks",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Seattle Seahawks lean. Seattle's home field and defense provide a tentative edge against Dallas's vulnerable defense.",
+      "legs": [
+        {
+          "gameId": "dal-sea",
+          "team": "Seattle Seahawks",
+          "side": "YES",
+          "kickoff": "2026-12-07T20:15:00-05:00",
+          "record": "6-5-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC07DALSEA-SEA",
+        "capturedAt": "2026-12-05T08:01:49-05:00",
+        "price": 0.72,
+        "payout": 2.7777777777777777,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:combo:A2",
+      "kind": "combo",
+      "title": "Detroit and Denver",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "A",
+      "legs": [
+        {
+          "gameId": "det-atl",
+          "team": "Detroit Lions",
+          "side": "YES",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "record": "8-3-0"
+        },
+        {
+          "gameId": "mia-den",
+          "team": "Denver Broncos",
+          "side": "YES",
+          "kickoff": "2026-12-06T16:05:00-05:00",
+          "record": "8-3-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:combo:B1",
+      "kind": "combo",
+      "title": "Chicago and Washington",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "B",
+      "legs": [
+        {
+          "gameId": "jax-chi",
+          "team": "Chicago Bears",
+          "side": "YES",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "record": "9-2-0"
+        },
+        {
+          "gameId": "wsh-ten",
+          "team": "Washington Commanders",
+          "side": "YES",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "record": "5-5-1"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:combo:C1",
+      "kind": "combo",
+      "title": "Buffalo to Seattle",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "C",
+      "legs": [
+        {
+          "gameId": "buf-ne",
+          "team": "Buffalo Bills",
+          "side": "YES",
+          "kickoff": "2026-12-06T16:25:00-05:00",
+          "record": "10-1-0"
+        },
+        {
+          "gameId": "dal-sea",
+          "team": "Seattle Seahawks",
+          "side": "YES",
+          "kickoff": "2026-12-07T20:15:00-05:00",
+          "record": "6-5-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:13:combo:E1",
+      "kind": "combo",
+      "title": "Miami NO and Atlanta NO",
+      "publishedAt": "2026-12-05T08:01:33-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "E",
+      "legs": [
+        {
+          "gameId": "mia-den",
+          "team": "Miami Dolphins",
+          "side": "NO",
+          "kickoff": "2026-12-06T16:05:00-05:00",
+          "record": "1-10-0"
+        },
+        {
+          "gameId": "det-atl",
+          "team": "Atlanta Falcons",
+          "side": "NO",
+          "kickoff": "2026-12-06T13:00:00-05:00",
+          "record": "3-8-0"
+        }
+      ],
+      "season": 2026,
+      "week": 13,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2026-12-05T08:02:05.531577-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-05-week11-weekend-1"
     }
   ]
 }
