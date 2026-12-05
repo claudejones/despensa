@@ -66,14 +66,15 @@
     },
     "13": {
       "path": "2026/week-13.json",
-      "status": "preliminary",
-      "researchVersion": "2026-12-03-week13-thursday-1",
-      "dataVersion": "2026-12-03-week13-thursday-1"
+      "status": "refreshed-open",
+      "researchVersion": "2026-12-05-week11-weekend-1",
+      "dataVersion": "2026-12-05-week11-weekend-1",
+      "resultsVersion": "2026-12-05-week11-thursday-final"
     }
   },
-  "lastSuccessfulPublication": "2026-12-03T08:00:23-05:00",
-  "notice": "Week 13: Thursday Chiefs–Rams researched; all 14 games prepared. Prior Week 12 closeout outstanding.",
-  "scoresCheckedAt": "2026-12-03T07:58:36-05:00",
-  "marketsCheckedAt": "2026-12-03T07:59:49-05:00",
-  "recordsCheckedAt": "2026-12-03T07:58:36-05:00"
+  "lastSuccessfulPublication": "2026-12-05T08:02:05-05:00",
+  "notice": "Week 13: all 13 upcoming Sunday/Monday games researched; Thursday final verified. Week remains open.",
+  "scoresCheckedAt": "2026-12-05T08:00:34-05:00",
+  "marketsCheckedAt": "2026-12-05T08:01:49-05:00",
+  "recordsCheckedAt": "2026-12-05T08:00:34-05:00"
 }
