@@ -13,16 +13,17 @@
 const { chromium } = require('playwright');
 const fs = require('fs');
 
-const PATCH = JSON.parse(fs.readFileSync('/home/claude/despensa/sync/latest.json', 'utf8'));
+const PATCH = JSON.parse(fs.readFileSync(
+  require('path').resolve(__dirname, '..') + '/sync/latest.json', 'utf8'));
 /* The printed figures for every trip reconciled so far. This replaces a
    hardcoded 14 Nov total, which did its job once and then went stale the
    moment the next shop happened — and a literal that must be edited monthly
    gets edited to match whatever the patch says, which is no check at all.
    Keyed by trip id, so it also catches a patch overwriting the wrong trip:
    the figures simply will not match. */
-const PAPER = JSON.parse(fs.readFileSync(
-  '/home/claude/despensa/despensa-test/receipts.json', 'utf8'));
-const CAT   = fs.readFileSync('/home/claude/despensa-src/catalogue.js', 'utf8');
+const PAPER = JSON.parse(fs.readFileSync(__dirname + '/receipts.json', 'utf8'));
+const REPO  = require('path').resolve(__dirname, '..');
+const CAT   = fs.readFileSync(REPO + '/despensa-src/catalogue.js', 'utf8');
 
 (async () => {
   const b = await chromium.launch({});
@@ -102,8 +103,19 @@ const CAT   = fs.readFileSync('/home/claude/despensa-src/catalogue.js', 'utf8');
   await step('a discount is its own line, never netted into an item', async () => {
     const t = PATCH.trips[Object.keys(PATCH.trips)[0]];
     const neg = t.lines.filter(l => l.lineMXN < 0);
-    if (!neg.length) throw new Error('no discount lines at all');
     const paper = PAPER[Object.keys(PATCH.trips)[0]];
+    /* A shop with no promotion that day is ordinary. The ledger says whether
+       to expect one, so a clean receipt stops reading as a broken patch. */
+    if (!paper.discount) {
+      if (neg.length)
+        throw new Error(neg.length + ' discount lines, but the ' + paper.date +
+                        ' paper shows no promotion');
+      console.log('      no promotion on this receipt, and none invented');
+      return;
+    }
+    if (!neg.length)
+      throw new Error('the ' + paper.date + ' paper shows ' + paper.discount +
+                      ' off, and the patch carries no discount line');
     const sum = Math.round(-neg.reduce((s, l) => s + l.lineMXN, 0) * 100) / 100;
     if (Math.abs(sum - paper.discount) > 0.005)
       throw new Error('discounts total ' + sum.toFixed(2) + ', the paper says ' + paper.discount);
@@ -149,6 +161,64 @@ const CAT   = fs.readFileSync('/home/claude/despensa-src/catalogue.js', 'utf8');
       return { before, after: S.trips.length };
     }, PATCH);
     if (r.before !== r.after) throw new Error(r.before + ' -> ' + r.after + ' on a replay');
+  });
+
+  console.log('--- retiring a one-off entry ---');
+
+  /* Every reconciliation that turned an aisle-typed line into a proper
+     catalogue entry left the ad-hoc original on the phone. Eighteen of them
+     had piled up, one with no price at all, before a patch could remove any.
+     These assertions exist so that backlog cannot rebuild. */
+
+  await step('a retired id is never a catalogue entry', async () => {
+    const ids = PATCH.removeItems || [];
+    if (!ids.length) { console.log('      nothing retired in this patch'); return; }
+    const clash = await pg.evaluate(xs => xs.filter(i => S.items[i] && !S.items[i].custom), ids);
+    if (clash.length)
+      throw new Error('would retire catalogue entries the build owns: ' + clash.join(', '));
+    console.log('      ' + ids.length + ' named for retirement');
+  });
+
+  await step('applying it removes them, and leaves the catalogue alone', async () => {
+    const ids = PATCH.removeItems || [];
+    if (!ids.length) return;
+    const r = await pg.evaluate(p => {
+      /* plant one of each so the assertion holds whatever the phone has */
+      S.items['probe-custom-x1y2'] = { id: 'probe-custom-x1y2', es: 'Probe custom',
+        en: 'probe', cat: 'pantry', q: 1, p: 1, active: true, hist: [], custom: true };
+      const real = Object.keys(S.items).filter(i => !S.items[i].custom)[0];
+      const q = JSON.parse(JSON.stringify(p));
+      q.removeItems = (q.removeItems || []).concat(['probe-custom-x1y2', real]);
+      const before = Object.keys(S.items).length;
+      const plan = syncPlan(q);
+      syncApply(q, plan);
+      return { gone: !S.items['probe-custom-x1y2'], realKept: !!S.items[real],
+               real: real, refused: plan.refused, dropped: plan.dropped.length,
+               before: before, after: Object.keys(S.items).length };
+    }, PATCH);
+    if (!r.gone) throw new Error('the custom probe survived');
+    if (!r.realKept) throw new Error('it deleted the catalogue entry ' + r.real);
+    if (r.refused < 1) throw new Error('deleting a catalogue entry was not refused');
+    console.log('      ' + r.dropped + ' dropped, ' + r.refused +
+                ' refused · ' + r.before + ' items -> ' + r.after);
+  });
+
+  await step('a retired item takes no trip history with it', async () => {
+    /* A line carries its own es, cat and amount, so the money survives the
+       item that was once behind it. */
+    const bad = await pg.evaluate(() => {
+      const out = [];
+      S.trips.forEach(t => (t.lines || []).forEach(l => {
+        if (!l.es || l.lineMXN === undefined || l.lineMXN === null || !l.cat)
+          out.push(t.id + ' / ' + (l.id || '?'));
+      }));
+      return out;
+    });
+    if (bad.length) throw new Error(bad.length + ' lines lost their data, e.g. ' + bad[0]);
+    const spend = await pg.evaluate(() =>
+      Math.round(S.trips.reduce((s, t) => s + spendOf(t), 0) * 100) / 100);
+    if (!(spend > 0)) throw new Error('total spend collapsed to ' + spend);
+    console.log('      every line intact, MX$' + spend.toFixed(2) + ' across every trip');
   });
 
   console.log('--- nothing broken on the way through ---');

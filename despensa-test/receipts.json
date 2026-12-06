@@ -1,7 +1,33 @@
 {
   "_why": "Every reconciled trip's printed figures, kept so v426 can check the live sync patch against the paper rather than against a literal that goes stale the next time anyone shops. Add a row at the end of each reconciliation. Amounts are MXN exactly as the receipt prints them.",
-  "trip-1792941237088": { "date": "2026-10-25", "subtotal": 1624.51, "discount": 31.00,  "total": 1593.51 },
-  "trip-1793556758195": { "date": "2026-11-01", "subtotal": 3774.89, "discount": 206.50, "total": 3568.39 },
-  "trip-1794691081542": { "date": "2026-11-14", "subtotal": 4963.85, "discount": 209.85, "total": 4754.00 },
-  "trip-1795790532629": { "date": "2026-11-27", "subtotal": 3548.41, "discount": 262.50, "total": 3285.91 }
+  "trip-1792941237088": {
+    "date": "2026-10-25",
+    "subtotal": 1624.51,
+    "discount": 31.0,
+    "total": 1593.51
+  },
+  "trip-1793556758195": {
+    "date": "2026-11-01",
+    "subtotal": 3774.89,
+    "discount": 206.5,
+    "total": 3568.39
+  },
+  "trip-1794691081542": {
+    "date": "2026-11-14",
+    "subtotal": 4963.85,
+    "discount": 209.85,
+    "total": 4754.0
+  },
+  "trip-1795790532629": {
+    "date": "2026-11-27",
+    "subtotal": 3548.41,
+    "discount": 262.5,
+    "total": 3285.91
+  },
+  "trip-1796498163776": {
+    "date": "2026-12-06",
+    "subtotal": 2631.24,
+    "discount": 0.0,
+    "total": 2631.24
+  }
 }

@@ -1,18 +1,29 @@
 # Despensa tests
 
-`node <suite>.js` from this directory. Each exits non-zero on failure, so a
-runner judges by **exit code** — several suites print the word "fail"
-legitimately, and one's passing assertion is a deliberate `BUILD FAILED`. A
-grep-based runner once reported a clean sweep over real failures.
+**Run them from this directory**, in the repo:
 
-Nothing here hardcodes a browser path. Playwright is asked where its own
-Chromium is, because a hardcoded path is the same mistake as a hardcoded
-total: it passed for months, then a new container moved Chromium from
-`chromium-1194` to `-1243` and every suite died at once.
+    cd despensa-test && for f in *.js; do node "$f" || echo "FAIL $f"; done
 
-Nothing here hardcodes an item count, a price or a receipt figure either,
-with one deliberate exception: `v426` knows the 14 Nov receipt total, so that
-a sync patch which stops tying cannot reach a phone quietly.
+Judge by **exit code**, never by grepping output for "fail" — several suites
+print the word legitimately, and one's passing assertion is a deliberate
+`BUILD FAILED`. A grep-based runner once reported a clean sweep over real
+failures.
+
+Do not copy them somewhere else to run. `v426` spent three reconciliations
+validating the live build against a stale `/home/claude/despensa-src/`
+left over from before the sources moved into the repo. The two files agreed,
+so it never said anything — until a merge made them differ. Paths are
+`__dirname`-relative now, which only works in place.
+
+Nothing hardcodes a browser path: Playwright is asked where its own Chromium
+is, because a hardcoded path is the same mistake as a hardcoded total — it
+passed for months, then a new container moved Chromium and every suite died.
+
+Nothing hardcodes an item count, a price or a receipt total either. The
+printed figures live in `receipts.json`, one row per reconciled trip; `v426`
+checks the live patch against the row for its own trip id, so it also catches
+a patch overwriting the wrong trip, and fails loudly when a reconciliation
+forgets to record the paper.
 
 ## The suites
 
@@ -24,31 +35,22 @@ a sync patch which stops tying cannot reach a phone quietly.
 | `quicktrips.js` | real money everywhere, never a basket average or a duplicate |
 | `sheets.js` | the overlay contract — sticky title, close target, one picker at a time |
 | `v425.js` | price history records only what was observed |
-| `v426.js` | the catalogue and the sync patch, against the live build |
-| `v427.js` | variant families group the list and hold no money |
+| `v426.js` | the catalogue, the sync patch, and retiring an aisle-typed entry |
+| `v427.js` | variant families group the list, open by default, and hold no money |
 | `v428.js` | fixed chrome keeps off the content |
 
-The named files replace suites lost on 14 Nov. They are named for what they
-test rather than for the version they shipped in, because a version number
-stops meaning anything the moment the file it described is gone. New suites
-should follow that.
+Named for what they test rather than for a version, because a version number
+stops meaning anything the moment the file it described is gone.
 
 ## What is still uncovered
 
-Honest list, so nobody mistakes nine green suites for complete coverage:
+Honest list, so nine green suites are not mistaken for complete coverage:
 restock cadence and the three-purchase minimum, catalogue name resolution
 (longest-prefix and reverse match), tab navigation and the back behaviour,
-and the month-by-month chart's own rendering. Those were in the lost suites
-and have not been rewritten yet.
+and the month-by-month chart's own rendering.
 
 ## stale/
 
-These test an app that no longer exists — `restock` was removed, the back
-navigation changed, the fingerprint files moved. They are the only surviving
-copies of suites lost when a working container was reclaimed, and they are
-kept as a record of what was being checked, not as tests. **Do not run them
-against the repo**: one of them deleted `sync/latest.json` on the run that
-uncovered all this.
-
-Mine them for intent when rewriting the gaps above, then delete what you have
-replaced.
+These test an app that no longer exists. Kept as a record of what was being
+checked when a container reclaim took the originals. **Do not run them**: one
+deleted `sync/latest.json` on the run that uncovered all this.

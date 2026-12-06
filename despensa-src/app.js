@@ -1,5 +1,5 @@
 "use strict";
-var APP_VERSION = "4.29.0";
+var APP_VERSION = "4.30.0";
 var KEY = "despensa_v2";
 var LEGACY_KEY = "despensa_v1";
 
@@ -2907,7 +2907,7 @@ function syncCheck(manual){
    the sheet can say it and the apply step cannot surprise anyone. */
 function syncPlan(p){
   var mine={}; (S.trips||[]).forEach(function(t){ mine[t.id]=t; });
-  var fixed=[], added=[], removed=[], priced=[], refused=0;
+  var fixed=[], added=[], removed=[], priced=[], dropped=[], refused=0;
   Object.keys(p.trips||{}).forEach(function(id){
     if(String(id).indexOf("seed-")===0){ refused++; return; }
     (mine[id] ? fixed : added).push(id);
@@ -2921,8 +2921,19 @@ function syncPlan(p){
     if(!it || !u) return;
     if(typeof u.p==="number" && u.p!==it.p) priced.push({id:id, from:it.p, to:u.p});
   });
-  return {fixed:fixed, added:added, removed:removed, priced:priced, refused:refused,
-          total:fixed.length+added.length+removed.length+priced.length};
+  /* Retiring a one-off line typed in an aisle. Only an item marked custom
+     can go: the catalogue's own entries belong to the build, and deleting
+     one here would be undone by the next rebuild — a change that silently
+     reverses itself is worse than one that is refused. */
+  (p.removeItems||[]).forEach(function(id){
+    var it=S.items[id];
+    if(!it) return;
+    if(!it.custom){ refused++; return; }
+    dropped.push(id);
+  });
+  return {fixed:fixed, added:added, removed:removed, priced:priced, dropped:dropped,
+          refused:refused,
+          total:fixed.length+added.length+removed.length+priced.length+dropped.length};
 }
 
 function syncSheet(p, plan){
@@ -2931,6 +2942,7 @@ function syncSheet(p, plan){
   if(plan.added.length)   bits.push(plan.added.length+' trip'+(plan.added.length===1?"":"s")+' added');
   if(plan.removed.length) bits.push(plan.removed.length+' removed');
   if(plan.priced.length)  bits.push(plan.priced.length+' price'+(plan.priced.length===1?"":"s")+' updated');
+  if(plan.dropped.length) bits.push(plan.dropped.length+' one-off entr'+(plan.dropped.length===1?"y":"ies")+' retired');
   var moves=plan.priced.slice(0,6).map(function(x){
     var it=S.items[x.id];
     return '<div class="lrow"><div class="lhead"><span class="lname">'+esc(it.es)+'</span>'
@@ -2943,6 +2955,11 @@ function syncSheet(p, plan){
       +'receipts were ignored — those come from the build, not from here.':'')+'</p>'
     +(moves?'<div class="rcpt" style="padding:0;background:none;border:none">'+moves+'</div>':'')
     +(plan.priced.length>6?'<p class="hint">…and '+(plan.priced.length-6)+' more.</p>':'')
+    +(plan.dropped.length?'<p class="hint">Retiring: '
+      +esc(plan.dropped.map(function(id){ return S.items[id].es; }).join(", "))
+      +'. These were typed in an aisle and the shop\'s own name for them is in '
+      +'the catalogue now. Past trips keep their lines — a trip records what it '
+      +'bought, not a pointer to a list.</p>':'')
     +'<button class="mbtn primary" id="syYes">Apply it</button>'
     +'<button class="mbtn mid" id="syNo">Not now</button>');
   document.getElementById("syNo").onclick=function(){
@@ -2977,6 +2994,12 @@ function syncApply(p, plan){
     if(!it || !u) return;
     if(typeof u.p==="number" && isFinite(u.p)) it.p=u.p;
     if(Array.isArray(u.hist)) it.hist=u.hist.slice(-40);
+  });
+
+  /* A trip line carries its own es, en, cat and amount, so a retired item
+     takes no history with it. */
+  (p.removeItems||[]).forEach(function(id){
+    if(S.items[id] && S.items[id].custom) delete S.items[id];
   });
 
   repairTrips();
