@@ -67,14 +67,14 @@
     "13": {
       "path": "2026/week-13.json",
       "status": "refreshed-open",
-      "researchVersion": "2026-12-05-week11-weekend-1",
-      "dataVersion": "2026-12-05-week11-weekend-1",
-      "resultsVersion": "2026-12-05-week11-thursday-final"
+      "researchVersion": "2026-12-06-week13-sunday-1",
+      "dataVersion": "2026-12-06-week13-sunday-1",
+      "resultsVersion": "2026-12-06-week13-sunday-1-scores"
     }
   },
-  "lastSuccessfulPublication": "2026-12-05T08:02:05-05:00",
-  "notice": "Week 13: all 13 upcoming Sunday/Monday games researched; Thursday final verified. Week remains open.",
-  "scoresCheckedAt": "2026-12-05T08:00:34-05:00",
-  "marketsCheckedAt": "2026-12-05T08:01:49-05:00",
-  "recordsCheckedAt": "2026-12-05T08:00:34-05:00"
+  "lastSuccessfulPublication": "2026-12-06T23:02:14-05:00",
+  "notice": "Week 13: 11 Sunday finals verified; 1 Sunday game live; Monday scheduled. Original picks preserved.",
+  "scoresCheckedAt": "2026-12-06T23:01:54-05:00",
+  "marketsCheckedAt": "2026-12-06T23:02:07-05:00",
+  "recordsCheckedAt": "2026-12-06T23:01:54-05:00"
 }
