@@ -70,11 +70,17 @@
       "researchVersion": "2026-12-06-week13-sunday-1",
       "dataVersion": "2026-12-06-week13-sunday-1",
       "resultsVersion": "2026-12-06-week13-sunday-1-scores"
+    },
+    "14": {
+      "path": "2026/week-14.json",
+      "status": "preliminary",
+      "researchVersion": "2026-12-10-week14-thursday-1",
+      "dataVersion": "2026-12-10-week14-thursday-1"
     }
   },
-  "lastSuccessfulPublication": "2026-12-06T23:02:14-05:00",
-  "notice": "Week 13: 11 Sunday finals verified; 1 Sunday game live; Monday scheduled. Original picks preserved.",
-  "scoresCheckedAt": "2026-12-06T23:01:54-05:00",
-  "marketsCheckedAt": "2026-12-06T23:02:07-05:00",
-  "recordsCheckedAt": "2026-12-06T23:01:54-05:00"
+  "lastSuccessfulPublication": "2026-12-10T08:06:39-05:00",
+  "notice": "Week 14: Thursday pregame research and one qualitative AI lean; all 15 games scheduled. Remaining research preliminary. Week 13 closeout outstanding.",
+  "scoresCheckedAt": "2026-12-10T08:02:38-05:00",
+  "marketsCheckedAt": "2026-12-10T08:05:55-05:00",
+  "recordsCheckedAt": "2026-12-10T08:02:38-05:00"
 }
