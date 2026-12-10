@@ -4299,6 +4299,36 @@
       "archivedAt": "2026-12-05T08:02:05.531577-05:00",
       "archiveMode": "prospective",
       "researchVersion": "2026-12-05-week11-weekend-1"
+    },
+    {
+      "id": "2026:14:single:min-ne",
+      "kind": "single",
+      "title": "Minnesota Vikings",
+      "publishedAt": "2026-12-10T08:05:25-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Minnesota Vikings lean. The defensive profile and Cousins\u2013Jefferson production support a narrow road lean, tempered by missing defenders and New England\u2019s recent improvement.",
+      "legs": [
+        {
+          "gameId": "min-ne",
+          "team": "Minnesota Vikings",
+          "side": "YES",
+          "kickoff": "2026-12-10T20:15:00-05:00",
+          "record": "9-3-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC10MINNE-MIN",
+        "capturedAt": "2026-12-10T08:05:40-05:00",
+        "price": 0.68,
+        "payout": 2.941176470588235,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-10T08:06:39.848813-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-10-week14-thursday-1"
     }
   ]
 }
