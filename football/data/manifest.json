@@ -73,14 +73,15 @@
     },
     "14": {
       "path": "2026/week-14.json",
-      "status": "preliminary",
-      "researchVersion": "2026-12-10-week14-thursday-1",
-      "dataVersion": "2026-12-10-week14-thursday-1"
+      "status": "refreshed-open",
+      "researchVersion": "2026-12-12-week14-weekend-1",
+      "dataVersion": "2026-12-12-week14-weekend-1",
+      "resultsVersion": "2026-12-12-week14-thursday-final"
     }
   },
-  "lastSuccessfulPublication": "2026-12-10T08:06:39-05:00",
-  "notice": "Week 14: Thursday pregame research and one qualitative AI lean; all 15 games scheduled. Remaining research preliminary. Week 13 closeout outstanding.",
-  "scoresCheckedAt": "2026-12-10T08:02:38-05:00",
-  "marketsCheckedAt": "2026-12-10T08:05:55-05:00",
-  "recordsCheckedAt": "2026-12-10T08:02:38-05:00"
+  "lastSuccessfulPublication": "2026-12-12T08:06:31-05:00",
+  "notice": "Week 14: all 14 upcoming Sunday/Monday games researched; Thursday final verified. Week remains open.",
+  "scoresCheckedAt": "2026-12-12T08:04:33-05:00",
+  "marketsCheckedAt": "2026-12-12T08:06:16-05:00",
+  "recordsCheckedAt": "2026-12-12T08:04:33-05:00"
 }
