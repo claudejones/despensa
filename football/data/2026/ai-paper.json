@@ -4329,6 +4329,550 @@
       "archivedAt": "2026-12-10T08:06:39.848813-05:00",
       "archiveMode": "prospective",
       "researchVersion": "2026-12-10-week14-thursday-1"
+    },
+    {
+      "id": "2026:14:single:kc-cin",
+      "kind": "single",
+      "title": "Kansas City Chiefs",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Kansas City Chiefs lean. Kansas City allows 15.5 points per game and won four of five.",
+      "legs": [
+        {
+          "gameId": "kc-cin",
+          "team": "Kansas City Chiefs",
+          "side": "YES",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "record": "9-3-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC13KCCIN-KC",
+        "capturedAt": "2026-12-12T08:06:05-05:00",
+        "price": 0.58,
+        "payout": 3.4482758620689657,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:single:atl-cle",
+      "kind": "single",
+      "title": "Cleveland Browns",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Cleveland Browns lean. Cleveland has home field; Atlanta lost five straight and has a -14 turnover margin.",
+      "legs": [
+        {
+          "gameId": "atl-cle",
+          "team": "Cleveland Browns",
+          "side": "YES",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "record": "7-5-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC13ATLCLE-CLE",
+        "capturedAt": "2026-12-12T08:06:05-05:00",
+        "price": 0.62,
+        "payout": 3.2258064516129035,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:single:ten-det",
+      "kind": "single",
+      "title": "Detroit Lions",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Detroit Lions lean. Detroit averages 400.3 yards against Tennessee\u2019s 389.6 allowed and won four of five.",
+      "legs": [
+        {
+          "gameId": "ten-det",
+          "team": "Detroit Lions",
+          "side": "YES",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "record": "9-3-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC13TENDET-DET",
+        "capturedAt": "2026-12-12T08:06:06-05:00",
+        "price": 0.82,
+        "payout": 2.4390243902439024,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:single:chi-mia",
+      "kind": "single",
+      "title": "Chicago Bears",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Chicago Bears lean. Chicago won five straight while Miami lost five straight.",
+      "legs": [
+        {
+          "gameId": "chi-mia",
+          "team": "Chicago Bears",
+          "side": "YES",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "record": "10-2-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC13CHIMIA-CHI",
+        "capturedAt": "2026-12-12T08:06:09-05:00",
+        "price": 0.93,
+        "payout": 2.150537634408602,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:single:den-nyj",
+      "kind": "single",
+      "title": "Denver Broncos",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Denver Broncos lean. Denver won four of five and allows 20.6 points versus the Jets\u2019 24.2.",
+      "legs": [
+        {
+          "gameId": "den-nyj",
+          "team": "Denver Broncos",
+          "side": "YES",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "record": "9-3-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC13DENNYJ-DEN",
+        "capturedAt": "2026-12-12T08:06:09-05:00",
+        "price": 0.6,
+        "payout": 3.3333333333333335,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:single:ind-phi",
+      "kind": "single",
+      "title": "Indianapolis Colts",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Indianapolis Colts lean. Indianapolis has a small matchup lean against Philadelphia\u2019s depleted secondary.",
+      "legs": [
+        {
+          "gameId": "ind-phi",
+          "team": "Indianapolis Colts",
+          "side": "YES",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "record": "3-9-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC13INDPHI-IND",
+        "capturedAt": "2026-12-12T08:06:09-05:00",
+        "price": 0.41,
+        "payout": 4.878048780487805,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:single:hou-wsh",
+      "kind": "single",
+      "title": "Houston Texans",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Houston Texans lean. Houston averages 256.9 passing yards against Washington\u2019s 243.6 allowed.",
+      "legs": [
+        {
+          "gameId": "hou-wsh",
+          "team": "Houston Texans",
+          "side": "YES",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "record": "5-7-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC13HOUWAS-HOU",
+        "capturedAt": "2026-12-12T08:06:09-05:00",
+        "price": 0.61,
+        "payout": 3.278688524590164,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:single:no-car",
+      "kind": "single",
+      "title": "Carolina Panthers",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Carolina Panthers lean. Carolina has home field and three wins in five; New Orleans lost four straight.",
+      "legs": [
+        {
+          "gameId": "no-car",
+          "team": "Carolina Panthers",
+          "side": "YES",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "record": "6-6-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC13NOCAR-CAR",
+        "capturedAt": "2026-12-12T08:06:13-05:00",
+        "price": 0.71,
+        "payout": 2.8169014084507045,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:single:tb-bal",
+      "kind": "single",
+      "title": "Tampa Bay Buccaneers",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Tampa Bay Buccaneers lean. Tampa Bay\u2019s rushing offense and turnover profile support a narrow road lean; Baltimore lost five straight.",
+      "legs": [
+        {
+          "gameId": "tb-bal",
+          "team": "Tampa Bay Buccaneers",
+          "side": "YES",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "record": "4-8-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC13TBBAL-TB",
+        "capturedAt": "2026-12-12T08:06:13-05:00",
+        "price": 0.44,
+        "payout": 4.545454545454546,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:single:lac-lv",
+      "kind": "single",
+      "title": "Las Vegas Raiders",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Las Vegas Raiders lean. Las Vegas has home field and averages 24.3 points versus the Chargers\u2019 15.8.",
+      "legs": [
+        {
+          "gameId": "lac-lv",
+          "team": "Las Vegas Raiders",
+          "side": "YES",
+          "kickoff": "2026-12-13T16:05:00-05:00",
+          "record": "5-7-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC13LACLV-LV",
+        "capturedAt": "2026-12-12T08:06:13-05:00",
+        "price": 0.61,
+        "payout": 3.278688524590164,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:single:lar-sf",
+      "kind": "single",
+      "title": "San Francisco 49ers",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "San Francisco 49ers lean. San Francisco won five straight and leads the capsule in scoring at 30.8 points.",
+      "legs": [
+        {
+          "gameId": "lar-sf",
+          "team": "San Francisco 49ers",
+          "side": "YES",
+          "kickoff": "2026-12-13T16:25:00-05:00",
+          "record": "11-1-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC13LARSF-SF",
+        "capturedAt": "2026-12-12T08:06:13-05:00",
+        "price": 0.71,
+        "payout": 2.8169014084507045,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:single:nyg-sea",
+      "kind": "single",
+      "title": "Seattle Seahawks",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Seattle Seahawks lean. Seattle has home field and allows 246.3 yards per game, lowest in the capsule.",
+      "legs": [
+        {
+          "gameId": "nyg-sea",
+          "team": "Seattle Seahawks",
+          "side": "YES",
+          "kickoff": "2026-12-13T16:25:00-05:00",
+          "record": "7-5-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC13NYGSEA-SEA",
+        "capturedAt": "2026-12-12T08:06:16-05:00",
+        "price": 0.8,
+        "payout": 2.5,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:single:buf-gb",
+      "kind": "single",
+      "title": "Buffalo Bills",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Buffalo Bills lean. Buffalo\u2019s 147.6 rushing yards per game match up favorably with Green Bay\u2019s 133.1 allowed.",
+      "legs": [
+        {
+          "gameId": "buf-gb",
+          "team": "Buffalo Bills",
+          "side": "YES",
+          "kickoff": "2026-12-13T20:20:00-05:00",
+          "record": "10-2-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC13BUFGB-BUF",
+        "capturedAt": "2026-12-12T08:06:16-05:00",
+        "price": 0.57,
+        "payout": 3.5087719298245617,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:single:pit-jax",
+      "kind": "single",
+      "title": "Jacksonville Jaguars",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Jacksonville Jaguars lean. Jacksonville has home field and averages 27.8 points versus Pittsburgh\u2019s 21.2.",
+      "legs": [
+        {
+          "gameId": "pit-jax",
+          "team": "Jacksonville Jaguars",
+          "side": "YES",
+          "kickoff": "2026-12-14T20:15:00-05:00",
+          "record": "8-4-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC14PITJAC-JAC",
+        "capturedAt": "2026-12-12T08:06:16-05:00",
+        "price": 0.73,
+        "payout": 2.73972602739726,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:combo:A2",
+      "kind": "combo",
+      "title": "Detroit and San Francisco",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "A",
+      "legs": [
+        {
+          "gameId": "ten-det",
+          "team": "Detroit Lions",
+          "side": "YES",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "record": "9-3-0"
+        },
+        {
+          "gameId": "lar-sf",
+          "team": "San Francisco 49ers",
+          "side": "YES",
+          "kickoff": "2026-12-13T16:25:00-05:00",
+          "record": "11-1-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:combo:B1",
+      "kind": "combo",
+      "title": "Chicago and Carolina",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "B",
+      "legs": [
+        {
+          "gameId": "chi-mia",
+          "team": "Chicago Bears",
+          "side": "YES",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "record": "10-2-0"
+        },
+        {
+          "gameId": "no-car",
+          "team": "Carolina Panthers",
+          "side": "YES",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "record": "6-6-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:combo:C1",
+      "kind": "combo",
+      "title": "Seattle to Jacksonville",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "C",
+      "legs": [
+        {
+          "gameId": "nyg-sea",
+          "team": "Seattle Seahawks",
+          "side": "YES",
+          "kickoff": "2026-12-13T16:25:00-05:00",
+          "record": "7-5-0"
+        },
+        {
+          "gameId": "pit-jax",
+          "team": "Jacksonville Jaguars",
+          "side": "YES",
+          "kickoff": "2026-12-14T20:15:00-05:00",
+          "record": "8-4-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:14:combo:E1",
+      "kind": "combo",
+      "title": "Miami NO and Tennessee NO",
+      "publishedAt": "2026-12-12T08:06:01-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "E",
+      "legs": [
+        {
+          "gameId": "chi-mia",
+          "team": "Miami Dolphins",
+          "side": "NO",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "record": "1-11-0"
+        },
+        {
+          "gameId": "ten-det",
+          "team": "Tennessee Titans",
+          "side": "NO",
+          "kickoff": "2026-12-13T13:00:00-05:00",
+          "record": "2-10-0"
+        }
+      ],
+      "season": 2026,
+      "week": 14,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2026-12-12T08:06:31.188962-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-12-week14-weekend-1"
     }
   ]
 }
