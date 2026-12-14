@@ -74,14 +74,14 @@
     "14": {
       "path": "2026/week-14.json",
       "status": "refreshed-open",
-      "researchVersion": "2026-12-12-week14-weekend-1",
-      "dataVersion": "2026-12-12-week14-weekend-1",
-      "resultsVersion": "2026-12-12-week14-thursday-final"
+      "researchVersion": "2026-12-13-week14-sunday-1",
+      "dataVersion": "2026-12-13-week14-sunday-1",
+      "resultsVersion": "2026-12-13-week14-sunday-1-scores"
     }
   },
-  "lastSuccessfulPublication": "2026-12-12T08:06:31-05:00",
-  "notice": "Week 14: all 14 upcoming Sunday/Monday games researched; Thursday final verified. Week remains open.",
-  "scoresCheckedAt": "2026-12-12T08:04:33-05:00",
-  "marketsCheckedAt": "2026-12-12T08:06:16-05:00",
-  "recordsCheckedAt": "2026-12-12T08:04:33-05:00"
+  "lastSuccessfulPublication": "2026-12-13T23:06:25-05:00",
+  "notice": "Week 14: 12 Sunday finals verified; 1 Sunday game live; Monday scheduled. Original picks preserved.",
+  "scoresCheckedAt": "2026-12-13T23:05:32-05:00",
+  "marketsCheckedAt": "2026-12-13T23:06:05-05:00",
+  "recordsCheckedAt": "2026-12-13T23:05:32-05:00"
 }
