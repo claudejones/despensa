@@ -4873,6 +4873,36 @@
       "archivedAt": "2026-12-12T08:06:31.188962-05:00",
       "archiveMode": "prospective",
       "researchVersion": "2026-12-12-week14-weekend-1"
+    },
+    {
+      "id": "2026:15:single:sf-lac",
+      "kind": "single",
+      "title": "San Francisco 49ers",
+      "publishedAt": "2026-12-17T07:59:20-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "San Francisco lean based on sustained results; key injury uncertainty and the Chargers\u2019 latest offensive rebound limit confidence.",
+      "legs": [
+        {
+          "gameId": "sf-lac",
+          "team": "San Francisco 49ers",
+          "side": "YES",
+          "kickoff": "2026-12-17T20:15:00-05:00",
+          "record": "12-1-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC17SFLAC-SF",
+        "capturedAt": "2026-12-17T07:59:53-05:00",
+        "price": 0.85,
+        "payout": 2.3529411764705883,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-17T07:59:53.523484-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-17-week15-thursday-1"
     }
   ]
 }

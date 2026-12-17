@@ -77,11 +77,18 @@
       "researchVersion": "2026-12-13-week14-sunday-1",
       "dataVersion": "2026-12-13-week14-sunday-1",
       "resultsVersion": "2026-12-13-week14-sunday-1-scores"
+    },
+    "15": {
+      "path": "2026/week-15.json",
+      "status": "preliminary",
+      "researchVersion": "2026-12-17-week15-thursday-1",
+      "dataVersion": "2026-12-17-week15-thursday-1"
     }
   },
-  "lastSuccessfulPublication": "2026-12-13T23:06:25-05:00",
-  "notice": "Week 14: 12 Sunday finals verified; 1 Sunday game live; Monday scheduled. Original picks preserved.",
+  "lastSuccessfulPublication": "2026-12-17T07:59:20-05:00",
+  "notice": "Week 15: Thursday pregame pick and quotes; all 16 games scheduled. Remaining matchup research pending.",
   "scoresCheckedAt": "2026-12-13T23:05:32-05:00",
-  "marketsCheckedAt": "2026-12-13T23:06:05-05:00",
-  "recordsCheckedAt": "2026-12-13T23:05:32-05:00"
+  "marketsCheckedAt": "2026-12-17T07:59:53-05:00",
+  "recordsCheckedAt": "2026-12-17T07:57:51-05:00",
+  "scheduleCheckedAt": "2026-12-17T07:57:51-05:00"
 }
