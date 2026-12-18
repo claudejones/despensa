@@ -1,5 +1,5 @@
 "use strict";
-var APP_VERSION = "4.30.0";
+var APP_VERSION = "4.31.0";
 var KEY = "despensa_v2";
 var LEGACY_KEY = "despensa_v1";
 
