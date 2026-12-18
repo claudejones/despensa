@@ -209,6 +209,32 @@ const CAT   = fs.readFileSync(REPO + '/despensa-src/catalogue.js', 'utf8');
     console.log('      ' + r.es + ' trimmed to ' + r.n + ' point(s)');
   });
 
+  await step('a corrected trip REPLACES the one already stored', async () => {
+    /* The case that bit on 18 Dec: a phone had already applied the previous
+       patch, so the trip was present when the corrected one arrived. If
+       syncApply skipped a trip it already held, the correction would land
+       nowhere and still look applied. It replaces, and this proves it on the
+       stored state rather than on a clean boot. */
+    const id = Object.keys(PATCH.trips)[0];
+    const want = PATCH.trips[id].lines.map(l => l.id).join('|');
+    const r = await pg.evaluate(([p, tid]) => {
+      syncApply(p, syncPlan(p));
+      const t = S.trips.find(x => x.id === tid);
+      const was = t.lines.length;
+      t.lines[0].id = 'wrong-item-id';     /* as a stale patch would leave it */
+      t.lines.push({ id: 'phantom', es: 'x', lineMXN: 0 });
+      S.syncId = p.syncId - 1;             /* and the phone one patch behind */
+      syncApply(p, syncPlan(p));
+      const after = S.trips.find(x => x.id === tid);
+      return { ids: after.lines.map(l => l.id).join('|'), was: was,
+               n: after.lines.length, dupes: S.trips.filter(x => x.id === tid).length };
+    }, [PATCH, id]);
+    if (r.dupes !== 1) throw new Error('the trip is stored ' + r.dupes + ' times');
+    if (r.n !== r.was) throw new Error('left ' + r.n + ' lines, the patch has ' + r.was);
+    if (r.ids !== want) throw new Error('the stored lines were not replaced by the patch\'s');
+    console.log('      a stale copy of the trip is overwritten, not merged or skipped');
+  });
+
   console.log('--- retiring a one-off entry ---');
 
   /* Every reconciliation that turned an aisle-typed line into a proper
