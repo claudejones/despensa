@@ -218,9 +218,15 @@ const CAT   = fs.readFileSync(REPO + '/despensa-src/catalogue.js', 'utf8');
     const id = Object.keys(PATCH.trips)[0];
     const want = PATCH.trips[id].lines.map(l => l.id).join('|');
     const r = await pg.evaluate(([p, tid]) => {
-      syncApply(p, syncPlan(p));
+      /* Each fetch parses its own object, and syncApply stores the trip it is
+         handed BY REFERENCE. Applying the same in-memory patch twice would
+         mean mutating the stored trip also mutates the patch, so the second
+         apply would hand back the corruption. Parse a separate copy for the
+         first apply, as a real second fetch would. */
+      const first = JSON.parse(JSON.stringify(p));
+      syncApply(first, syncPlan(first));
       const t = S.trips.find(x => x.id === tid);
-      const was = t.lines.length;
+      const was = p.trips[tid].lines.length;
       t.lines[0].id = 'wrong-item-id';     /* as a stale patch would leave it */
       t.lines.push({ id: 'phantom', es: 'x', lineMXN: 0 });
       S.syncId = p.syncId - 1;             /* and the phone one patch behind */
