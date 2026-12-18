@@ -163,6 +163,52 @@ const CAT   = fs.readFileSync(REPO + '/despensa-src/catalogue.js', 'utf8');
     if (r.before !== r.after) throw new Error(r.before + ' -> ' + r.after + ' on a replay');
   });
 
+  await step('its syncId is the one the ledger records, and the highest yet', async () => {
+    /* A published syncId is immutable. The app applies a patch only when its
+       id EXCEEDS what the phone stored, so editing a patch in place after
+       someone has applied it is a change that can never arrive — which is
+       what happened to patch 9, and it reached a phone before anyone noticed.
+       A correction gets a new id. Recording the id per trip makes that
+       visible here rather than three weeks later. */
+    const id = Object.keys(PATCH.trips)[0];
+    const paper = PAPER[id];
+    if (paper.syncId === undefined)
+      throw new Error('receipts.json does not record a syncId for ' + id);
+    if (PATCH.syncId !== paper.syncId)
+      throw new Error('patch is #' + PATCH.syncId + ', the ledger says #' + paper.syncId +
+                      ' — one of them was changed without the other');
+    const others = Object.keys(PAPER).filter(k => k.indexOf('trip-') === 0 && k !== id)
+                         .map(k => PAPER[k].syncId).filter(n => n !== undefined);
+    const highest = Math.max.apply(null, others.concat([0]));
+    if (!(PATCH.syncId > highest))
+      throw new Error('#' + PATCH.syncId + ' is not above every id already published (#' +
+                      highest + '); a phone that applied that one would ignore this');
+    console.log('      patch #' + PATCH.syncId + ', above every id published before it');
+  });
+
+  await step('a catalogue correction can shorten a history', async () => {
+    /* A rebuild keeps the phone's history when it is LONGER than the shipped
+       one, so a point removed from catalogue.js survives on a phone that
+       already has it. Only a patch can take it back out. */
+    const c = PATCH.catalogue || {};
+    const ids = Object.keys(c).filter(k => Array.isArray(c[k].hist));
+    if (!ids.length) { console.log('      no history rewritten in this patch'); return; }
+    const bad = await pg.evaluate(xs => xs.filter(i => !S.items[i]), ids);
+    if (bad.length) throw new Error('rewrites history for unknown items: ' + bad.join(', '));
+    const shapes = ids.filter(i => c[i].hist.some(h =>
+      typeof h !== 'object' || !h.d || typeof h.p !== 'number'));
+    if (shapes.length)
+      throw new Error('history points must be {d, p, shop} objects: ' + shapes.join(', '));
+    const r = await pg.evaluate(p => {
+      syncApply(p, syncPlan(p));
+      const id = Object.keys(p.catalogue)[0];
+      return { n: S.items[id].hist.length, want: p.catalogue[id].hist.length, es: S.items[id].es };
+    }, PATCH);
+    if (r.n !== r.want)
+      throw new Error(r.es + ' kept ' + r.n + ' points, the patch sent ' + r.want);
+    console.log('      ' + r.es + ' trimmed to ' + r.n + ' point(s)');
+  });
+
   console.log('--- retiring a one-off entry ---');
 
   /* Every reconciliation that turned an aisle-typed line into a proper

@@ -1,5 +1,5 @@
 {
-  "syncId": 9,
+  "syncId": 10,
   "producedAt": "2026-12-18T22:16:03Z",
   "trips": {
     "trip-1797617250531": {
@@ -531,5 +531,16 @@
     "paprika-obsn",
     "chicken-seasoning-oyh7"
   ],
-  "catalogue": {}
+  "catalogue": {
+    "crema-dental-sensodyne": {
+      "p": 145.0,
+      "hist": [
+        {
+          "d": "2026-11-14",
+          "p": 145.0,
+          "shop": "chedraui"
+        }
+      ]
+    }
+  }
 }
