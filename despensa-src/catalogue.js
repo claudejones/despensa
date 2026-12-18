@@ -39,6 +39,7 @@ var FAMS = {
   cebolla:   "Cebolla",
   tofu:      "Tofu",
   bloqueador:"Bloqueador",
+  sensodyne: "Crema dental",
 };
 
 var CATS = [
@@ -379,7 +380,7 @@ var ITEMS = [
 /* ---------- Personal Care ---------- */
 {c:"care", es:"Loción Protectora", fam:"bloqueador", en:"Sunscreen", q:1, p:287.00, hint:"chedraui",
   hist:[["2026-08-08",287.00],["2026-08-30",287.00],["2026-11-14",287.00],["2026-12-06",287.00]]},
-{c:"care", es:"Bloqueador Sun Bloc", fam:"bloqueador", en:"Sunscreen — Sun Bloc", q:1, p:297.50, hint:"chedraui",
+{c:"care", es:"Bloqueador Sun Bloc", fam:"bloqueador", en:"Sunscreen — Sun Bloc, the health brand", q:1, p:297.50, hint:"chedraui",
   hist:[["2026-12-18",297.50]]},
 {c:"care", es:"Jabón Líquido", fam:"jabon", en:"Hand soap", q:1, p:53.00, hint:"chedraui",
   hist:[["2026-12-06",53.00]]},
@@ -390,8 +391,10 @@ var ITEMS = [
 {c:"care", es:"Jabón de Barra", fam:"jabon", en:"Bar soap", q:1, p:21.00, hint:"chedraui"},
 {c:"care", es:"Jabón Tocador Eucalipto 120 g", fam:"jabon", en:"Eucalyptus bath soap, 120 g", q:1, p:56.00, hint:"chedraui",
   hist:[["2026-11-14",56.00]]},
-{c:"care", es:"Crema Dental Sensodyne", en:"Sensodyne toothpaste", q:2, p:146.00, hint:"chedraui",
-  hist:[["2026-11-14",145.00],["2026-12-18",146.00]]},
+{c:"care", es:"Crema Dental Sensodyne", fam:"sensodyne", en:"Sensodyne toothpaste — single tube", q:2, p:145.00, hint:"chedraui",
+  hist:[["2026-11-14",145.00]]},
+{c:"care", es:"Crema Dental Sensodyne 2-pack", fam:"sensodyne", en:"Sensodyne toothpaste — twin pack", q:1, p:146.00, hint:"chedraui",
+  hist:[["2026-12-18",146.00]]},
 {c:"care", es:"Tylenol C. 500 mg", en:"Tylenol, 500 mg", q:1, p:129.00, hint:"chedraui",
   hist:[["2026-11-14",129.00]]},
 {c:"care", es:"Advil 200 mg 24 grageas", en:"Advil, 200 mg x24", q:1, p:100.00, hint:"chedraui",
