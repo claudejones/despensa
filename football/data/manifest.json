@@ -80,15 +80,16 @@
     },
     "15": {
       "path": "2026/week-15.json",
-      "status": "preliminary",
-      "researchVersion": "2026-12-17-week15-thursday-1",
-      "dataVersion": "2026-12-17-week15-thursday-1"
+      "status": "refreshed-open",
+      "researchVersion": "2026-12-19-week15-weekend-1",
+      "dataVersion": "2026-12-19-week15-weekend-1",
+      "resultsVersion": "2026-12-19-week15-weekend-1-scores"
     }
   },
-  "lastSuccessfulPublication": "2026-12-17T07:59:20-05:00",
-  "notice": "Week 15: Thursday pregame pick and quotes; all 16 games scheduled. Remaining matchup research pending.",
-  "scoresCheckedAt": "2026-12-13T23:05:32-05:00",
-  "marketsCheckedAt": "2026-12-17T07:59:53-05:00",
-  "recordsCheckedAt": "2026-12-17T07:57:51-05:00",
-  "scheduleCheckedAt": "2026-12-17T07:57:51-05:00"
+  "lastSuccessfulPublication": "2026-12-19T08:00:41-05:00",
+  "notice": "Week 15: all 15 upcoming games researched; Thursday final verified. Original pick and prices preserved; week open.",
+  "scoresCheckedAt": "2026-12-19T07:58:28-05:00",
+  "marketsCheckedAt": "2026-12-19T08:01:13-05:00",
+  "recordsCheckedAt": "2026-12-19T07:58:28-05:00",
+  "scheduleCheckedAt": "2026-12-19T07:58:28-05:00"
 }

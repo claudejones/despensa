@@ -4903,6 +4903,580 @@
       "archivedAt": "2026-12-17T07:59:53.523484-05:00",
       "archiveMode": "prospective",
       "researchVersion": "2026-12-17-week15-thursday-1"
+    },
+    {
+      "id": "2026:15:single:sea-phi",
+      "kind": "single",
+      "title": "Seattle Seahawks",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Seattle Seahawks lean. Seattle's top-ranked yardage defense faces Philadelphia's last-ranked offense; the passing matchup also benefits from Goedert and two Eagles corners being out.",
+      "legs": [
+        {
+          "gameId": "sea-phi",
+          "team": "Seattle Seahawks",
+          "side": "YES",
+          "kickoff": "2026-12-19T17:00:00-05:00",
+          "record": "8-5-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19SEAPHI-SEA",
+        "capturedAt": "2026-12-19T08:00:56-05:00",
+        "price": 0.85,
+        "payout": 2.3529411764705883,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:single:chi-buf",
+      "kind": "single",
+      "title": "Buffalo Bills",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Buffalo Bills lean. Buffalo's 30.0 points per game and 146.9 rushing yards support a narrow home lean; Chicago is missing Loveland and Trapilo.",
+      "legs": [
+        {
+          "gameId": "chi-buf",
+          "team": "Buffalo Bills",
+          "side": "YES",
+          "kickoff": "2026-12-19T20:20:00-05:00",
+          "record": "11-2-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19CHIBUF-BUF",
+        "capturedAt": "2026-12-19T08:00:56-05:00",
+        "price": 0.63,
+        "payout": 3.1746031746031744,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:single:mia-gb",
+      "kind": "single",
+      "title": "Green Bay Packers",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Green Bay Packers lean. Green Bay's passing production and takeaway advantage support the home lean against the lowest-scoring offense; Willis is questionable.",
+      "legs": [
+        {
+          "gameId": "mia-gb",
+          "team": "Green Bay Packers",
+          "side": "YES",
+          "kickoff": "2026-12-20T13:00:00-05:00",
+          "record": "7-6-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20MIAGB-GB",
+        "capturedAt": "2026-12-19T08:00:56-05:00",
+        "price": 0.9,
+        "payout": 2.2222222222222223,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:single:ind-ten",
+      "kind": "single",
+      "title": "Indianapolis Colts",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Indianapolis Colts lean. Indianapolis comes off a shutout win and faces the league's weakest total and pass defense; Tennessee has three questionable offensive linemen.",
+      "legs": [
+        {
+          "gameId": "ind-ten",
+          "team": "Indianapolis Colts",
+          "side": "YES",
+          "kickoff": "2026-12-20T13:00:00-05:00",
+          "record": "4-9-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20INDTEN-IND",
+        "capturedAt": "2026-12-19T08:01:05-05:00",
+        "price": 0.52,
+        "payout": 3.846153846153846,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:single:cle-nyg",
+      "kind": "single",
+      "title": "Cleveland Browns",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Cleveland Browns lean. Cleveland's 39 sacks and stronger scoring defense can stress a Giants line missing Mauigoa. Sanders' recent efficiency supports a narrow lean.",
+      "legs": [
+        {
+          "gameId": "cle-nyg",
+          "team": "Cleveland Browns",
+          "side": "YES",
+          "kickoff": "2026-12-20T13:00:00-05:00",
+          "record": "8-5-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CLENYG-CLE",
+        "capturedAt": "2026-12-19T08:01:05-05:00",
+        "price": 0.42,
+        "payout": 4.761904761904762,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:single:bal-pit",
+      "kind": "single",
+      "title": "Pittsburgh Steelers",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Pittsburgh Steelers lean. Pittsburgh's top-ranked rush defense and +9 turnover margin contrast with Baltimore's -9; the Ravens are missing Hendrickson and two corners.",
+      "legs": [
+        {
+          "gameId": "bal-pit",
+          "team": "Pittsburgh Steelers",
+          "side": "YES",
+          "kickoff": "2026-12-20T13:00:00-05:00",
+          "record": "8-5-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20BALPIT-PIT",
+        "capturedAt": "2026-12-19T08:01:05-05:00",
+        "price": 0.58,
+        "payout": 3.4482758620689657,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:single:no-tb",
+      "kind": "single",
+      "title": "Tampa Bay Buccaneers",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Tampa Bay Buccaneers lean. Tampa Bay's takeaway production and stronger defense support the home lean against a Saints team missing Shough and several defenders.",
+      "legs": [
+        {
+          "gameId": "no-tb",
+          "team": "Tampa Bay Buccaneers",
+          "side": "YES",
+          "kickoff": "2026-12-20T13:00:00-05:00",
+          "record": "5-8-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NOTB-TB",
+        "capturedAt": "2026-12-19T08:01:05-05:00",
+        "price": 0.73,
+        "payout": 2.73972602739726,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:single:atl-wsh",
+      "kind": "single",
+      "title": "Washington Commanders",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Washington Commanders lean. Washington's +12 turnover margin contrasts with Atlanta's -13; home field and a stronger run defense support a narrow lean.",
+      "legs": [
+        {
+          "gameId": "atl-wsh",
+          "team": "Washington Commanders",
+          "side": "YES",
+          "kickoff": "2026-12-20T13:00:00-05:00",
+          "record": "6-6-1"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20ATLWAS-WAS",
+        "capturedAt": "2026-12-19T08:01:10-05:00",
+        "price": 0.71,
+        "payout": 2.8169014084507045,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:single:cin-car",
+      "kind": "single",
+      "title": "Cincinnati Bengals",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Cincinnati Bengals lean. Cincinnati's league-leading passing yardage meets Carolina's 29th-ranked pass defense, with Horn questionable and Lloyd out.",
+      "legs": [
+        {
+          "gameId": "cin-car",
+          "team": "Cincinnati Bengals",
+          "side": "YES",
+          "kickoff": "2026-12-20T13:00:00-05:00",
+          "record": "9-4-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CINCAR-CIN",
+        "capturedAt": "2026-12-19T08:01:10-05:00",
+        "price": 0.63,
+        "payout": 3.1746031746031744,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:single:jax-hou",
+      "kind": "single",
+      "title": "Houston Texans",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Houston Texans lean. Houston gets a narrow home lean because Lawrence is ruled out; Jacksonville's season offensive averages do not describe its current quarterback situation.",
+      "legs": [
+        {
+          "gameId": "jax-hou",
+          "team": "Houston Texans",
+          "side": "YES",
+          "kickoff": "2026-12-20T13:00:00-05:00",
+          "record": "5-8-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20JACHOU-HOU",
+        "capturedAt": "2026-12-19T08:01:10-05:00",
+        "price": 0.65,
+        "payout": 3.0769230769230766,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:single:nyj-ari",
+      "kind": "single",
+      "title": "New York Jets",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "New York Jets lean. The Jets' stronger pass defense and positive turnover margin support a narrow road lean against the highest points-allowed defense; Beck and Love are questionable.",
+      "legs": [
+        {
+          "gameId": "nyj-ari",
+          "team": "New York Jets",
+          "side": "YES",
+          "kickoff": "2026-12-20T16:05:00-05:00",
+          "record": "4-9-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NYJARI-NYJ",
+        "capturedAt": "2026-12-19T08:01:10-05:00",
+        "price": 0.69,
+        "payout": 2.8985507246376816,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:single:den-lv",
+      "kind": "single",
+      "title": "Denver Broncos",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Denver Broncos lean. Denver's protection and stronger scoring defense support the road lean against a Raiders defense allowing 29.3 points per game.",
+      "legs": [
+        {
+          "gameId": "den-lv",
+          "team": "Denver Broncos",
+          "side": "YES",
+          "kickoff": "2026-12-20T16:25:00-05:00",
+          "record": "10-3-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DENLV-DEN",
+        "capturedAt": "2026-12-19T08:01:13-05:00",
+        "price": 0.74,
+        "payout": 2.7027027027027026,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:single:dal-lar",
+      "kind": "single",
+      "title": "Los Angeles Rams",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Los Angeles Rams lean. The Rams' 140.8 rushing yards per game target Dallas' last-ranked run defense, while their stronger scoring defense supports the home lean.",
+      "legs": [
+        {
+          "gameId": "dal-lar",
+          "team": "Los Angeles Rams",
+          "side": "YES",
+          "kickoff": "2026-12-20T16:25:00-05:00",
+          "record": "7-6-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DALLAR-LAR",
+        "capturedAt": "2026-12-19T08:01:13-05:00",
+        "price": 0.66,
+        "payout": 3.0303030303030303,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:single:det-min",
+      "kind": "single",
+      "title": "Minnesota Vikings",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Minnesota Vikings lean. Minnesota's league-leading scoring defense and 47 sacks meet a Detroit line with three tackles ruled out; home field supports a narrow lean.",
+      "legs": [
+        {
+          "gameId": "det-min",
+          "team": "Minnesota Vikings",
+          "side": "YES",
+          "kickoff": "2026-12-20T20:20:00-05:00",
+          "record": "10-3-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DETMIN-MIN",
+        "capturedAt": "2026-12-19T08:01:13-05:00",
+        "price": 0.66,
+        "payout": 3.0303030303030303,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:single:ne-kc",
+      "kind": "single",
+      "title": "Kansas City Chiefs",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Kansas City Chiefs lean. Kansas City's top-three defense and league-low 16 sacks allowed support the home lean; New England has Maye not participating and DeVito limited on Friday.",
+      "legs": [
+        {
+          "gameId": "ne-kc",
+          "team": "Kansas City Chiefs",
+          "side": "YES",
+          "kickoff": "2026-12-21T20:15:00-05:00",
+          "record": "9-4-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC21NEKC-KC",
+        "capturedAt": "2026-12-19T08:01:13-05:00",
+        "price": 0.85,
+        "payout": 2.3529411764705883,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:combo:A2",
+      "kind": "combo",
+      "title": "Rams and Kansas City",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "A",
+      "legs": [
+        {
+          "gameId": "dal-lar",
+          "team": "Los Angeles Rams",
+          "side": "YES",
+          "kickoff": "2026-12-20T16:25:00-05:00",
+          "record": "7-6-0"
+        },
+        {
+          "gameId": "ne-kc",
+          "team": "Kansas City Chiefs",
+          "side": "YES",
+          "kickoff": "2026-12-21T20:15:00-05:00",
+          "record": "9-4-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:combo:B1",
+      "kind": "combo",
+      "title": "Green Bay and Cincinnati",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "B",
+      "legs": [
+        {
+          "gameId": "mia-gb",
+          "team": "Green Bay Packers",
+          "side": "YES",
+          "kickoff": "2026-12-20T13:00:00-05:00",
+          "record": "7-6-0"
+        },
+        {
+          "gameId": "cin-car",
+          "team": "Cincinnati Bengals",
+          "side": "YES",
+          "kickoff": "2026-12-20T13:00:00-05:00",
+          "record": "9-4-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:combo:C1",
+      "kind": "combo",
+      "title": "Denver to Kansas City",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "C",
+      "legs": [
+        {
+          "gameId": "den-lv",
+          "team": "Denver Broncos",
+          "side": "YES",
+          "kickoff": "2026-12-20T16:25:00-05:00",
+          "record": "10-3-0"
+        },
+        {
+          "gameId": "ne-kc",
+          "team": "Kansas City Chiefs",
+          "side": "YES",
+          "kickoff": "2026-12-21T20:15:00-05:00",
+          "record": "9-4-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
+    },
+    {
+      "id": "2026:15:combo:E1",
+      "kind": "combo",
+      "title": "Miami NO and Las Vegas NO",
+      "publishedAt": "2026-12-19T08:00:41-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "E",
+      "legs": [
+        {
+          "gameId": "mia-gb",
+          "team": "Miami Dolphins",
+          "side": "NO",
+          "kickoff": "2026-12-20T13:00:00-05:00",
+          "record": "1-12-0"
+        },
+        {
+          "gameId": "den-lv",
+          "team": "Las Vegas Raiders",
+          "side": "NO",
+          "kickoff": "2026-12-20T16:25:00-05:00",
+          "record": "5-8-0"
+        }
+      ],
+      "season": 2026,
+      "week": 15,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2026-12-19T08:01:33.137116-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2026-12-19-week15-weekend-1"
     }
   ]
 }
