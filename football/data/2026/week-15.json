@@ -3,11 +3,11 @@
   "season": 2026,
   "week": 15,
   "status": "refreshed-open",
-  "researchVersion": "2026-12-19-week15-weekend-1",
-  "dataVersion": "2026-12-19-week15-weekend-1",
-  "researchedAt": "2026-12-19T08:00:41-05:00",
+  "researchVersion": "2026-12-20-week15-sunday-1",
+  "dataVersion": "2026-12-20-week15-sunday-1",
+  "researchedAt": "2026-12-20T22:59:46-05:00",
   "scheduleCheckedAt": "2026-12-19T07:58:28-05:00",
-  "recordsCheckedAt": "2026-12-19T07:58:28-05:00",
+  "recordsCheckedAt": "2026-12-20T22:58:56-05:00",
   "games": [
     {
       "id": "sf-lac",
@@ -43,23 +43,23 @@
           "category": "injuries",
           "summary": "Thursday final designations; inactives pending",
           "details": [
-            "Los Angeles Chargers \u00b7 Travis Burke: Questionable (Shoulder; Wednesday: Full)",
-            "Los Angeles Chargers \u00b7 Tre' Harris: Questionable (Back; Wednesday: DNP)",
-            "Los Angeles Chargers \u00b7 Daiyan Henley: Out (Knee; Wednesday: DNP)",
-            "Los Angeles Chargers \u00b7 Derwin James Jr.: Questionable (Hamstring; Wednesday: Limited; Reserve/Injured, return window open; activation pending)",
-            "Los Angeles Chargers \u00b7 Scott Matlock: No game designation listed (Illness; Wednesday: Full)",
-            "Los Angeles Chargers \u00b7 David Njoku: No game designation listed (Shoulder; Wednesday: Limited)",
-            "Los Angeles Chargers \u00b7 Kimani Vidal: Out (Knee; Wednesday: DNP)",
-            "San Francisco 49ers \u00b7 Mike Evans: Questionable (Achilles; Wednesday: Limited)",
-            "San Francisco 49ers \u00b7 Luke Gifford: No game designation listed (Neck; Wednesday: Full)",
-            "San Francisco 49ers \u00b7 Dre Greenlaw: Questionable (Neck; Wednesday: Limited)",
-            "San Francisco 49ers \u00b7 Mac Jones: No game designation listed (Ankle; Wednesday: Full)",
-            "San Francisco 49ers \u00b7 Deommodore Lenoir: Out (Knee; Wednesday: DNP)",
-            "San Francisco 49ers \u00b7 Siran Neal: No game designation listed (Knee/Foot; Wednesday: Limited)",
-            "San Francisco 49ers \u00b7 Dominick Puni: Questionable (Knee; Wednesday: Limited)",
-            "San Francisco 49ers \u00b7 Deebo Samuel Sr.: Questionable (Shoulder; Wednesday: Limited)",
-            "San Francisco 49ers \u00b7 Upton Stout: No game designation listed (Shoulder; Wednesday: Limited)",
-            "San Francisco 49ers \u00b7 Garret Wallow: No game designation listed (Ankle; Wednesday: Full)"
+            "Los Angeles Chargers · Travis Burke: Questionable (Shoulder; Wednesday: Full)",
+            "Los Angeles Chargers · Tre' Harris: Questionable (Back; Wednesday: DNP)",
+            "Los Angeles Chargers · Daiyan Henley: Out (Knee; Wednesday: DNP)",
+            "Los Angeles Chargers · Derwin James Jr.: Questionable (Hamstring; Wednesday: Limited; Reserve/Injured, return window open; activation pending)",
+            "Los Angeles Chargers · Scott Matlock: No game designation listed (Illness; Wednesday: Full)",
+            "Los Angeles Chargers · David Njoku: No game designation listed (Shoulder; Wednesday: Limited)",
+            "Los Angeles Chargers · Kimani Vidal: Out (Knee; Wednesday: DNP)",
+            "San Francisco 49ers · Mike Evans: Questionable (Achilles; Wednesday: Limited)",
+            "San Francisco 49ers · Luke Gifford: No game designation listed (Neck; Wednesday: Full)",
+            "San Francisco 49ers · Dre Greenlaw: Questionable (Neck; Wednesday: Limited)",
+            "San Francisco 49ers · Mac Jones: No game designation listed (Ankle; Wednesday: Full)",
+            "San Francisco 49ers · Deommodore Lenoir: Out (Knee; Wednesday: DNP)",
+            "San Francisco 49ers · Siran Neal: No game designation listed (Knee/Foot; Wednesday: Limited)",
+            "San Francisco 49ers · Dominick Puni: Questionable (Knee; Wednesday: Limited)",
+            "San Francisco 49ers · Deebo Samuel Sr.: Questionable (Shoulder; Wednesday: Limited)",
+            "San Francisco 49ers · Upton Stout: No game designation listed (Shoulder; Wednesday: Limited)",
+            "San Francisco 49ers · Garret Wallow: No game designation listed (Ankle; Wednesday: Full)"
           ],
           "sourceIds": [
             "inj",
@@ -306,7 +306,7 @@
         "name": "Los Angeles Chargers",
         "record": "2-12-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
         "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
         "score": 21,
         "pregameRecord": "2-11-0"
@@ -316,18 +316,18 @@
         "name": "San Francisco 49ers",
         "record": "13-1-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
         "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
         "score": 31,
         "pregameRecord": "12-1-0"
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
       "scoreDetail": "Final",
       "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
       "result": {
         "verified": true,
         "marketScope": "full-game-winner",
-        "verifiedAt": "2026-12-19T08:00:56-05:00",
+        "verifiedAt": "2026-12-20T22:58:56-05:00",
         "sources": [
           "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
           "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC17SFLAC-LAC",
@@ -338,7 +338,7 @@
     {
       "id": "sea-phi",
       "kickoff": "2026-12-19T17:00:00-05:00",
-      "status": "scheduled",
+      "status": "final",
       "verifiedAt": "2026-12-17T07:57:51-05:00",
       "scheduleCheckedAt": "2026-12-19T07:58:28-05:00",
       "espnEventId": "401873125",
@@ -375,18 +375,18 @@
           "category": "injuries",
           "summary": "Verified availability; final inactives pending",
           "details": [
-            "Philadelphia Eagles \u00b7 Darius Cooper: Out (Knee; Did Not Participate In Practice)",
-            "Philadelphia Eagles \u00b7 Dallas Goedert: Out (Shoulder; Limited Participation in Practice)",
-            "Philadelphia Eagles \u00b7 Jonathan Jones: Questionable (Ankle; Limited Participation in Practice)",
-            "Philadelphia Eagles \u00b7 Drew Kendall: Questionable (Knee, Heel; Limited Participation in Practice)",
-            "Philadelphia Eagles \u00b7 Mac McWilliams: Questionable (Ankle; Limited Participation in Practice)",
-            "Philadelphia Eagles \u00b7 Kelee Ringo: Out (Hamstring; Did Not Participate In Practice)",
-            "Philadelphia Eagles \u00b7 Riq Woolen: Out (Quadricep; Did Not Participate In Practice)",
-            "Seattle Seahawks \u00b7 Zach Charbonnet: Questionable (Knee; Limited Participation in Practice)",
-            "Seattle Seahawks \u00b7 DeMarcus Lawrence: Out (Shoulder; Did Not Participate In Practice)",
-            "Seattle Seahawks \u00b7 Ty Okada: Out (Knee; Did Not Participate In Practice)",
-            "Seattle Seahawks \u00b7 Nehemiah Pritchett: Out (Hamstring; Did Not Participate In Practice)",
-            "Seattle Seahawks \u00b7 Jarran Reed: Questionable (Toe; Full Participation in Practice)"
+            "Philadelphia Eagles · Darius Cooper: Out (Knee; Did Not Participate In Practice)",
+            "Philadelphia Eagles · Dallas Goedert: Out (Shoulder; Limited Participation in Practice)",
+            "Philadelphia Eagles · Jonathan Jones: Questionable (Ankle; Limited Participation in Practice)",
+            "Philadelphia Eagles · Drew Kendall: Questionable (Knee, Heel; Limited Participation in Practice)",
+            "Philadelphia Eagles · Mac McWilliams: Questionable (Ankle; Limited Participation in Practice)",
+            "Philadelphia Eagles · Kelee Ringo: Out (Hamstring; Did Not Participate In Practice)",
+            "Philadelphia Eagles · Riq Woolen: Out (Quadricep; Did Not Participate In Practice)",
+            "Seattle Seahawks · Zach Charbonnet: Questionable (Knee; Limited Participation in Practice)",
+            "Seattle Seahawks · DeMarcus Lawrence: Out (Shoulder; Did Not Participate In Practice)",
+            "Seattle Seahawks · Ty Okada: Out (Knee; Did Not Participate In Practice)",
+            "Seattle Seahawks · Nehemiah Pritchett: Out (Hamstring; Did Not Participate In Practice)",
+            "Seattle Seahawks · Jarran Reed: Questionable (Toe; Full Participation in Practice)"
           ],
           "sourceIds": [
             "sat-tables",
@@ -579,27 +579,41 @@
       "home": {
         "id": "philadelphia-eagles",
         "name": "Philadelphia Eagles",
-        "record": "4-9-0",
+        "record": "4-10-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 17,
+        "pregameRecord": "4-9-0"
       },
       "away": {
         "id": "seattle-seahawks",
         "name": "Seattle Seahawks",
-        "record": "8-5-0",
+        "record": "9-5-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 25,
+        "pregameRecord": "8-5-0"
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
-      "scoreDetail": "Sat, December 19th at 5:00 PM EST",
-      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
+      "scoreDetail": "Final",
+      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "result": {
+        "verified": true,
+        "marketScope": "full-game-winner",
+        "verifiedAt": "2026-12-20T22:58:59-05:00",
+        "sources": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19SEAPHI-PHI",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19SEAPHI-SEA"
+        ]
+      }
     },
     {
       "id": "chi-buf",
       "kickoff": "2026-12-19T20:20:00-05:00",
-      "status": "scheduled",
+      "status": "final",
       "verifiedAt": "2026-12-17T07:57:51-05:00",
       "scheduleCheckedAt": "2026-12-19T07:58:28-05:00",
       "espnEventId": "401873126",
@@ -636,15 +650,15 @@
           "category": "injuries",
           "summary": "Verified availability; final inactives pending",
           "details": [
-            "Buffalo Bills \u00b7 Keleki Latu: Out (Thumb; Did Not Participate In Practice)",
-            "Buffalo Bills \u00b7 Greg Rousseau: Questionable (Knee; Limited Participation in Practice)",
-            "Chicago Bears \u00b7 Austin Booker: Questionable (Oblique; Limited Participation in Practice)",
-            "Chicago Bears \u00b7 Coby Bryant: Questionable (Knee; Limited Participation in Practice)",
-            "Chicago Bears \u00b7 Hayden Large: Questionable (Abdomen; Full Participation in Practice)",
-            "Chicago Bears \u00b7 Cam Lewis: Out (Ankle; Did Not Participate In Practice)",
-            "Chicago Bears \u00b7 Colston Loveland: Out (Knee; Did Not Participate In Practice)",
-            "Chicago Bears \u00b7 Clark Phillips III: Out (Knee; Did Not Participate In Practice)",
-            "Chicago Bears \u00b7 Ozzy Trapilo: Out (Foot; Did Not Participate In Practice)"
+            "Buffalo Bills · Keleki Latu: Out (Thumb; Did Not Participate In Practice)",
+            "Buffalo Bills · Greg Rousseau: Questionable (Knee; Limited Participation in Practice)",
+            "Chicago Bears · Austin Booker: Questionable (Oblique; Limited Participation in Practice)",
+            "Chicago Bears · Coby Bryant: Questionable (Knee; Limited Participation in Practice)",
+            "Chicago Bears · Hayden Large: Questionable (Abdomen; Full Participation in Practice)",
+            "Chicago Bears · Cam Lewis: Out (Ankle; Did Not Participate In Practice)",
+            "Chicago Bears · Colston Loveland: Out (Knee; Did Not Participate In Practice)",
+            "Chicago Bears · Clark Phillips III: Out (Knee; Did Not Participate In Practice)",
+            "Chicago Bears · Ozzy Trapilo: Out (Foot; Did Not Participate In Practice)"
           ],
           "sourceIds": [
             "sat-tables",
@@ -804,27 +818,41 @@
       "home": {
         "id": "buffalo-bills",
         "name": "Buffalo Bills",
-        "record": "11-2-0",
+        "record": "12-2-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 34,
+        "pregameRecord": "11-2-0"
       },
       "away": {
         "id": "chicago-bears",
         "name": "Chicago Bears",
-        "record": "11-2-0",
+        "record": "11-3-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 28,
+        "pregameRecord": "11-2-0"
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
-      "scoreDetail": "Sat, December 19th at 8:20 PM EST",
-      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
+      "scoreDetail": "Final",
+      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "result": {
+        "verified": true,
+        "marketScope": "full-game-winner",
+        "verifiedAt": "2026-12-20T22:58:59-05:00",
+        "sources": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19CHIBUF-BUF",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19CHIBUF-CHI"
+        ]
+      }
     },
     {
       "id": "mia-gb",
       "kickoff": "2026-12-20T13:00:00-05:00",
-      "status": "scheduled",
+      "status": "final",
       "verifiedAt": "2026-12-17T07:57:51-05:00",
       "scheduleCheckedAt": "2026-12-19T07:58:28-05:00",
       "espnEventId": "401873133",
@@ -861,19 +889,19 @@
           "category": "injuries",
           "summary": "Verified availability; final inactives pending",
           "details": [
-            "Miami Dolphins \u00b7 Malik Willis: Questionable; Limited Participation in Practice",
-            "Green Bay Packers \u00b7 Aaron Banks: Questionable (Elbow, Shoulder; Limited Participation in Practice)",
-            "Green Bay Packers \u00b7 Warren Brinson: Out (Groin; Limited Participation in Practice)",
-            "Green Bay Packers \u00b7 Karl Brooks: Out (Knee; Did Not Participate In Practice)",
-            "Green Bay Packers \u00b7 Brandon Cisse: Out (Ankle; Did Not Participate In Practice)",
-            "Green Bay Packers \u00b7 Kamal Hadden: Questionable (Hamstring; Limited Participation in Practice)",
-            "Green Bay Packers \u00b7 Skyy Moore: Questionable (Rib; Limited Participation in Practice)",
-            "Green Bay Packers \u00b7 Collin Oliver: Out (Calf; Full Participation in Practice)",
-            "Miami Dolphins \u00b7 Zayne Anderson: Questionable (Neck; Full Participation in Practice)",
-            "Miami Dolphins \u00b7 Ollie Gordon II: Questionable (Ankle; Limited Participation in Practice)",
-            "Miami Dolphins \u00b7 Trey Moore: Questionable (Ankle; Limited Participation in Practice)",
-            "Miami Dolphins \u00b7 Dante Trader Jr.: Doubtful (Groin, Quadricep; Did Not Participate In Practice)",
-            "Miami Dolphins \u00b7 Malik Willis: Questionable (Groin; Limited Participation in Practice)"
+            "Miami Dolphins · Malik Willis: Questionable; Limited Participation in Practice",
+            "Green Bay Packers · Aaron Banks: Questionable (Elbow, Shoulder; Limited Participation in Practice)",
+            "Green Bay Packers · Warren Brinson: Out (Groin; Limited Participation in Practice)",
+            "Green Bay Packers · Karl Brooks: Out (Knee; Did Not Participate In Practice)",
+            "Green Bay Packers · Brandon Cisse: Out (Ankle; Did Not Participate In Practice)",
+            "Green Bay Packers · Kamal Hadden: Questionable (Hamstring; Limited Participation in Practice)",
+            "Green Bay Packers · Skyy Moore: Questionable (Rib; Limited Participation in Practice)",
+            "Green Bay Packers · Collin Oliver: Out (Calf; Full Participation in Practice)",
+            "Miami Dolphins · Zayne Anderson: Questionable (Neck; Full Participation in Practice)",
+            "Miami Dolphins · Ollie Gordon II: Questionable (Ankle; Limited Participation in Practice)",
+            "Miami Dolphins · Trey Moore: Questionable (Ankle; Limited Participation in Practice)",
+            "Miami Dolphins · Dante Trader Jr.: Doubtful (Groin, Quadricep; Did Not Participate In Practice)",
+            "Miami Dolphins · Malik Willis: Questionable (Groin; Limited Participation in Practice)"
           ],
           "sourceIds": [
             "sat-tables",
@@ -1066,27 +1094,41 @@
       "home": {
         "id": "green-bay-packers",
         "name": "Green Bay Packers",
-        "record": "7-6-0",
+        "record": "8-6-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 28,
+        "pregameRecord": "7-6-0"
       },
       "away": {
         "id": "miami-dolphins",
         "name": "Miami Dolphins",
-        "record": "1-12-0",
+        "record": "1-13-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 7,
+        "pregameRecord": "1-12-0"
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
-      "scoreDetail": "Sun, December 20th at 1:00 PM EST",
-      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
+      "scoreDetail": "Final",
+      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "result": {
+        "verified": true,
+        "marketScope": "full-game-winner",
+        "verifiedAt": "2026-12-20T22:58:59-05:00",
+        "sources": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20MIAGB-GB",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20MIAGB-MIA"
+        ]
+      }
     },
     {
       "id": "ind-ten",
       "kickoff": "2026-12-20T13:00:00-05:00",
-      "status": "scheduled",
+      "status": "final",
       "verifiedAt": "2026-12-17T07:57:51-05:00",
       "scheduleCheckedAt": "2026-12-19T07:58:28-05:00",
       "espnEventId": "401873131",
@@ -1123,18 +1165,18 @@
           "category": "injuries",
           "summary": "Verified availability; final inactives pending",
           "details": [
-            "Tennessee Titans \u00b7 Truman Jones: Out (Hamstring; Did Not Participate In Practice)",
-            "Tennessee Titans \u00b7 JC Latham: Questionable (Shoulder; Full Participation in Practice)",
-            "Tennessee Titans \u00b7 Peter Skoronski: Questionable (Hamstring; Full Participation in Practice)",
-            "Tennessee Titans \u00b7 Jackson Slater: Questionable (Foot; Full Participation in Practice)",
-            "Tennessee Titans \u00b7 Tommy Townsend: Questionable (Knee, Achilles; Limited Participation in Practice)",
-            "Tennessee Titans \u00b7 James Williams: Questionable (Groin; Full Participation in Practice)",
-            "Indianapolis Colts \u00b7 Micheal Clemons: Questionable (Toe; Full Participation in Practice)",
-            "Indianapolis Colts \u00b7 Johnathan Edwards: Questionable (Illness; Did Not Participate In Practice)",
-            "Indianapolis Colts \u00b7 Arden Key: Out (Ankle; Did Not Participate In Practice)",
-            "Indianapolis Colts \u00b7 Will Mallory: Out (Hamstring; Did Not Participate In Practice)",
-            "Indianapolis Colts \u00b7 Andrew Ogletree: Out (Knee; Did Not Participate In Practice)",
-            "Indianapolis Colts \u00b7 Justin Walley: Questionable (Hip; Did Not Participate In Practice)"
+            "Tennessee Titans · Truman Jones: Out (Hamstring; Did Not Participate In Practice)",
+            "Tennessee Titans · JC Latham: Questionable (Shoulder; Full Participation in Practice)",
+            "Tennessee Titans · Peter Skoronski: Questionable (Hamstring; Full Participation in Practice)",
+            "Tennessee Titans · Jackson Slater: Questionable (Foot; Full Participation in Practice)",
+            "Tennessee Titans · Tommy Townsend: Questionable (Knee, Achilles; Limited Participation in Practice)",
+            "Tennessee Titans · James Williams: Questionable (Groin; Full Participation in Practice)",
+            "Indianapolis Colts · Micheal Clemons: Questionable (Toe; Full Participation in Practice)",
+            "Indianapolis Colts · Johnathan Edwards: Questionable (Illness; Did Not Participate In Practice)",
+            "Indianapolis Colts · Arden Key: Out (Ankle; Did Not Participate In Practice)",
+            "Indianapolis Colts · Will Mallory: Out (Hamstring; Did Not Participate In Practice)",
+            "Indianapolis Colts · Andrew Ogletree: Out (Knee; Did Not Participate In Practice)",
+            "Indianapolis Colts · Justin Walley: Questionable (Hip; Did Not Participate In Practice)"
           ],
           "sourceIds": [
             "sat-tables",
@@ -1327,27 +1369,41 @@
       "home": {
         "id": "tennessee-titans",
         "name": "Tennessee Titans",
-        "record": "2-11-0",
+        "record": "3-11-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 20,
+        "pregameRecord": "2-11-0"
       },
       "away": {
         "id": "indianapolis-colts",
         "name": "Indianapolis Colts",
-        "record": "4-9-0",
+        "record": "4-10-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 14,
+        "pregameRecord": "4-9-0"
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
-      "scoreDetail": "Sun, December 20th at 1:00 PM EST",
-      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
+      "scoreDetail": "Final",
+      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "result": {
+        "verified": true,
+        "marketScope": "full-game-winner",
+        "verifiedAt": "2026-12-20T22:58:59-05:00",
+        "sources": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20INDTEN-TEN",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20INDTEN-IND"
+        ]
+      }
     },
     {
       "id": "cle-nyg",
       "kickoff": "2026-12-20T13:00:00-05:00",
-      "status": "scheduled",
+      "status": "final",
       "verifiedAt": "2026-12-17T07:57:51-05:00",
       "scheduleCheckedAt": "2026-12-19T07:58:28-05:00",
       "espnEventId": "401873130",
@@ -1384,12 +1440,12 @@
           "category": "injuries",
           "summary": "Verified availability; final inactives pending",
           "details": [
-            "New York Giants \u00b7 Korie Black: Questionable (Groin; Full Participation in Practice)",
-            "New York Giants \u00b7 Francis Mauigoa: Out (Shoulder; Did Not Participate In Practice)",
-            "New York Giants \u00b7 Darnell Mooney: Out (Knee; Did Not Participate In Practice)",
-            "Cleveland Browns \u00b7 Denzel Boston: Questionable (Concussion, Quadricep; Limited Participation in Practice)",
-            "Cleveland Browns \u00b7 Mike Hall Jr.: Out (Concussion; Did Not Participate In Practice)",
-            "Cleveland Browns \u00b7 Quinshon Judkins: Out (Concussion; Did Not Participate In Practice)"
+            "New York Giants · Korie Black: Questionable (Groin; Full Participation in Practice)",
+            "New York Giants · Francis Mauigoa: Out (Shoulder; Did Not Participate In Practice)",
+            "New York Giants · Darnell Mooney: Out (Knee; Did Not Participate In Practice)",
+            "Cleveland Browns · Denzel Boston: Questionable (Concussion, Quadricep; Limited Participation in Practice)",
+            "Cleveland Browns · Mike Hall Jr.: Out (Concussion; Did Not Participate In Practice)",
+            "Cleveland Browns · Quinshon Judkins: Out (Concussion; Did Not Participate In Practice)"
           ],
           "sourceIds": [
             "sat-tables",
@@ -1516,27 +1572,41 @@
       "home": {
         "id": "new-york-giants",
         "name": "New York Giants",
-        "record": "7-5-1",
+        "record": "8-5-1",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 21,
+        "pregameRecord": "7-5-1"
       },
       "away": {
         "id": "cleveland-browns",
         "name": "Cleveland Browns",
-        "record": "8-5-0",
+        "record": "8-6-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 13,
+        "pregameRecord": "8-5-0"
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
-      "scoreDetail": "Sun, December 20th at 1:00 PM EST",
-      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
+      "scoreDetail": "Final",
+      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "result": {
+        "verified": true,
+        "marketScope": "full-game-winner",
+        "verifiedAt": "2026-12-20T22:59:03-05:00",
+        "sources": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CLENYG-NYG",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CLENYG-CLE"
+        ]
+      }
     },
     {
       "id": "bal-pit",
       "kickoff": "2026-12-20T13:00:00-05:00",
-      "status": "scheduled",
+      "status": "final",
       "verifiedAt": "2026-12-17T07:57:51-05:00",
       "scheduleCheckedAt": "2026-12-19T07:58:28-05:00",
       "espnEventId": "401873128",
@@ -1573,17 +1643,17 @@
           "category": "injuries",
           "summary": "Verified availability; final inactives pending",
           "details": [
-            "Pittsburgh Steelers \u00b7 Chris Boswell: Questionable (Back; Limited Participation in Practice)",
-            "Pittsburgh Steelers \u00b7 Sean Murphy-Bunting: Out (Quadricep; Did Not Participate In Practice)",
-            "Pittsburgh Steelers \u00b7 Donte Kent: Out (Knee; Full Participation in Practice)",
-            "Pittsburgh Steelers \u00b7 Jack Sawyer: Out (Knee; Limited Participation in Practice)",
-            "Baltimore Ravens \u00b7 Mike Green: Questionable (Foot; Limited Participation in Practice)",
-            "Baltimore Ravens \u00b7 Trey Hendrickson: Out (Elbow; Did Not Participate In Practice)",
-            "Baltimore Ravens \u00b7 Bilhal Kone: Questionable (Quadricep; Full Participation in Practice)",
-            "Baltimore Ravens \u00b7 Tyler Loop: Questionable (Groin; Full Participation in Practice)",
-            "Baltimore Ravens \u00b7 Keyon Martin: Out (Concussion; Did Not Participate In Practice)",
-            "Baltimore Ravens \u00b7 Devontez Walker: Out (Knee; Did Not Participate In Practice)",
-            "Baltimore Ravens \u00b7 Nate Wiggins: Out (Concussion; Did Not Participate In Practice)"
+            "Pittsburgh Steelers · Chris Boswell: Questionable (Back; Limited Participation in Practice)",
+            "Pittsburgh Steelers · Sean Murphy-Bunting: Out (Quadricep; Did Not Participate In Practice)",
+            "Pittsburgh Steelers · Donte Kent: Out (Knee; Full Participation in Practice)",
+            "Pittsburgh Steelers · Jack Sawyer: Out (Knee; Limited Participation in Practice)",
+            "Baltimore Ravens · Mike Green: Questionable (Foot; Limited Participation in Practice)",
+            "Baltimore Ravens · Trey Hendrickson: Out (Elbow; Did Not Participate In Practice)",
+            "Baltimore Ravens · Bilhal Kone: Questionable (Quadricep; Full Participation in Practice)",
+            "Baltimore Ravens · Tyler Loop: Questionable (Groin; Full Participation in Practice)",
+            "Baltimore Ravens · Keyon Martin: Out (Concussion; Did Not Participate In Practice)",
+            "Baltimore Ravens · Devontez Walker: Out (Knee; Did Not Participate In Practice)",
+            "Baltimore Ravens · Nate Wiggins: Out (Concussion; Did Not Participate In Practice)"
           ],
           "sourceIds": [
             "sat-tables",
@@ -1765,27 +1835,41 @@
       "home": {
         "id": "pittsburgh-steelers",
         "name": "Pittsburgh Steelers",
-        "record": "8-5-0",
+        "record": "8-5-1",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 13,
+        "pregameRecord": "8-5-0"
       },
       "away": {
         "id": "baltimore-ravens",
         "name": "Baltimore Ravens",
-        "record": "4-9-0",
+        "record": "4-9-1",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 13,
+        "pregameRecord": "4-9-0"
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
-      "scoreDetail": "Sun, December 20th at 1:00 PM EST",
-      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
+      "scoreDetail": "Final/OT",
+      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "result": {
+        "verified": false,
+        "marketScope": "full-game-winner",
+        "verifiedAt": "2026-12-20T22:59:03-05:00",
+        "sources": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20BALPIT-PIT",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20BALPIT-BAL"
+        ]
+      }
     },
     {
       "id": "no-tb",
       "kickoff": "2026-12-20T13:00:00-05:00",
-      "status": "scheduled",
+      "status": "final",
       "verifiedAt": "2026-12-17T07:57:51-05:00",
       "scheduleCheckedAt": "2026-12-19T07:58:28-05:00",
       "espnEventId": "401873134",
@@ -1822,17 +1906,17 @@
           "category": "injuries",
           "summary": "Verified availability; final inactives pending",
           "details": [
-            "New Orleans Saints \u00b7 Tyler Shough: Out; Did Not Participate In Practice",
-            "Tampa Bay Buccaneers \u00b7 Alex Anzalone: Questionable (Ankle; Full Participation in Practice)",
-            "Tampa Bay Buccaneers \u00b7 Bucky Irving: Out (Ankle, Not injury related - personal matter; Did Not Participate In Practice)",
-            "Tampa Bay Buccaneers \u00b7 Justin Skule: Out (Calf; Did Not Participate In Practice)",
-            "Tampa Bay Buccaneers \u00b7 Antoine Winfield Jr.: Out (Ankle; Did Not Participate In Practice)",
-            "New Orleans Saints \u00b7 Barion Brown: Out (Knee; Did Not Participate In Practice)",
-            "New Orleans Saints \u00b7 Kaden Elliss: Questionable (Hamstring; Limited Participation in Practice)",
-            "New Orleans Saints \u00b7 Martin Emerson: Out (Shin; Did Not Participate In Practice)",
-            "New Orleans Saints \u00b7 Tyler Shough: Out (Shoulder; Did Not Participate In Practice)",
-            "New Orleans Saints \u00b7 Isaiah Stalbird: Questionable (Illness; Limited Participation in Practice)",
-            "New Orleans Saints \u00b7 Pete Werner: Out (Hamstring; Did Not Participate In Practice)"
+            "New Orleans Saints · Tyler Shough: Out; Did Not Participate In Practice",
+            "Tampa Bay Buccaneers · Alex Anzalone: Questionable (Ankle; Full Participation in Practice)",
+            "Tampa Bay Buccaneers · Bucky Irving: Out (Ankle, Not injury related - personal matter; Did Not Participate In Practice)",
+            "Tampa Bay Buccaneers · Justin Skule: Out (Calf; Did Not Participate In Practice)",
+            "Tampa Bay Buccaneers · Antoine Winfield Jr.: Out (Ankle; Did Not Participate In Practice)",
+            "New Orleans Saints · Barion Brown: Out (Knee; Did Not Participate In Practice)",
+            "New Orleans Saints · Kaden Elliss: Questionable (Hamstring; Limited Participation in Practice)",
+            "New Orleans Saints · Martin Emerson: Out (Shin; Did Not Participate In Practice)",
+            "New Orleans Saints · Tyler Shough: Out (Shoulder; Did Not Participate In Practice)",
+            "New Orleans Saints · Isaiah Stalbird: Questionable (Illness; Limited Participation in Practice)",
+            "New Orleans Saints · Pete Werner: Out (Hamstring; Did Not Participate In Practice)"
           ],
           "sourceIds": [
             "sat-tables",
@@ -2003,27 +2087,41 @@
       "home": {
         "id": "tampa-bay-buccaneers",
         "name": "Tampa Bay Buccaneers",
-        "record": "5-8-0",
+        "record": "5-9-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 20,
+        "pregameRecord": "5-8-0"
       },
       "away": {
         "id": "new-orleans-saints",
         "name": "New Orleans Saints",
-        "record": "3-10-0",
+        "record": "4-10-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 32,
+        "pregameRecord": "3-10-0"
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
-      "scoreDetail": "Sun, December 20th at 1:00 PM EST",
-      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
+      "scoreDetail": "Final",
+      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "result": {
+        "verified": true,
+        "marketScope": "full-game-winner",
+        "verifiedAt": "2026-12-20T22:59:03-05:00",
+        "sources": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NOTB-TB",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NOTB-NO"
+        ]
+      }
     },
     {
       "id": "atl-wsh",
       "kickoff": "2026-12-20T13:00:00-05:00",
-      "status": "scheduled",
+      "status": "final",
       "verifiedAt": "2026-12-17T07:57:51-05:00",
       "scheduleCheckedAt": "2026-12-19T07:58:28-05:00",
       "espnEventId": "401873127",
@@ -2060,16 +2158,16 @@
           "category": "injuries",
           "summary": "Verified availability; final inactives pending",
           "details": [
-            "Washington Commanders \u00b7 Jayden Daniels: no final designation listed; Full Participation in Practice",
-            "Washington Commanders \u00b7 Dyami Brown: Out (Knee; Did Not Participate In Practice)",
-            "Washington Commanders \u00b7 Sam Cosmi: Questionable (Ankle, Knee; Limited Participation in Practice)",
-            "Washington Commanders \u00b7 Charles Omenihu: Out (Calf; Did Not Participate In Practice)",
-            "Washington Commanders \u00b7 Antonio Williams: Questionable (Knee; Full Participation in Practice)",
-            "Atlanta Falcons \u00b7 Billy Bowman Jr.: Out (Hamstring; Did Not Participate In Practice)",
-            "Atlanta Falcons \u00b7 DeMarcco Hellams: Questionable (Foot; Did Not Participate In Practice)",
-            "Atlanta Falcons \u00b7 LaCale London: Questionable (Hip; Limited Participation in Practice)",
-            "Atlanta Falcons \u00b7 Brian Robinson: Questionable (Hamstring; Limited Participation in Practice)",
-            "Atlanta Falcons \u00b7 Josh Woods: Questionable (Back; Limited Participation in Practice)"
+            "Washington Commanders · Jayden Daniels: no final designation listed; Full Participation in Practice",
+            "Washington Commanders · Dyami Brown: Out (Knee; Did Not Participate In Practice)",
+            "Washington Commanders · Sam Cosmi: Questionable (Ankle, Knee; Limited Participation in Practice)",
+            "Washington Commanders · Charles Omenihu: Out (Calf; Did Not Participate In Practice)",
+            "Washington Commanders · Antonio Williams: Questionable (Knee; Full Participation in Practice)",
+            "Atlanta Falcons · Billy Bowman Jr.: Out (Hamstring; Did Not Participate In Practice)",
+            "Atlanta Falcons · DeMarcco Hellams: Questionable (Foot; Did Not Participate In Practice)",
+            "Atlanta Falcons · LaCale London: Questionable (Hip; Limited Participation in Practice)",
+            "Atlanta Falcons · Brian Robinson: Questionable (Hamstring; Limited Participation in Practice)",
+            "Atlanta Falcons · Josh Woods: Questionable (Back; Limited Participation in Practice)"
           ],
           "sourceIds": [
             "sat-tables",
@@ -2240,27 +2338,41 @@
       "home": {
         "id": "washington-commanders",
         "name": "Washington Commanders",
-        "record": "6-6-1",
+        "record": "6-7-1",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 21,
+        "pregameRecord": "6-6-1"
       },
       "away": {
         "id": "atlanta-falcons",
         "name": "Atlanta Falcons",
-        "record": "3-10-0",
+        "record": "4-10-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 22,
+        "pregameRecord": "3-10-0"
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
-      "scoreDetail": "Sun, December 20th at 1:00 PM EST",
-      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
+      "scoreDetail": "Final",
+      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "result": {
+        "verified": true,
+        "marketScope": "full-game-winner",
+        "verifiedAt": "2026-12-20T22:59:03-05:00",
+        "sources": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20ATLWAS-WAS",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20ATLWAS-ATL"
+        ]
+      }
     },
     {
       "id": "cin-car",
       "kickoff": "2026-12-20T13:00:00-05:00",
-      "status": "scheduled",
+      "status": "final",
       "verifiedAt": "2026-12-17T07:57:51-05:00",
       "scheduleCheckedAt": "2026-12-19T07:58:28-05:00",
       "espnEventId": "401873129",
@@ -2297,17 +2409,17 @@
           "category": "injuries",
           "summary": "Verified availability; final inactives pending",
           "details": [
-            "Carolina Panthers \u00b7 Bryce Young: no final designation listed; Full Participation in Practice",
-            "Cincinnati Bengals \u00b7 Joe Burrow: no final designation listed; Limited Participation in Practice",
-            "Carolina Panthers \u00b7 Ikem Ekwonu: Questionable (Knee; Limited Participation in Practice)",
-            "Carolina Panthers \u00b7 Feleipe Franks: Out (Wrist; Did Not Participate In Practice)",
-            "Carolina Panthers \u00b7 Jaycee Horn: Questionable (Quadricep; Limited Participation in Practice)",
-            "Carolina Panthers \u00b7 Patrick Jones II: Out (Ankle; Did Not Participate In Practice)",
-            "Carolina Panthers \u00b7 Damien Lewis: Questionable (Ankle; Limited Participation in Practice)",
-            "Carolina Panthers \u00b7 Devin Lloyd: Out (Groin; Did Not Participate In Practice)",
-            "Carolina Panthers \u00b7 Darren Waller: Doubtful (Knee; Did Not Participate In Practice)",
-            "Cincinnati Bengals \u00b7 Oren Burks: Doubtful (Groin; Full Participation in Practice)",
-            "Cincinnati Bengals \u00b7 Samaje Perine: Questionable (Hip; Did Not Participate In Practice)"
+            "Carolina Panthers · Bryce Young: no final designation listed; Full Participation in Practice",
+            "Cincinnati Bengals · Joe Burrow: no final designation listed; Limited Participation in Practice",
+            "Carolina Panthers · Ikem Ekwonu: Questionable (Knee; Limited Participation in Practice)",
+            "Carolina Panthers · Feleipe Franks: Out (Wrist; Did Not Participate In Practice)",
+            "Carolina Panthers · Jaycee Horn: Questionable (Quadricep; Limited Participation in Practice)",
+            "Carolina Panthers · Patrick Jones II: Out (Ankle; Did Not Participate In Practice)",
+            "Carolina Panthers · Damien Lewis: Questionable (Ankle; Limited Participation in Practice)",
+            "Carolina Panthers · Devin Lloyd: Out (Groin; Did Not Participate In Practice)",
+            "Carolina Panthers · Darren Waller: Doubtful (Knee; Did Not Participate In Practice)",
+            "Cincinnati Bengals · Oren Burks: Doubtful (Groin; Full Participation in Practice)",
+            "Cincinnati Bengals · Samaje Perine: Questionable (Hip; Did Not Participate In Practice)"
           ],
           "sourceIds": [
             "sat-tables",
@@ -2489,27 +2601,41 @@
       "home": {
         "id": "carolina-panthers",
         "name": "Carolina Panthers",
-        "record": "7-6-0",
+        "record": "8-6-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 45,
+        "pregameRecord": "7-6-0"
       },
       "away": {
         "id": "cincinnati-bengals",
         "name": "Cincinnati Bengals",
-        "record": "9-4-0",
+        "record": "9-5-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 20,
+        "pregameRecord": "9-4-0"
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
-      "scoreDetail": "Sun, December 20th at 1:00 PM EST",
-      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
+      "scoreDetail": "Final",
+      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "result": {
+        "verified": true,
+        "marketScope": "full-game-winner",
+        "verifiedAt": "2026-12-20T22:59:07-05:00",
+        "sources": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CINCAR-CAR",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CINCAR-CIN"
+        ]
+      }
     },
     {
       "id": "jax-hou",
       "kickoff": "2026-12-20T13:00:00-05:00",
-      "status": "scheduled",
+      "status": "final",
       "verifiedAt": "2026-12-17T07:57:51-05:00",
       "scheduleCheckedAt": "2026-12-19T07:58:28-05:00",
       "espnEventId": "401873132",
@@ -2546,18 +2672,18 @@
           "category": "injuries",
           "summary": "Verified availability; final inactives pending",
           "details": [
-            "Jacksonville Jaguars \u00b7 Trevor Lawrence: Out; Did Not Participate In Practice",
-            "Houston Texans \u00b7 Christian Barmore: Questionable (Knee; Limited Participation in Practice)",
-            "Houston Texans \u00b7 Trent Brown: Questionable (Finger; Full Participation in Practice)",
-            "Houston Texans \u00b7 Aireontae Ersery: Questionable (Groin; Full Participation in Practice)",
-            "Houston Texans \u00b7 Logan Hall: Questionable (Knee; Limited Participation in Practice)",
-            "Houston Texans \u00b7 Jake Hansen: Questionable (Back; Full Participation in Practice)",
-            "Houston Texans \u00b7 Ed Ingram: Out (Ankle; Did Not Participate In Practice)",
-            "Houston Texans \u00b7 Marlin Klein: Out (Concussion; Did Not Participate In Practice)",
-            "Houston Texans \u00b7 Henry To'oTo'o: Questionable (Hand; Did Not Participate In Practice)",
-            "Jacksonville Jaguars \u00b7 Trevor Lawrence: Out (Concussion; Did Not Participate In Practice)",
-            "Jacksonville Jaguars \u00b7 Jalen McLeod: Out (Concussion; Did Not Participate In Practice)",
-            "Jacksonville Jaguars \u00b7 Kaevon Merriweather: Questionable (Foot; Limited Participation in Practice)"
+            "Jacksonville Jaguars · Trevor Lawrence: Out; Did Not Participate In Practice",
+            "Houston Texans · Christian Barmore: Questionable (Knee; Limited Participation in Practice)",
+            "Houston Texans · Trent Brown: Questionable (Finger; Full Participation in Practice)",
+            "Houston Texans · Aireontae Ersery: Questionable (Groin; Full Participation in Practice)",
+            "Houston Texans · Logan Hall: Questionable (Knee; Limited Participation in Practice)",
+            "Houston Texans · Jake Hansen: Questionable (Back; Full Participation in Practice)",
+            "Houston Texans · Ed Ingram: Out (Ankle; Did Not Participate In Practice)",
+            "Houston Texans · Marlin Klein: Out (Concussion; Did Not Participate In Practice)",
+            "Houston Texans · Henry To'oTo'o: Questionable (Hand; Did Not Participate In Practice)",
+            "Jacksonville Jaguars · Trevor Lawrence: Out (Concussion; Did Not Participate In Practice)",
+            "Jacksonville Jaguars · Jalen McLeod: Out (Concussion; Did Not Participate In Practice)",
+            "Jacksonville Jaguars · Kaevon Merriweather: Questionable (Foot; Limited Participation in Practice)"
           ],
           "sourceIds": [
             "sat-tables",
@@ -2739,27 +2865,41 @@
       "home": {
         "id": "houston-texans",
         "name": "Houston Texans",
-        "record": "5-8-0",
+        "record": "5-9-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 10,
+        "pregameRecord": "5-8-0"
       },
       "away": {
         "id": "jacksonville-jaguars",
         "name": "Jacksonville Jaguars",
-        "record": "9-4-0",
+        "record": "10-4-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 16,
+        "pregameRecord": "9-4-0"
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
-      "scoreDetail": "Sun, December 20th at 1:00 PM EST",
-      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
+      "scoreDetail": "Final",
+      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "result": {
+        "verified": true,
+        "marketScope": "full-game-winner",
+        "verifiedAt": "2026-12-20T22:59:07-05:00",
+        "sources": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20JACHOU-HOU",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20JACHOU-JAC"
+        ]
+      }
     },
     {
       "id": "nyj-ari",
       "kickoff": "2026-12-20T16:05:00-05:00",
-      "status": "scheduled",
+      "status": "final",
       "verifiedAt": "2026-12-17T07:57:51-05:00",
       "scheduleCheckedAt": "2026-12-19T07:58:28-05:00",
       "espnEventId": "401873135",
@@ -2796,15 +2936,15 @@
           "category": "injuries",
           "summary": "Verified availability; final inactives pending",
           "details": [
-            "Arizona Cardinals \u00b7 Carson Beck: Questionable; Limited Participation in Practice",
-            "Arizona Cardinals \u00b7 Carson Beck: Questionable (Back; Limited Participation in Practice)",
-            "Arizona Cardinals \u00b7 Jeremiyah Love: Questionable (Ankle; Limited Participation in Practice)",
-            "Arizona Cardinals \u00b7 Teagan Quitoriano: Questionable (Hamstring; Limited Participation in Practice)",
-            "Arizona Cardinals \u00b7 Wydett Williams Jr.: Questionable (Knee; Did Not Participate In Practice)",
-            "New York Jets \u00b7 Tyler Baron: Out (Knee; Limited Participation in Practice)",
-            "New York Jets \u00b7 Anez Cooper: Out (Shoulder; Full Participation in Practice)",
-            "New York Jets \u00b7 Marcelino McCrary-Ball: Questionable (Ankle; Full Participation in Practice)",
-            "New York Jets \u00b7 Max Mitchell: Questionable (Concussion; Full Participation in Practice)"
+            "Arizona Cardinals · Carson Beck: Questionable; Limited Participation in Practice",
+            "Arizona Cardinals · Carson Beck: Questionable (Back; Limited Participation in Practice)",
+            "Arizona Cardinals · Jeremiyah Love: Questionable (Ankle; Limited Participation in Practice)",
+            "Arizona Cardinals · Teagan Quitoriano: Questionable (Hamstring; Limited Participation in Practice)",
+            "Arizona Cardinals · Wydett Williams Jr.: Questionable (Knee; Did Not Participate In Practice)",
+            "New York Jets · Tyler Baron: Out (Knee; Limited Participation in Practice)",
+            "New York Jets · Anez Cooper: Out (Shoulder; Full Participation in Practice)",
+            "New York Jets · Marcelino McCrary-Ball: Questionable (Ankle; Full Participation in Practice)",
+            "New York Jets · Max Mitchell: Questionable (Concussion; Full Participation in Practice)"
           ],
           "sourceIds": [
             "sat-tables",
@@ -2953,27 +3093,41 @@
       "home": {
         "id": "arizona-cardinals",
         "name": "Arizona Cardinals",
-        "record": "4-9-0",
+        "record": "4-10-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 14,
+        "pregameRecord": "4-9-0"
       },
       "away": {
         "id": "new-york-jets",
         "name": "New York Jets",
-        "record": "4-9-0",
+        "record": "5-9-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 35,
+        "pregameRecord": "4-9-0"
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
-      "scoreDetail": "Sun, December 20th at 4:05 PM EST",
-      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
+      "scoreDetail": "Final",
+      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "result": {
+        "verified": true,
+        "marketScope": "full-game-winner",
+        "verifiedAt": "2026-12-20T22:59:07-05:00",
+        "sources": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NYJARI-ARI",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NYJARI-NYJ"
+        ]
+      }
     },
     {
       "id": "den-lv",
       "kickoff": "2026-12-20T16:25:00-05:00",
-      "status": "scheduled",
+      "status": "final",
       "verifiedAt": "2026-12-17T07:57:51-05:00",
       "scheduleCheckedAt": "2026-12-19T07:58:28-05:00",
       "espnEventId": "401873137",
@@ -3010,11 +3164,11 @@
           "category": "injuries",
           "summary": "Verified availability; final inactives pending",
           "details": [
-            "Las Vegas Raiders \u00b7 Jack Bech: Questionable (Concussion, Neck; Did Not Participate In Practice)",
-            "Las Vegas Raiders \u00b7 Darrell Luter Jr.: Questionable (Hamstring; Full Participation in Practice)",
-            "Las Vegas Raiders \u00b7 JJ Pegues: Questionable (Elbow; Full Participation in Practice)",
-            "Las Vegas Raiders \u00b7 Trey Zuhn III: Questionable (Illness; Did Not Participate In Practice)",
-            "Denver Broncos \u00b7 Jonathon Cooper: Out (Ankle; Did Not Participate In Practice)"
+            "Las Vegas Raiders · Jack Bech: Questionable (Concussion, Neck; Did Not Participate In Practice)",
+            "Las Vegas Raiders · Darrell Luter Jr.: Questionable (Hamstring; Full Participation in Practice)",
+            "Las Vegas Raiders · JJ Pegues: Questionable (Elbow; Full Participation in Practice)",
+            "Las Vegas Raiders · Trey Zuhn III: Questionable (Illness; Did Not Participate In Practice)",
+            "Denver Broncos · Jonathon Cooper: Out (Ankle; Did Not Participate In Practice)"
           ],
           "sourceIds": [
             "sat-tables",
@@ -3130,27 +3284,41 @@
       "home": {
         "id": "las-vegas-raiders",
         "name": "Las Vegas Raiders",
-        "record": "5-8-0",
+        "record": "5-9-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 30,
+        "pregameRecord": "5-8-0"
       },
       "away": {
         "id": "denver-broncos",
         "name": "Denver Broncos",
-        "record": "10-3-0",
+        "record": "11-3-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 31,
+        "pregameRecord": "10-3-0"
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
-      "scoreDetail": "Sun, December 20th at 4:25 PM EST",
-      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
+      "scoreDetail": "Final",
+      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "result": {
+        "verified": true,
+        "marketScope": "full-game-winner",
+        "verifiedAt": "2026-12-20T22:59:07-05:00",
+        "sources": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DENLV-LV",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DENLV-DEN"
+        ]
+      }
     },
     {
       "id": "dal-lar",
       "kickoff": "2026-12-20T16:25:00-05:00",
-      "status": "scheduled",
+      "status": "final",
       "verifiedAt": "2026-12-17T07:57:51-05:00",
       "scheduleCheckedAt": "2026-12-19T07:58:28-05:00",
       "espnEventId": "401873136",
@@ -3187,12 +3355,12 @@
           "category": "injuries",
           "summary": "Verified availability; final inactives pending",
           "details": [
-            "Los Angeles Rams \u00b7 Matthew Stafford: no final designation listed; Full Participation in Practice",
-            "Los Angeles Rams \u00b7 Myles Garrett: Questionable (Knee; Limited Participation in Practice)",
-            "Los Angeles Rams \u00b7 Omar Speights: Out (Knee; Did Not Participate In Practice)",
-            "Los Angeles Rams \u00b7 Josh Wallace: Out (Hamstring; Did Not Participate In Practice)",
-            "Dallas Cowboys \u00b7 Jake Ferguson: Questionable (Knee, Ankle; Limited Participation in Practice)",
-            "Dallas Cowboys \u00b7 KaVontae Turpin: Questionable (Toe; Limited Participation in Practice)"
+            "Los Angeles Rams · Matthew Stafford: no final designation listed; Full Participation in Practice",
+            "Los Angeles Rams · Myles Garrett: Questionable (Knee; Limited Participation in Practice)",
+            "Los Angeles Rams · Omar Speights: Out (Knee; Did Not Participate In Practice)",
+            "Los Angeles Rams · Josh Wallace: Out (Hamstring; Did Not Participate In Practice)",
+            "Dallas Cowboys · Jake Ferguson: Questionable (Knee, Ankle; Limited Participation in Practice)",
+            "Dallas Cowboys · KaVontae Turpin: Questionable (Toe; Limited Participation in Practice)"
           ],
           "sourceIds": [
             "sat-tables",
@@ -3319,27 +3487,41 @@
       "home": {
         "id": "los-angeles-rams",
         "name": "Los Angeles Rams",
-        "record": "7-6-0",
+        "record": "8-6-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 30,
+        "pregameRecord": "7-6-0"
       },
       "away": {
         "id": "dallas-cowboys",
         "name": "Dallas Cowboys",
-        "record": "5-8-0",
+        "record": "5-9-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
-        "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordAsOf": "2026-12-20T22:58:56-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 23,
+        "pregameRecord": "5-8-0"
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
-      "scoreDetail": "Sun, December 20th at 4:25 PM EST",
-      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
+      "scoreDetail": "Final",
+      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "result": {
+        "verified": true,
+        "marketScope": "full-game-winner",
+        "verifiedAt": "2026-12-20T22:59:10-05:00",
+        "sources": [
+          "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DALLAR-LAR",
+          "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DALLAR-DAL"
+        ]
+      }
     },
     {
       "id": "det-min",
       "kickoff": "2026-12-20T20:20:00-05:00",
-      "status": "scheduled",
+      "status": "live",
       "verifiedAt": "2026-12-17T07:57:51-05:00",
       "scheduleCheckedAt": "2026-12-19T07:58:28-05:00",
       "espnEventId": "401873138",
@@ -3376,16 +3558,16 @@
           "category": "injuries",
           "summary": "Verified availability; final inactives pending",
           "details": [
-            "Minnesota Vikings \u00b7 T.J. Hockenson: Questionable (Chest, Illness; Limited Participation in Practice)",
-            "Detroit Lions \u00b7 DeAndre Carter: Questionable (Abdomen; Limited Participation in Practice)",
-            "Detroit Lions \u00b7 Devin Cochran: Out (Knee; Did Not Participate In Practice)",
-            "Detroit Lions \u00b7 Thomas Harper: Out (Ankle; Full Participation in Practice)",
-            "Detroit Lions \u00b7 Tyler Lacy: Out (Shoulder; Did Not Participate In Practice)",
-            "Detroit Lions \u00b7 Giovanni Manu: Out (Achilles; Full Participation in Practice)",
-            "Detroit Lions \u00b7 Blake Miller: Out (Knee; Did Not Participate In Practice)",
-            "Detroit Lions \u00b7 Isiah Pacheco: Out (Ankle; Did Not Participate In Practice)",
-            "Detroit Lions \u00b7 Ennis Rakestraw Jr.: Questionable (Shoulder; Limited Participation in Practice)",
-            "Detroit Lions \u00b7 Sione Vaki: Out (Concussion; Did Not Participate In Practice)"
+            "Minnesota Vikings · T.J. Hockenson: Questionable (Chest, Illness; Limited Participation in Practice)",
+            "Detroit Lions · DeAndre Carter: Questionable (Abdomen; Limited Participation in Practice)",
+            "Detroit Lions · Devin Cochran: Out (Knee; Did Not Participate In Practice)",
+            "Detroit Lions · Thomas Harper: Out (Ankle; Full Participation in Practice)",
+            "Detroit Lions · Tyler Lacy: Out (Shoulder; Did Not Participate In Practice)",
+            "Detroit Lions · Giovanni Manu: Out (Achilles; Full Participation in Practice)",
+            "Detroit Lions · Blake Miller: Out (Knee; Did Not Participate In Practice)",
+            "Detroit Lions · Isiah Pacheco: Out (Ankle; Did Not Participate In Practice)",
+            "Detroit Lions · Ennis Rakestraw Jr.: Questionable (Shoulder; Limited Participation in Practice)",
+            "Detroit Lions · Sione Vaki: Out (Concussion; Did Not Participate In Practice)"
           ],
           "sourceIds": [
             "sat-tables",
@@ -3559,7 +3741,8 @@
         "record": "10-3-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
         "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 17
       },
       "away": {
         "id": "detroit-lions",
@@ -3567,10 +3750,11 @@
         "record": "10-3-0",
         "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
         "recordAsOf": "2026-12-19T07:58:28-05:00",
-        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+        "score": 27
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
-      "scoreDetail": "Sun, December 20th at 8:20 PM EST",
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
+      "scoreDetail": "5:17 - 4th Quarter",
       "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
     },
     {
@@ -3664,49 +3848,330 @@
             "sat-KXNFLGAME-26DEC21NEKC-NE"
           ],
           "asOf": "2026-12-19T08:00:41-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Timestamped Monday pregame update: final designations and Sunday downgrade",
+          "details": [
+            "Sunday pregame update: TreVeyon Henderson downgraded OUT. Drake Maye and Caleb Lomu also OUT; Tommy DeVito and DeMario Douglas QUESTIONABLE.",
+            "Kansas City lists Jeff Bassa, Bryson Eason, Jaylon Moore, Omarr Norman-Lott and L’Jarius Sneed QUESTIONABLE. Patrick Mahomes practiced fully Saturday with no game designation.",
+            "Final inactives and reserve activations remain pending. Original Kansas City lean remains unchanged."
+          ],
+          "sourceIds": [
+            "sun-patriots",
+            "sun-chiefs"
+          ],
+          "asOf": "2026-12-20T22:59:46-05:00"
         }
       ],
       "availability": [
         {
           "team": "Kansas City Chiefs",
+          "name": "Jeff Bassa",
+          "position": "LB",
+          "status": "Questionable",
+          "note": "Ankle / Shoulder; Saturday: LP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "Kansas City Chiefs",
+          "name": "Creed Humphrey",
+          "position": "C",
+          "status": "No game designation listed",
+          "note": "Ankle; Saturday: FP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "Kansas City Chiefs",
+          "name": "Josh Downs",
+          "position": "WR",
+          "status": "No game designation listed",
+          "note": "Hip; Saturday: FP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "Kansas City Chiefs",
+          "name": "Josh Ezeudu",
+          "position": "OL",
+          "status": "No game designation listed",
+          "note": "Foot; Saturday: FP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "Kansas City Chiefs",
           "name": "Patrick Mahomes",
           "position": "QB",
-          "status": "Final designation pending",
-          "note": "Knee / Hamstring; Full",
+          "status": "No game designation listed",
+          "note": "Knee / Hamstring; Saturday: FP",
           "sourceIds": [
-            "sat-monday"
+            "sun-chiefs",
+            "sun-patriots"
           ],
-          "asOf": "2026-12-19T07:58:29-05:00"
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "Kansas City Chiefs",
+          "name": "Jaylon Moore",
+          "position": "OL",
+          "status": "Questionable",
+          "note": "Ankle; Saturday: LP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "Kansas City Chiefs",
+          "name": "Omarr Norman-Lott",
+          "position": "DT",
+          "status": "Questionable",
+          "note": "Knee; Saturday: LP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "Kansas City Chiefs",
+          "name": "Rashee Rice",
+          "position": "WR",
+          "status": "No game designation listed",
+          "note": "Knee / Hamstring; Saturday: FP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "Kansas City Chiefs",
+          "name": "Trey Smith",
+          "position": "G",
+          "status": "No game designation listed",
+          "note": "Ankle; Saturday: FP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "Kansas City Chiefs",
+          "name": "L'Jarius Sneed",
+          "position": "CB",
+          "status": "Questionable",
+          "note": "Knee; Saturday: FP; reserve activation not confirmed",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "Kansas City Chiefs",
+          "name": "Jaydn Ott",
+          "position": "RB",
+          "status": "No game designation listed",
+          "note": "Illness; Saturday: FP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "Kansas City Chiefs",
+          "name": "Bryson Eason",
+          "position": "DT",
+          "status": "Questionable",
+          "note": "Illness; Saturday: DNP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
         },
         {
           "team": "New England Patriots",
-          "name": "Tommy DeVito",
-          "position": "QB",
-          "status": "Final designation pending",
-          "note": "Chest; Limited",
+          "name": "Cory Durden",
+          "position": "DL",
+          "status": "No game designation listed",
+          "note": "Illness; Saturday: FP",
           "sourceIds": [
-            "sat-monday"
+            "sun-chiefs",
+            "sun-patriots"
           ],
-          "asOf": "2026-12-19T07:58:29-05:00"
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "New England Patriots",
+          "name": "Caleb Lomu",
+          "position": "T",
+          "status": "Out",
+          "note": "Knee; Saturday: DNP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
         },
         {
           "team": "New England Patriots",
           "name": "Drake Maye",
           "position": "QB",
-          "status": "Final designation pending",
-          "note": "Fibula; Did not participate",
+          "status": "Out",
+          "note": "Fibula; Saturday: DNP",
           "sourceIds": [
-            "sat-monday"
+            "sun-chiefs",
+            "sun-patriots"
           ],
-          "asOf": "2026-12-19T07:58:29-05:00"
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "New England Patriots",
+          "name": "Will Campbell",
+          "position": "T",
+          "status": "No game designation listed",
+          "note": "Ankle; Saturday: FP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "New England Patriots",
+          "name": "Tommy DeVito",
+          "position": "QB",
+          "status": "Questionable",
+          "note": "Chest; Saturday: LP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "New England Patriots",
+          "name": "DeMario Douglas",
+          "position": "WR",
+          "status": "Questionable",
+          "note": "Ankle / Hip; Saturday: LP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "New England Patriots",
+          "name": "Reggie Gilliam",
+          "position": "FB",
+          "status": "No game designation listed",
+          "note": "Knee / Back; Saturday: FP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "New England Patriots",
+          "name": "TreVeyon Henderson",
+          "position": "RB",
+          "status": "Out",
+          "note": "Illness; Saturday: FP; reserve activation not confirmed; Sunday downgrade verified by Patriots",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "New England Patriots",
+          "name": "Morgan Moses",
+          "position": "OT",
+          "status": "No game designation listed",
+          "note": "Knee; Saturday: FP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "New England Patriots",
+          "name": "Darius Muasau",
+          "position": "LB",
+          "status": "No game designation listed",
+          "note": "Shoulder; Saturday: FP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "New England Patriots",
+          "name": "Matt Pryor",
+          "position": "G",
+          "status": "No game designation listed",
+          "note": "Thumb; Saturday: FP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "New England Patriots",
+          "name": "Rhamondre Stevenson",
+          "position": "RB",
+          "status": "No game designation listed",
+          "note": "Knee; Saturday: FP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
+        },
+        {
+          "team": "New England Patriots",
+          "name": "Charles Woods",
+          "position": "CB",
+          "status": "No game designation listed",
+          "note": "Ankle; Saturday: FP",
+          "sourceIds": [
+            "sun-chiefs",
+            "sun-patriots"
+          ],
+          "asOf": "2026-12-20T22:58:56-05:00"
         }
       ],
-      "researchReviewedAt": "2026-12-19T08:00:41-05:00",
+      "researchReviewedAt": "2026-12-20T22:59:46-05:00",
       "researchLimitations": [
         "Final inactives and confirmed starters pending",
         "Weather/roof status and opponent-adjusted schedule strength unverified",
         "Qualitative analysis only; calibrated probabilities and executable combo pricing unavailable",
-        "Monday final injury designations pending"
+        "Monday final inactives and reserve activations pending"
       ],
       "home": {
         "id": "kansas-city-chiefs",
@@ -3724,9 +4189,126 @@
         "recordAsOf": "2026-12-19T07:58:28-05:00",
         "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
       },
-      "scoreCheckedAt": "2026-12-19T07:58:28-05:00",
+      "scoreCheckedAt": "2026-12-20T22:58:56-05:00",
       "scoreDetail": "Mon, December 21st at 8:15 PM EST",
-      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000"
+      "scoreSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "availabilityHistory": [
+        {
+          "asOf": "2026-12-19T08:00:41-05:00",
+          "availability": [
+            {
+              "team": "Kansas City Chiefs",
+              "name": "Patrick Mahomes",
+              "position": "QB",
+              "status": "Final designation pending",
+              "note": "Knee / Hamstring; Full",
+              "sourceIds": [
+                "sat-monday"
+              ],
+              "asOf": "2026-12-19T07:58:29-05:00"
+            },
+            {
+              "team": "New England Patriots",
+              "name": "Tommy DeVito",
+              "position": "QB",
+              "status": "Final designation pending",
+              "note": "Chest; Limited",
+              "sourceIds": [
+                "sat-monday"
+              ],
+              "asOf": "2026-12-19T07:58:29-05:00"
+            },
+            {
+              "team": "New England Patriots",
+              "name": "Drake Maye",
+              "position": "QB",
+              "status": "Final designation pending",
+              "note": "Fibula; Did not participate",
+              "sourceIds": [
+                "sat-monday"
+              ],
+              "asOf": "2026-12-19T07:58:29-05:00"
+            }
+          ]
+        }
+      ],
+      "researchUpdateHistory": [
+        {
+          "asOf": "2026-12-19T08:00:41-05:00",
+          "insights": [
+            {
+              "category": "form",
+              "summary": "Recent form and entering-week production",
+              "details": [
+                "Kansas City Chiefs: 3 wins in last 5; latest L 30-20 @ Cincinnati Bengals.",
+                "New England Patriots: 2 wins in last 5; latest L 10-9 vs Minnesota Vikings.",
+                "Kansas City Chiefs: 24.5 points scored/game, 16.6 allowed; 257.2 pass and 121.9 rush yards/game; 188.4 pass and 106.7 rush yards allowed/game; 27 sacks, 16 sacks allowed, turnover margin +4 (official entering-week capsule).",
+                "New England Patriots: 22.4 points scored/game, 22.0 allowed; 220.8 pass and 114.2 rush yards/game; 233.1 pass and 108.4 rush yards allowed/game; 31 sacks, 36 sacks allowed, turnover margin -6 (official entering-week capsule)."
+              ],
+              "sourceIds": [
+                "sat-capsules.pdf",
+                "sat-401873139"
+              ],
+              "asOf": "2026-12-19T08:00:41-05:00"
+            },
+            {
+              "category": "injuries",
+              "summary": "Verified availability; final inactives pending",
+              "details": [
+                "Friday team report: Drake Maye (fibula) DNP; Tommy DeVito (chest) limited; Patrick Mahomes (knee/hamstring) full. New England participation was estimated. Saturday final designations pending."
+              ],
+              "sourceIds": [
+                "sat-tables",
+                "sat-inj",
+                "sat-monday"
+              ],
+              "asOf": "2026-12-19T08:00:41-05:00"
+            },
+            {
+              "category": "matchup",
+              "summary": "Independent qualitative lean: Kansas City Chiefs",
+              "details": [
+                "Kansas City's top-three defense and league-low 16 sacks allowed support the home lean; New England has Maye not participating and DeVito limited on Friday.",
+                "Monday designations remain pending. Mahomes was full participation but listed with knee/hamstring issues, and New England's latest loss was only 10-9.",
+                "Season aggregates are not adjusted for opponent strength or current replacement players."
+              ],
+              "sourceIds": [
+                "sat-capsules.pdf",
+                "sat-inj",
+                "sat-tables",
+                "sat-401873139",
+                "sat-monday"
+              ],
+              "asOf": "2026-12-19T08:00:41-05:00"
+            },
+            {
+              "category": "history",
+              "summary": "Historical context; not a forecast",
+              "details": [
+                "Regular Season: KC leads series, 21-14-3 (KC won 5 of past 6)",
+                "Last reg. season meeting: 12/17/23: KC 27 at NE 17",
+                "Historical meetings involved different personnel."
+              ],
+              "sourceIds": [
+                "sat-capsules.pdf"
+              ],
+              "asOf": "2026-12-19T08:00:41-05:00"
+            },
+            {
+              "category": "market",
+              "summary": "Exact contracts; independent from the football lean",
+              "details": [
+                "Current bid/ask snapshots are separate from the AI lean. No executable combo payout, calibrated probability, EV or ROI is available."
+              ],
+              "sourceIds": [
+                "sat-KXNFLGAME-26DEC21NEKC-KC",
+                "sat-KXNFLGAME-26DEC21NEKC-NE"
+              ],
+              "asOf": "2026-12-19T08:00:41-05:00"
+            }
+          ]
+        }
+      ]
     }
   ],
   "predictions": [
@@ -3741,7 +4323,7 @@
       "frozenAt": "2026-12-17T07:59:20-05:00",
       "modelVersion": "source-based-qualitative-v1",
       "confidence": "Low",
-      "summary": "San Francisco lean based on sustained results; key injury uncertainty and the Chargers\u2019 latest offensive rebound limit confidence.",
+      "summary": "San Francisco lean based on sustained results; key injury uncertainty and the Chargers’ latest offensive rebound limit confidence.",
       "supportingEvidence": [
         "San Francisco is 12-1 and has won six consecutive games, most recently 27-12 over the Rams.",
         "Los Angeles is 2-11 and will be without linebacker Daiyan Henley; Derwin James remains questionable."
@@ -4244,7 +4826,7 @@
       "researchReview": {
         "summary": "Home passing matchup, tempered by defensive injuries.",
         "pricing": "No executable quote or calibrated probability; payout, EV and ROI unavailable.",
-        "sharedRisk": "A1/B1/E1 share Miami\u2013Green Bay; A2/C1 share New England\u2013Kansas City; C1/E1 share Denver\u2013Las Vegas. These are alternatives, not independent diversification.",
+        "sharedRisk": "A1/B1/E1 share Miami–Green Bay; A2/C1 share New England–Kansas City; C1/E1 share Denver–Las Vegas. These are alternatives, not independent diversification.",
         "settlement": "Confirm exact tie/void rules, current bids and fees. No guaranteed exit or cash-out."
       }
     },
@@ -4281,7 +4863,7 @@
       "researchReview": {
         "summary": "Rams rushing matchup and Chiefs protection/defense; Monday statuses pending.",
         "pricing": "No executable quote or calibrated probability; payout, EV and ROI unavailable.",
-        "sharedRisk": "A1/B1/E1 share Miami\u2013Green Bay; A2/C1 share New England\u2013Kansas City; C1/E1 share Denver\u2013Las Vegas. These are alternatives, not independent diversification.",
+        "sharedRisk": "A1/B1/E1 share Miami–Green Bay; A2/C1 share New England–Kansas City; C1/E1 share Denver–Las Vegas. These are alternatives, not independent diversification.",
         "settlement": "Confirm exact tie/void rules, current bids and fees. No guaranteed exit or cash-out."
       }
     },
@@ -4316,9 +4898,9 @@
         "executableNow": false
       },
       "researchReview": {
-        "summary": "Both Sunday 13:00 Canc\u00fan; distinct passing matchups, not independent certainty.",
+        "summary": "Both Sunday 13:00 Cancún; distinct passing matchups, not independent certainty.",
         "pricing": "No executable quote or calibrated probability; payout, EV and ROI unavailable.",
-        "sharedRisk": "A1/B1/E1 share Miami\u2013Green Bay; A2/C1 share New England\u2013Kansas City; C1/E1 share Denver\u2013Las Vegas. These are alternatives, not independent diversification.",
+        "sharedRisk": "A1/B1/E1 share Miami–Green Bay; A2/C1 share New England–Kansas City; C1/E1 share Denver–Las Vegas. These are alternatives, not independent diversification.",
         "settlement": "Confirm exact tie/void rules, current bids and fees. No guaranteed exit or cash-out."
       }
     },
@@ -4353,9 +4935,9 @@
         "executableNow": false
       },
       "researchReview": {
-        "summary": "Sunday 16:25 to Monday 20:15 Canc\u00fan; later review opportunity does not guarantee a cash-out.",
+        "summary": "Sunday 16:25 to Monday 20:15 Cancún; later review opportunity does not guarantee a cash-out.",
         "pricing": "No executable quote or calibrated probability; payout, EV and ROI unavailable.",
-        "sharedRisk": "A1/B1/E1 share Miami\u2013Green Bay; A2/C1 share New England\u2013Kansas City; C1/E1 share Denver\u2013Las Vegas. These are alternatives, not independent diversification.",
+        "sharedRisk": "A1/B1/E1 share Miami–Green Bay; A2/C1 share New England–Kansas City; C1/E1 share Denver–Las Vegas. These are alternatives, not independent diversification.",
         "settlement": "Confirm exact tie/void rules, current bids and fees. No guaranteed exit or cash-out."
       }
     },
@@ -4392,7 +4974,7 @@
       "researchReview": {
         "summary": "Losing-record opponents of Green Bay and Denver; exact tie clauses apply.",
         "pricing": "No executable quote or calibrated probability; payout, EV and ROI unavailable.",
-        "sharedRisk": "A1/B1/E1 share Miami\u2013Green Bay; A2/C1 share New England\u2013Kansas City; C1/E1 share Denver\u2013Las Vegas. These are alternatives, not independent diversification.",
+        "sharedRisk": "A1/B1/E1 share Miami–Green Bay; A2/C1 share New England–Kansas City; C1/E1 share Denver–Las Vegas. These are alternatives, not independent diversification.",
         "settlement": "Confirm exact tie/void rules, current bids and fees. No guaranteed exit or cash-out."
       }
     }
@@ -5291,6 +5873,222 @@
       "title": "KXNFLGAME-26DEC21NEKC-NE",
       "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC21NEKC-NE",
       "retrievedAt": "2026-12-19T08:01:13-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20CINCAR-CAR",
+      "title": "KXNFLGAME-26DEC20CINCAR-CAR",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CINCAR-CAR",
+      "retrievedAt": "2026-12-20T22:59:03-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20DENLV-LV",
+      "title": "KXNFLGAME-26DEC20DENLV-LV",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DENLV-LV",
+      "retrievedAt": "2026-12-20T22:59:07-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20MIAGB-GB",
+      "title": "KXNFLGAME-26DEC20MIAGB-GB",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20MIAGB-GB",
+      "retrievedAt": "2026-12-20T22:58:59-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC17SFLAC-SF",
+      "title": "KXNFLGAME-26DEC17SFLAC-SF",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC17SFLAC-SF",
+      "retrievedAt": "2026-12-20T22:58:56-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20NOTB-NO",
+      "title": "KXNFLGAME-26DEC20NOTB-NO",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NOTB-NO",
+      "retrievedAt": "2026-12-20T22:59:03-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC19SEAPHI-PHI",
+      "title": "KXNFLGAME-26DEC19SEAPHI-PHI",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19SEAPHI-PHI",
+      "retrievedAt": "2026-12-20T22:58:56-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20BALPIT-BAL",
+      "title": "KXNFLGAME-26DEC20BALPIT-BAL",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20BALPIT-BAL",
+      "retrievedAt": "2026-12-20T22:59:03-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20JACHOU-HOU",
+      "title": "KXNFLGAME-26DEC20JACHOU-HOU",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20JACHOU-HOU",
+      "retrievedAt": "2026-12-20T22:59:07-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20NYJARI-ARI",
+      "title": "KXNFLGAME-26DEC20NYJARI-ARI",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NYJARI-ARI",
+      "retrievedAt": "2026-12-20T22:59:07-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20CLENYG-CLE",
+      "title": "KXNFLGAME-26DEC20CLENYG-CLE",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CLENYG-CLE",
+      "retrievedAt": "2026-12-20T22:59:03-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20MIAGB-MIA",
+      "title": "KXNFLGAME-26DEC20MIAGB-MIA",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20MIAGB-MIA",
+      "retrievedAt": "2026-12-20T22:58:59-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20CINCAR-CIN",
+      "title": "KXNFLGAME-26DEC20CINCAR-CIN",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CINCAR-CIN",
+      "retrievedAt": "2026-12-20T22:59:07-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20DETMIN-DET",
+      "title": "KXNFLGAME-26DEC20DETMIN-DET",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DETMIN-DET",
+      "retrievedAt": "2026-12-20T22:59:10-05:00"
+    },
+    {
+      "id": "sun-sched",
+      "title": "sched",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=15&limit=1000",
+      "retrievedAt": "2026-12-20T22:58:56-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20INDTEN-IND",
+      "title": "KXNFLGAME-26DEC20INDTEN-IND",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20INDTEN-IND",
+      "retrievedAt": "2026-12-20T22:58:59-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20NYJARI-NYJ",
+      "title": "KXNFLGAME-26DEC20NYJARI-NYJ",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NYJARI-NYJ",
+      "retrievedAt": "2026-12-20T22:59:07-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20JACHOU-JAC",
+      "title": "KXNFLGAME-26DEC20JACHOU-JAC",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20JACHOU-JAC",
+      "retrievedAt": "2026-12-20T22:59:07-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC19CHIBUF-BUF",
+      "title": "KXNFLGAME-26DEC19CHIBUF-BUF",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19CHIBUF-BUF",
+      "retrievedAt": "2026-12-20T22:58:59-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20DENLV-DEN",
+      "title": "KXNFLGAME-26DEC20DENLV-DEN",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DENLV-DEN",
+      "retrievedAt": "2026-12-20T22:59:07-05:00"
+    },
+    {
+      "id": "sun-patriots",
+      "title": "patriots",
+      "url": "https://www.patriots.com/news/week-15-injury-report-patriots-at-chiefs",
+      "retrievedAt": "2026-12-20T22:58:55-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20NOTB-TB",
+      "title": "KXNFLGAME-26DEC20NOTB-TB",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NOTB-TB",
+      "retrievedAt": "2026-12-20T22:59:03-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20DALLAR-DAL",
+      "title": "KXNFLGAME-26DEC20DALLAR-DAL",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DALLAR-DAL",
+      "retrievedAt": "2026-12-20T22:59:10-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20DALLAR-LAR",
+      "title": "KXNFLGAME-26DEC20DALLAR-LAR",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DALLAR-LAR",
+      "retrievedAt": "2026-12-20T22:59:07-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC17SFLAC-LAC",
+      "title": "KXNFLGAME-26DEC17SFLAC-LAC",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC17SFLAC-LAC",
+      "retrievedAt": "2026-12-20T22:58:56-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC19SEAPHI-SEA",
+      "title": "KXNFLGAME-26DEC19SEAPHI-SEA",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19SEAPHI-SEA",
+      "retrievedAt": "2026-12-20T22:58:59-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20BALPIT-PIT",
+      "title": "KXNFLGAME-26DEC20BALPIT-PIT",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20BALPIT-PIT",
+      "retrievedAt": "2026-12-20T22:59:03-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC21NEKC-KC",
+      "title": "KXNFLGAME-26DEC21NEKC-KC",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC21NEKC-KC",
+      "retrievedAt": "2026-12-20T22:59:10-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20DETMIN-MIN",
+      "title": "KXNFLGAME-26DEC20DETMIN-MIN",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DETMIN-MIN",
+      "retrievedAt": "2026-12-20T22:59:10-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20INDTEN-TEN",
+      "title": "KXNFLGAME-26DEC20INDTEN-TEN",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20INDTEN-TEN",
+      "retrievedAt": "2026-12-20T22:58:59-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20CLENYG-NYG",
+      "title": "KXNFLGAME-26DEC20CLENYG-NYG",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CLENYG-NYG",
+      "retrievedAt": "2026-12-20T22:58:59-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC19CHIBUF-CHI",
+      "title": "KXNFLGAME-26DEC19CHIBUF-CHI",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19CHIBUF-CHI",
+      "retrievedAt": "2026-12-20T22:58:59-05:00"
+    },
+    {
+      "id": "sun-nfl",
+      "title": "nfl",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-15",
+      "retrievedAt": "2026-12-20T22:58:56-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20ATLWAS-WAS",
+      "title": "KXNFLGAME-26DEC20ATLWAS-WAS",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20ATLWAS-WAS",
+      "retrievedAt": "2026-12-20T22:59:03-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC20ATLWAS-ATL",
+      "title": "KXNFLGAME-26DEC20ATLWAS-ATL",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20ATLWAS-ATL",
+      "retrievedAt": "2026-12-20T22:59:03-05:00"
+    },
+    {
+      "id": "sun-KXNFLGAME-26DEC21NEKC-NE",
+      "title": "KXNFLGAME-26DEC21NEKC-NE",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC21NEKC-NE",
+      "retrievedAt": "2026-12-20T22:59:10-05:00"
+    },
+    {
+      "id": "sun-chiefs",
+      "title": "chiefs",
+      "url": "https://www.chiefs.com/news/week-15-injury-report-patriots-vs-chiefs-2026",
+      "retrievedAt": "2026-12-20T22:58:56-05:00"
     }
   ],
   "marketSnapshots": [
@@ -5311,7 +6109,7 @@
       "yesAsk": 0.16,
       "noBid": 0.84,
       "noAsk": 0.85,
-      "marketCheckedAt": "2026-12-19T08:00:56-05:00"
+      "marketCheckedAt": "2026-12-20T22:58:56-05:00"
     },
     {
       "gameId": "sf-lac",
@@ -5330,7 +6128,7 @@
       "yesAsk": 0.85,
       "noBid": 0.15,
       "noAsk": 0.16,
-      "marketCheckedAt": "2026-12-19T08:00:56-05:00"
+      "marketCheckedAt": "2026-12-20T22:58:56-05:00"
     },
     {
       "gameId": "sea-phi",
@@ -5338,7 +6136,7 @@
       "ticker": "KXNFLGAME-26DEC19SEAPHI-PHI",
       "retrievedAt": "2026-12-19T08:00:56-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19SEAPHI-PHI",
       "rulesPrimary": "If Philadelphia wins the Seattle vs Philadelphia Pro Football game originally scheduled for Dec 19, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Seattle vs Philadelphia Pro Football game originally scheduled for Dec 19, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5348,7 +6146,8 @@
       "yesBid": 0.15,
       "yesAsk": 0.16,
       "noBid": 0.84,
-      "noAsk": 0.85
+      "noAsk": 0.85,
+      "marketCheckedAt": "2026-12-20T22:58:56-05:00"
     },
     {
       "gameId": "sea-phi",
@@ -5356,7 +6155,7 @@
       "ticker": "KXNFLGAME-26DEC19SEAPHI-SEA",
       "retrievedAt": "2026-12-19T08:00:56-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19SEAPHI-SEA",
       "rulesPrimary": "If Seattle wins the Seattle vs Philadelphia Pro Football game originally scheduled for Dec 19, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Seattle vs Philadelphia Pro Football game originally scheduled for Dec 19, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5366,7 +6165,8 @@
       "yesBid": 0.84,
       "yesAsk": 0.85,
       "noBid": 0.15,
-      "noAsk": 0.16
+      "noAsk": 0.16,
+      "marketCheckedAt": "2026-12-20T22:58:59-05:00"
     },
     {
       "gameId": "chi-buf",
@@ -5374,7 +6174,7 @@
       "ticker": "KXNFLGAME-26DEC19CHIBUF-BUF",
       "retrievedAt": "2026-12-19T08:00:56-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19CHIBUF-BUF",
       "rulesPrimary": "If Buffalo wins the Chicago vs Buffalo Pro Football game originally scheduled for Dec 19, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Chicago vs Buffalo Pro Football game originally scheduled for Dec 19, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5384,7 +6184,8 @@
       "yesBid": 0.62,
       "yesAsk": 0.63,
       "noBid": 0.37,
-      "noAsk": 0.38
+      "noAsk": 0.38,
+      "marketCheckedAt": "2026-12-20T22:58:59-05:00"
     },
     {
       "gameId": "chi-buf",
@@ -5392,7 +6193,7 @@
       "ticker": "KXNFLGAME-26DEC19CHIBUF-CHI",
       "retrievedAt": "2026-12-19T08:00:56-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19CHIBUF-CHI",
       "rulesPrimary": "If Chicago wins the Chicago vs Buffalo Pro Football game originally scheduled for Dec 19, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Chicago vs Buffalo Pro Football game originally scheduled for Dec 19, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5402,7 +6203,8 @@
       "yesBid": 0.37,
       "yesAsk": 0.38,
       "noBid": 0.62,
-      "noAsk": 0.63
+      "noAsk": 0.63,
+      "marketCheckedAt": "2026-12-20T22:58:59-05:00"
     },
     {
       "gameId": "mia-gb",
@@ -5410,7 +6212,7 @@
       "ticker": "KXNFLGAME-26DEC20MIAGB-GB",
       "retrievedAt": "2026-12-19T08:00:56-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20MIAGB-GB",
       "rulesPrimary": "If Green Bay wins the Miami vs Green Bay Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Miami vs Green Bay Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5420,7 +6222,8 @@
       "yesBid": 0.89,
       "yesAsk": 0.9,
       "noBid": 0.1,
-      "noAsk": 0.11
+      "noAsk": 0.11,
+      "marketCheckedAt": "2026-12-20T22:58:59-05:00"
     },
     {
       "gameId": "mia-gb",
@@ -5428,7 +6231,7 @@
       "ticker": "KXNFLGAME-26DEC20MIAGB-MIA",
       "retrievedAt": "2026-12-19T08:00:56-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20MIAGB-MIA",
       "rulesPrimary": "If Miami wins the Miami vs Green Bay Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Miami vs Green Bay Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5438,7 +6241,8 @@
       "yesBid": 0.11,
       "yesAsk": 0.12,
       "noBid": 0.88,
-      "noAsk": 0.89
+      "noAsk": 0.89,
+      "marketCheckedAt": "2026-12-20T22:58:59-05:00"
     },
     {
       "gameId": "ind-ten",
@@ -5446,7 +6250,7 @@
       "ticker": "KXNFLGAME-26DEC20INDTEN-TEN",
       "retrievedAt": "2026-12-19T08:01:05-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20INDTEN-TEN",
       "rulesPrimary": "If Tennessee wins the Indianapolis vs Tennessee Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Indianapolis vs Tennessee Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5456,7 +6260,8 @@
       "yesBid": 0.47,
       "yesAsk": 0.48,
       "noBid": 0.52,
-      "noAsk": 0.53
+      "noAsk": 0.53,
+      "marketCheckedAt": "2026-12-20T22:58:59-05:00"
     },
     {
       "gameId": "ind-ten",
@@ -5464,7 +6269,7 @@
       "ticker": "KXNFLGAME-26DEC20INDTEN-IND",
       "retrievedAt": "2026-12-19T08:01:05-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20INDTEN-IND",
       "rulesPrimary": "If Indianapolis wins the Indianapolis vs Tennessee Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Indianapolis vs Tennessee Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5474,7 +6279,8 @@
       "yesBid": 0.51,
       "yesAsk": 0.52,
       "noBid": 0.48,
-      "noAsk": 0.49
+      "noAsk": 0.49,
+      "marketCheckedAt": "2026-12-20T22:58:59-05:00"
     },
     {
       "gameId": "cle-nyg",
@@ -5482,7 +6288,7 @@
       "ticker": "KXNFLGAME-26DEC20CLENYG-NYG",
       "retrievedAt": "2026-12-19T08:01:05-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CLENYG-NYG",
       "rulesPrimary": "If New York G wins the Cleveland vs New York G Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Cleveland vs New York G Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5492,7 +6298,8 @@
       "yesBid": 0.58,
       "yesAsk": 0.59,
       "noBid": 0.41,
-      "noAsk": 0.42
+      "noAsk": 0.42,
+      "marketCheckedAt": "2026-12-20T22:58:59-05:00"
     },
     {
       "gameId": "cle-nyg",
@@ -5500,7 +6307,7 @@
       "ticker": "KXNFLGAME-26DEC20CLENYG-CLE",
       "retrievedAt": "2026-12-19T08:01:05-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CLENYG-CLE",
       "rulesPrimary": "If Cleveland wins the Cleveland vs New York G Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Cleveland vs New York G Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5510,7 +6317,8 @@
       "yesBid": 0.41,
       "yesAsk": 0.42,
       "noBid": 0.58,
-      "noAsk": 0.59
+      "noAsk": 0.59,
+      "marketCheckedAt": "2026-12-20T22:59:03-05:00"
     },
     {
       "gameId": "bal-pit",
@@ -5518,7 +6326,7 @@
       "ticker": "KXNFLGAME-26DEC20BALPIT-PIT",
       "retrievedAt": "2026-12-19T08:01:05-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20BALPIT-PIT",
       "rulesPrimary": "If Pittsburgh wins the Baltimore vs Pittsburgh Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Baltimore vs Pittsburgh Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5528,7 +6336,8 @@
       "yesBid": 0.57,
       "yesAsk": 0.58,
       "noBid": 0.42,
-      "noAsk": 0.43
+      "noAsk": 0.43,
+      "marketCheckedAt": "2026-12-20T22:59:03-05:00"
     },
     {
       "gameId": "bal-pit",
@@ -5536,7 +6345,7 @@
       "ticker": "KXNFLGAME-26DEC20BALPIT-BAL",
       "retrievedAt": "2026-12-19T08:01:05-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20BALPIT-BAL",
       "rulesPrimary": "If Baltimore wins the Baltimore vs Pittsburgh Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Baltimore vs Pittsburgh Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5546,7 +6355,8 @@
       "yesBid": 0.42,
       "yesAsk": 0.43,
       "noBid": 0.57,
-      "noAsk": 0.58
+      "noAsk": 0.58,
+      "marketCheckedAt": "2026-12-20T22:59:03-05:00"
     },
     {
       "gameId": "no-tb",
@@ -5554,7 +6364,7 @@
       "ticker": "KXNFLGAME-26DEC20NOTB-TB",
       "retrievedAt": "2026-12-19T08:01:05-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NOTB-TB",
       "rulesPrimary": "If Tampa Bay wins the New Orleans vs Tampa Bay Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the New Orleans vs Tampa Bay Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5564,7 +6374,8 @@
       "yesBid": 0.72,
       "yesAsk": 0.73,
       "noBid": 0.27,
-      "noAsk": 0.28
+      "noAsk": 0.28,
+      "marketCheckedAt": "2026-12-20T22:59:03-05:00"
     },
     {
       "gameId": "no-tb",
@@ -5572,7 +6383,7 @@
       "ticker": "KXNFLGAME-26DEC20NOTB-NO",
       "retrievedAt": "2026-12-19T08:01:05-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NOTB-NO",
       "rulesPrimary": "If New Orleans wins the New Orleans vs Tampa Bay Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the New Orleans vs Tampa Bay Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5582,7 +6393,8 @@
       "yesBid": 0.27,
       "yesAsk": 0.28,
       "noBid": 0.72,
-      "noAsk": 0.73
+      "noAsk": 0.73,
+      "marketCheckedAt": "2026-12-20T22:59:03-05:00"
     },
     {
       "gameId": "atl-wsh",
@@ -5590,7 +6402,7 @@
       "ticker": "KXNFLGAME-26DEC20ATLWAS-WAS",
       "retrievedAt": "2026-12-19T08:01:10-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20ATLWAS-WAS",
       "rulesPrimary": "If Washington wins the Atlanta vs Washington Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Atlanta vs Washington Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5600,7 +6412,8 @@
       "yesBid": 0.7,
       "yesAsk": 0.71,
       "noBid": 0.29,
-      "noAsk": 0.3
+      "noAsk": 0.3,
+      "marketCheckedAt": "2026-12-20T22:59:03-05:00"
     },
     {
       "gameId": "atl-wsh",
@@ -5608,7 +6421,7 @@
       "ticker": "KXNFLGAME-26DEC20ATLWAS-ATL",
       "retrievedAt": "2026-12-19T08:01:10-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20ATLWAS-ATL",
       "rulesPrimary": "If Atlanta wins the Atlanta vs Washington Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Atlanta vs Washington Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5618,7 +6431,8 @@
       "yesBid": 0.29,
       "yesAsk": 0.3,
       "noBid": 0.7,
-      "noAsk": 0.71
+      "noAsk": 0.71,
+      "marketCheckedAt": "2026-12-20T22:59:03-05:00"
     },
     {
       "gameId": "cin-car",
@@ -5626,7 +6440,7 @@
       "ticker": "KXNFLGAME-26DEC20CINCAR-CAR",
       "retrievedAt": "2026-12-19T08:01:10-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CINCAR-CAR",
       "rulesPrimary": "If Carolina wins the Cincinnati vs Carolina Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Cincinnati vs Carolina Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5636,7 +6450,8 @@
       "yesBid": 0.37,
       "yesAsk": 0.38,
       "noBid": 0.62,
-      "noAsk": 0.63
+      "noAsk": 0.63,
+      "marketCheckedAt": "2026-12-20T22:59:03-05:00"
     },
     {
       "gameId": "cin-car",
@@ -5644,7 +6459,7 @@
       "ticker": "KXNFLGAME-26DEC20CINCAR-CIN",
       "retrievedAt": "2026-12-19T08:01:10-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CINCAR-CIN",
       "rulesPrimary": "If Cincinnati wins the Cincinnati vs Carolina Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Cincinnati vs Carolina Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5654,7 +6469,8 @@
       "yesBid": 0.62,
       "yesAsk": 0.63,
       "noBid": 0.37,
-      "noAsk": 0.38
+      "noAsk": 0.38,
+      "marketCheckedAt": "2026-12-20T22:59:07-05:00"
     },
     {
       "gameId": "jax-hou",
@@ -5662,7 +6478,7 @@
       "ticker": "KXNFLGAME-26DEC20JACHOU-HOU",
       "retrievedAt": "2026-12-19T08:01:10-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20JACHOU-HOU",
       "rulesPrimary": "If Houston wins the Jacksonville vs Houston Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Jacksonville vs Houston Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5672,7 +6488,8 @@
       "yesBid": 0.64,
       "yesAsk": 0.65,
       "noBid": 0.35,
-      "noAsk": 0.36
+      "noAsk": 0.36,
+      "marketCheckedAt": "2026-12-20T22:59:07-05:00"
     },
     {
       "gameId": "jax-hou",
@@ -5680,7 +6497,7 @@
       "ticker": "KXNFLGAME-26DEC20JACHOU-JAC",
       "retrievedAt": "2026-12-19T08:01:10-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20JACHOU-JAC",
       "rulesPrimary": "If Jacksonville wins the Jacksonville vs Houston Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Jacksonville vs Houston Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5690,7 +6507,8 @@
       "yesBid": 0.35,
       "yesAsk": 0.36,
       "noBid": 0.64,
-      "noAsk": 0.65
+      "noAsk": 0.65,
+      "marketCheckedAt": "2026-12-20T22:59:07-05:00"
     },
     {
       "gameId": "nyj-ari",
@@ -5698,7 +6516,7 @@
       "ticker": "KXNFLGAME-26DEC20NYJARI-ARI",
       "retrievedAt": "2026-12-19T08:01:10-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NYJARI-ARI",
       "rulesPrimary": "If Arizona wins the New York J vs Arizona Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the New York J vs Arizona Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5708,7 +6526,8 @@
       "yesBid": 0.31,
       "yesAsk": 0.32,
       "noBid": 0.68,
-      "noAsk": 0.69
+      "noAsk": 0.69,
+      "marketCheckedAt": "2026-12-20T22:59:07-05:00"
     },
     {
       "gameId": "nyj-ari",
@@ -5716,7 +6535,7 @@
       "ticker": "KXNFLGAME-26DEC20NYJARI-NYJ",
       "retrievedAt": "2026-12-19T08:01:10-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NYJARI-NYJ",
       "rulesPrimary": "If New York J wins the New York J vs Arizona Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the New York J vs Arizona Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5726,7 +6545,8 @@
       "yesBid": 0.68,
       "yesAsk": 0.69,
       "noBid": 0.31,
-      "noAsk": 0.32
+      "noAsk": 0.32,
+      "marketCheckedAt": "2026-12-20T22:59:07-05:00"
     },
     {
       "gameId": "den-lv",
@@ -5734,7 +6554,7 @@
       "ticker": "KXNFLGAME-26DEC20DENLV-LV",
       "retrievedAt": "2026-12-19T08:01:13-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DENLV-LV",
       "rulesPrimary": "If Las Vegas wins the Denver vs Las Vegas Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Denver vs Las Vegas Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5744,7 +6564,8 @@
       "yesBid": 0.25,
       "yesAsk": 0.26,
       "noBid": 0.74,
-      "noAsk": 0.75
+      "noAsk": 0.75,
+      "marketCheckedAt": "2026-12-20T22:59:07-05:00"
     },
     {
       "gameId": "den-lv",
@@ -5752,7 +6573,7 @@
       "ticker": "KXNFLGAME-26DEC20DENLV-DEN",
       "retrievedAt": "2026-12-19T08:01:13-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DENLV-DEN",
       "rulesPrimary": "If Denver wins the Denver vs Las Vegas Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Denver vs Las Vegas Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5762,7 +6583,8 @@
       "yesBid": 0.73,
       "yesAsk": 0.74,
       "noBid": 0.26,
-      "noAsk": 0.27
+      "noAsk": 0.27,
+      "marketCheckedAt": "2026-12-20T22:59:07-05:00"
     },
     {
       "gameId": "dal-lar",
@@ -5770,7 +6592,7 @@
       "ticker": "KXNFLGAME-26DEC20DALLAR-LAR",
       "retrievedAt": "2026-12-19T08:01:13-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DALLAR-LAR",
       "rulesPrimary": "If Los Angeles R wins the Dallas vs Los Angeles R Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Dallas vs Los Angeles R Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5780,7 +6602,8 @@
       "yesBid": 0.65,
       "yesAsk": 0.66,
       "noBid": 0.34,
-      "noAsk": 0.35
+      "noAsk": 0.35,
+      "marketCheckedAt": "2026-12-20T22:59:07-05:00"
     },
     {
       "gameId": "dal-lar",
@@ -5788,7 +6611,7 @@
       "ticker": "KXNFLGAME-26DEC20DALLAR-DAL",
       "retrievedAt": "2026-12-19T08:01:13-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
-      "marketStatus": "active",
+      "marketStatus": "finalized",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DALLAR-DAL",
       "rulesPrimary": "If Dallas wins the Dallas vs Los Angeles R Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
       "rulesSecondary": "The following market refers to the team who wins the Dallas vs Los Angeles R Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
@@ -5798,13 +6621,14 @@
       "yesBid": 0.34,
       "yesAsk": 0.35,
       "noBid": 0.65,
-      "noAsk": 0.66
+      "noAsk": 0.66,
+      "marketCheckedAt": "2026-12-20T22:59:10-05:00"
     },
     {
       "gameId": "det-min",
       "team": "Minnesota Vikings",
       "ticker": "KXNFLGAME-26DEC20DETMIN-MIN",
-      "retrievedAt": "2026-12-19T08:01:13-05:00",
+      "retrievedAt": "2026-12-20T22:59:10-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
       "marketStatus": "active",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DETMIN-MIN",
@@ -5813,16 +6637,16 @@
       "executableNow": false,
       "depthVerified": false,
       "feesIncluded": false,
-      "yesBid": 0.65,
-      "yesAsk": 0.66,
-      "noBid": 0.34,
-      "noAsk": 0.35
+      "yesBid": 0.08,
+      "yesAsk": 0.09,
+      "noBid": 0.91,
+      "noAsk": 0.92
     },
     {
       "gameId": "det-min",
       "team": "Detroit Lions",
       "ticker": "KXNFLGAME-26DEC20DETMIN-DET",
-      "retrievedAt": "2026-12-19T08:01:13-05:00",
+      "retrievedAt": "2026-12-20T22:59:10-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
       "marketStatus": "active",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DETMIN-DET",
@@ -5831,16 +6655,16 @@
       "executableNow": false,
       "depthVerified": false,
       "feesIncluded": false,
-      "yesBid": 0.34,
-      "yesAsk": 0.35,
-      "noBid": 0.65,
-      "noAsk": 0.66
+      "yesBid": 0.85,
+      "yesAsk": 0.87,
+      "noBid": 0.13,
+      "noAsk": 0.15
     },
     {
       "gameId": "ne-kc",
       "team": "Kansas City Chiefs",
       "ticker": "KXNFLGAME-26DEC21NEKC-KC",
-      "retrievedAt": "2026-12-19T08:01:13-05:00",
+      "retrievedAt": "2026-12-20T22:59:10-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:45.353232Z",
       "marketStatus": "active",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC21NEKC-KC",
@@ -5858,7 +6682,7 @@
       "gameId": "ne-kc",
       "team": "New England Patriots",
       "ticker": "KXNFLGAME-26DEC21NEKC-NE",
-      "retrievedAt": "2026-12-19T08:01:13-05:00",
+      "retrievedAt": "2026-12-20T22:59:10-05:00",
       "apiUpdatedTime": "2026-12-08T05:05:45.353232Z",
       "marketStatus": "active",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC21NEKC-NE",
@@ -5881,7 +6705,7 @@
       "status": "finalized",
       "result": "no",
       "settlementValue": 0.0,
-      "verifiedAt": "2026-12-19T08:00:56-05:00",
+      "verifiedAt": "2026-12-20T22:58:56-05:00",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC17SFLAC-LAC"
     },
     {
@@ -5891,36 +6715,297 @@
       "status": "finalized",
       "result": "yes",
       "settlementValue": 1.0,
-      "verifiedAt": "2026-12-19T08:00:56-05:00",
+      "verifiedAt": "2026-12-20T22:58:56-05:00",
       "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC17SFLAC-SF"
+    },
+    {
+      "gameId": "sea-phi",
+      "team": "Philadelphia Eagles",
+      "ticker": "KXNFLGAME-26DEC19SEAPHI-PHI",
+      "status": "finalized",
+      "result": "no",
+      "settlementValue": 0.0,
+      "verifiedAt": "2026-12-20T22:58:56-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19SEAPHI-PHI"
+    },
+    {
+      "gameId": "sea-phi",
+      "team": "Seattle Seahawks",
+      "ticker": "KXNFLGAME-26DEC19SEAPHI-SEA",
+      "status": "finalized",
+      "result": "yes",
+      "settlementValue": 1.0,
+      "verifiedAt": "2026-12-20T22:58:59-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19SEAPHI-SEA"
+    },
+    {
+      "gameId": "chi-buf",
+      "team": "Buffalo Bills",
+      "ticker": "KXNFLGAME-26DEC19CHIBUF-BUF",
+      "status": "finalized",
+      "result": "yes",
+      "settlementValue": 1.0,
+      "verifiedAt": "2026-12-20T22:58:59-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19CHIBUF-BUF"
+    },
+    {
+      "gameId": "chi-buf",
+      "team": "Chicago Bears",
+      "ticker": "KXNFLGAME-26DEC19CHIBUF-CHI",
+      "status": "finalized",
+      "result": "no",
+      "settlementValue": 0.0,
+      "verifiedAt": "2026-12-20T22:58:59-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC19CHIBUF-CHI"
+    },
+    {
+      "gameId": "mia-gb",
+      "team": "Green Bay Packers",
+      "ticker": "KXNFLGAME-26DEC20MIAGB-GB",
+      "status": "finalized",
+      "result": "yes",
+      "settlementValue": 1.0,
+      "verifiedAt": "2026-12-20T22:58:59-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20MIAGB-GB"
+    },
+    {
+      "gameId": "mia-gb",
+      "team": "Miami Dolphins",
+      "ticker": "KXNFLGAME-26DEC20MIAGB-MIA",
+      "status": "finalized",
+      "result": "no",
+      "settlementValue": 0.0,
+      "verifiedAt": "2026-12-20T22:58:59-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20MIAGB-MIA"
+    },
+    {
+      "gameId": "ind-ten",
+      "team": "Tennessee Titans",
+      "ticker": "KXNFLGAME-26DEC20INDTEN-TEN",
+      "status": "finalized",
+      "result": "yes",
+      "settlementValue": 1.0,
+      "verifiedAt": "2026-12-20T22:58:59-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20INDTEN-TEN"
+    },
+    {
+      "gameId": "ind-ten",
+      "team": "Indianapolis Colts",
+      "ticker": "KXNFLGAME-26DEC20INDTEN-IND",
+      "status": "finalized",
+      "result": "no",
+      "settlementValue": 0.0,
+      "verifiedAt": "2026-12-20T22:58:59-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20INDTEN-IND"
+    },
+    {
+      "gameId": "cle-nyg",
+      "team": "New York Giants",
+      "ticker": "KXNFLGAME-26DEC20CLENYG-NYG",
+      "status": "finalized",
+      "result": "yes",
+      "settlementValue": 1.0,
+      "verifiedAt": "2026-12-20T22:58:59-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CLENYG-NYG"
+    },
+    {
+      "gameId": "cle-nyg",
+      "team": "Cleveland Browns",
+      "ticker": "KXNFLGAME-26DEC20CLENYG-CLE",
+      "status": "finalized",
+      "result": "no",
+      "settlementValue": 0.0,
+      "verifiedAt": "2026-12-20T22:59:03-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CLENYG-CLE"
+    },
+    {
+      "gameId": "bal-pit",
+      "team": "Pittsburgh Steelers",
+      "ticker": "KXNFLGAME-26DEC20BALPIT-PIT",
+      "status": "finalized",
+      "result": "scalar",
+      "settlementValue": 0.5,
+      "verifiedAt": "2026-12-20T22:59:03-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20BALPIT-PIT"
+    },
+    {
+      "gameId": "bal-pit",
+      "team": "Baltimore Ravens",
+      "ticker": "KXNFLGAME-26DEC20BALPIT-BAL",
+      "status": "finalized",
+      "result": "scalar",
+      "settlementValue": 0.5,
+      "verifiedAt": "2026-12-20T22:59:03-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20BALPIT-BAL"
+    },
+    {
+      "gameId": "no-tb",
+      "team": "Tampa Bay Buccaneers",
+      "ticker": "KXNFLGAME-26DEC20NOTB-TB",
+      "status": "finalized",
+      "result": "no",
+      "settlementValue": 0.0,
+      "verifiedAt": "2026-12-20T22:59:03-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NOTB-TB"
+    },
+    {
+      "gameId": "no-tb",
+      "team": "New Orleans Saints",
+      "ticker": "KXNFLGAME-26DEC20NOTB-NO",
+      "status": "finalized",
+      "result": "yes",
+      "settlementValue": 1.0,
+      "verifiedAt": "2026-12-20T22:59:03-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NOTB-NO"
+    },
+    {
+      "gameId": "atl-wsh",
+      "team": "Washington Commanders",
+      "ticker": "KXNFLGAME-26DEC20ATLWAS-WAS",
+      "status": "finalized",
+      "result": "no",
+      "settlementValue": 0.0,
+      "verifiedAt": "2026-12-20T22:59:03-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20ATLWAS-WAS"
+    },
+    {
+      "gameId": "atl-wsh",
+      "team": "Atlanta Falcons",
+      "ticker": "KXNFLGAME-26DEC20ATLWAS-ATL",
+      "status": "finalized",
+      "result": "yes",
+      "settlementValue": 1.0,
+      "verifiedAt": "2026-12-20T22:59:03-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20ATLWAS-ATL"
+    },
+    {
+      "gameId": "cin-car",
+      "team": "Carolina Panthers",
+      "ticker": "KXNFLGAME-26DEC20CINCAR-CAR",
+      "status": "finalized",
+      "result": "yes",
+      "settlementValue": 1.0,
+      "verifiedAt": "2026-12-20T22:59:03-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CINCAR-CAR"
+    },
+    {
+      "gameId": "cin-car",
+      "team": "Cincinnati Bengals",
+      "ticker": "KXNFLGAME-26DEC20CINCAR-CIN",
+      "status": "finalized",
+      "result": "no",
+      "settlementValue": 0.0,
+      "verifiedAt": "2026-12-20T22:59:07-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20CINCAR-CIN"
+    },
+    {
+      "gameId": "jax-hou",
+      "team": "Houston Texans",
+      "ticker": "KXNFLGAME-26DEC20JACHOU-HOU",
+      "status": "finalized",
+      "result": "no",
+      "settlementValue": 0.0,
+      "verifiedAt": "2026-12-20T22:59:07-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20JACHOU-HOU"
+    },
+    {
+      "gameId": "jax-hou",
+      "team": "Jacksonville Jaguars",
+      "ticker": "KXNFLGAME-26DEC20JACHOU-JAC",
+      "status": "finalized",
+      "result": "yes",
+      "settlementValue": 1.0,
+      "verifiedAt": "2026-12-20T22:59:07-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20JACHOU-JAC"
+    },
+    {
+      "gameId": "nyj-ari",
+      "team": "Arizona Cardinals",
+      "ticker": "KXNFLGAME-26DEC20NYJARI-ARI",
+      "status": "finalized",
+      "result": "no",
+      "settlementValue": 0.0,
+      "verifiedAt": "2026-12-20T22:59:07-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NYJARI-ARI"
+    },
+    {
+      "gameId": "nyj-ari",
+      "team": "New York Jets",
+      "ticker": "KXNFLGAME-26DEC20NYJARI-NYJ",
+      "status": "finalized",
+      "result": "yes",
+      "settlementValue": 1.0,
+      "verifiedAt": "2026-12-20T22:59:07-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20NYJARI-NYJ"
+    },
+    {
+      "gameId": "den-lv",
+      "team": "Las Vegas Raiders",
+      "ticker": "KXNFLGAME-26DEC20DENLV-LV",
+      "status": "finalized",
+      "result": "no",
+      "settlementValue": 0.0,
+      "verifiedAt": "2026-12-20T22:59:07-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DENLV-LV"
+    },
+    {
+      "gameId": "den-lv",
+      "team": "Denver Broncos",
+      "ticker": "KXNFLGAME-26DEC20DENLV-DEN",
+      "status": "finalized",
+      "result": "yes",
+      "settlementValue": 1.0,
+      "verifiedAt": "2026-12-20T22:59:07-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DENLV-DEN"
+    },
+    {
+      "gameId": "dal-lar",
+      "team": "Los Angeles Rams",
+      "ticker": "KXNFLGAME-26DEC20DALLAR-LAR",
+      "status": "finalized",
+      "result": "yes",
+      "settlementValue": 1.0,
+      "verifiedAt": "2026-12-20T22:59:07-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DALLAR-LAR"
+    },
+    {
+      "gameId": "dal-lar",
+      "team": "Dallas Cowboys",
+      "ticker": "KXNFLGAME-26DEC20DALLAR-DAL",
+      "status": "finalized",
+      "result": "no",
+      "settlementValue": 0.0,
+      "verifiedAt": "2026-12-20T22:59:10-05:00",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DALLAR-DAL"
     }
   ],
-  "marketsCheckedAt": "2026-12-19T08:01:13-05:00",
+  "marketsCheckedAt": "2026-12-20T22:59:10-05:00",
   "coverage": {
     "totalWeekGames": 16,
-    "upcomingGames": 15,
-    "completedGames": 1,
-    "liveGames": 0,
+    "upcomingGames": 1,
+    "completedGames": 14,
+    "liveGames": 1,
     "byeTeams": [],
-    "scope": "All 15 upcoming Saturday/Sunday/Monday games researched; Thursday final; week open"
+    "scope": "All 16 games checked; 14 final, one live and Monday upcoming; week open"
   },
   "researchQuality": {
-    "status": "15 new qualitative leans; Thursday original preserved",
+    "status": "Sunday results with Monday pregame availability update; week open",
     "missingQuotes": [],
     "limitations": [
       "Final inactives and confirmed starting lineups pending",
-      "Monday final injury designations pending",
       "Weather/roof and opponent-adjusted schedule strength unverified",
       "Calibrated probabilities and executable combo quotes unavailable",
       "Strategy D unavailable: no undefeated participant",
-      "Saturday games covered by this research; subsequent final inactive windows not covered by this snapshot"
+      "Saturday games covered by this research; subsequent final inactive windows not covered by this snapshot",
+      "Live game is a timestamped snapshot; not a final result",
+      "Monday final inactives and reserve activations pending"
     ],
-    "activeQuotesRefreshed": 30,
-    "finalizedMarketsVerified": 2
+    "activeQuotesRefreshed": 4,
+    "finalizedMarketsVerified": 28
   },
-  "notes": "Full remaining Week 15 research: Saturday/Sunday final designations and Monday Friday practice report. Thursday original forecast, availability and prices preserved. Week remains open.",
-  "resultsVersion": "2026-12-19-week15-weekend-1-scores",
-  "scoresCheckedAt": "2026-12-19T07:58:28-05:00",
+  "notes": "Sunday scores and exact market settlements refreshed. Detroit–Minnesota remains live at capture; Monday remains scheduled. Original predictions and combo candidates unchanged. Baltimore–Pittsburgh tied 13–13 with exact scalar settlements of $0.50; personal reconciliation requires manual review. Monday availability has a separately timestamped sourced pregame update; original research retained in history. Week remains open.",
+  "resultsVersion": "2026-12-20-week15-sunday-1-scores",
+  "scoresCheckedAt": "2026-12-20T22:58:56-05:00",
   "marketSnapshotHistory": [
     {
       "gameId": "sea-phi",
@@ -6461,6 +7546,42 @@
       "yesAsk": 0.17,
       "noBid": 0.83,
       "noAsk": 0.84
+    },
+    {
+      "gameId": "det-min",
+      "team": "Minnesota Vikings",
+      "ticker": "KXNFLGAME-26DEC20DETMIN-MIN",
+      "retrievedAt": "2026-12-19T08:01:13-05:00",
+      "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DETMIN-MIN",
+      "rulesPrimary": "If Minnesota wins the Detroit vs Minnesota Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Detroit vs Minnesota Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.65,
+      "yesAsk": 0.66,
+      "noBid": 0.34,
+      "noAsk": 0.35
+    },
+    {
+      "gameId": "det-min",
+      "team": "Detroit Lions",
+      "ticker": "KXNFLGAME-26DEC20DETMIN-DET",
+      "retrievedAt": "2026-12-19T08:01:13-05:00",
+      "apiUpdatedTime": "2026-12-08T05:05:00.988268Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC20DETMIN-DET",
+      "rulesPrimary": "If Detroit wins the Detroit vs Minnesota Pro Football game originally scheduled for Dec 20, 2026, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Detroit vs Minnesota Pro Football game originally scheduled for Dec 20, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.34,
+      "yesAsk": 0.35,
+      "noBid": 0.65,
+      "noAsk": 0.66
     }
   ]
 }

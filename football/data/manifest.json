@@ -81,15 +81,15 @@
     "15": {
       "path": "2026/week-15.json",
       "status": "refreshed-open",
-      "researchVersion": "2026-12-19-week15-weekend-1",
-      "dataVersion": "2026-12-19-week15-weekend-1",
-      "resultsVersion": "2026-12-19-week15-weekend-1-scores"
+      "researchVersion": "2026-12-20-week15-sunday-1",
+      "dataVersion": "2026-12-20-week15-sunday-1",
+      "resultsVersion": "2026-12-20-week15-sunday-1-scores"
     }
   },
-  "lastSuccessfulPublication": "2026-12-19T08:00:41-05:00",
-  "notice": "Week 15: all 15 upcoming games researched; Thursday final verified. Original pick and prices preserved; week open.",
-  "scoresCheckedAt": "2026-12-19T07:58:28-05:00",
-  "marketsCheckedAt": "2026-12-19T08:01:13-05:00",
-  "recordsCheckedAt": "2026-12-19T07:58:28-05:00",
+  "lastSuccessfulPublication": "2026-12-20T22:59:46-05:00",
+  "notice": "Week 15: 14 finals including a tie; Detroit–Minnesota live; Monday scheduled. Original picks preserved.",
+  "scoresCheckedAt": "2026-12-20T22:58:56-05:00",
+  "marketsCheckedAt": "2026-12-20T22:59:10-05:00",
+  "recordsCheckedAt": "2026-12-20T22:58:56-05:00",
   "scheduleCheckedAt": "2026-12-19T07:58:28-05:00"
 }
