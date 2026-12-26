@@ -88,14 +88,15 @@
     "16": {
       "path": "2026/week-16.json",
       "status": "refreshed-open",
-      "researchVersion": "2026-12-24-week16-thursday-1",
-      "dataVersion": "2026-12-24-week16-thursday-1"
+      "researchVersion": "2026-12-26-week16-weekend-1",
+      "dataVersion": "2026-12-26-week16-weekend-1",
+      "resultsVersion": "2026-12-26-week16-holiday-finals"
     }
   },
-  "lastSuccessfulPublication": "2026-12-24T08:00:30-05:00",
-  "notice": "Week 16: Thursday research and full holiday schedule published; Christmas Day picks pending. Week 15 history preserved.",
-  "scoresCheckedAt": "2026-12-20T22:58:56-05:00",
-  "marketsCheckedAt": "2026-12-24T08:00:52-05:00",
-  "recordsCheckedAt": "2026-12-20T22:58:56-05:00",
-  "scheduleCheckedAt": "2026-12-24T07:59:04-05:00"
+  "lastSuccessfulPublication": "2026-12-26T08:00:48-05:00",
+  "notice": "Week 16: all 12 remaining Saturday/Sunday/Monday games researched; four holiday finals verified. Week remains open.",
+  "scoresCheckedAt": "2026-12-26T07:57:11-05:00",
+  "marketsCheckedAt": "2026-12-26T07:59:34-05:00",
+  "recordsCheckedAt": "2026-12-26T07:57:11-05:00",
+  "scheduleCheckedAt": "2026-12-26T07:57:11-05:00"
 }
