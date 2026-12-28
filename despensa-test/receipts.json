@@ -41,5 +41,12 @@
     "discount": 26.7,
     "total": 5170.79,
     "syncId": 10
+  },
+  "trip-1798483961462": {
+    "date": "2026-12-28",
+    "subtotal": 2410.8,
+    "discount": 15.8,
+    "total": 2395.0,
+    "syncId": 11
   }
 }

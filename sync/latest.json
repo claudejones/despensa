@@ -1,74 +1,44 @@
 {
-  "syncId": 10,
-  "producedAt": "2026-12-18T22:16:03Z",
+  "syncId": 11,
+  "producedAt": "2026-12-28T23:40:00Z",
   "trips": {
-    "trip-1797617250531": {
-      "id": "trip-1797617250531",
+    "trip-1798483961462": {
+      "id": "trip-1798483961462",
       "shop": "chedraui",
       "shopName": "Chedraui Puerto Aventuras",
-      "date": "2026-12-18T12:00",
-      "fx": 19.8251,
+      "date": "2026-12-28T12:00",
+      "fx": 19.8163,
       "note": "",
       "budgetUSD": null,
       "lines": [
         {
-          "id": "oroweat-multigrano",
-          "es": "Oroweat Multigrano",
-          "en": "Multigrain bread",
-          "cat": "bakery",
+          "id": "harina-tres-estrellas-907-g",
+          "es": "Harina Tres Estrellas 907 g",
+          "en": "Plain wheat flour, 907 g",
+          "cat": "pantry",
           "q": 1,
-          "unitMXN": 93.0,
-          "lineMXN": 93.0,
+          "unitMXN": 18.0,
+          "lineMXN": 18.0,
           "state": "bought"
         },
         {
-          "id": "polvo-para-hornear-bob-s-red-mill-397-g",
-          "es": "Polvo para Hornear Bob's Red Mill 397 g",
-          "en": "Baking powder, 397 g",
-          "cat": "pantry",
+          "id": "galleta-lotus-biscoff",
+          "es": "Galleta Lotus Biscoff",
+          "en": "Biscoff cookies",
+          "cat": "snacks",
           "q": 1,
-          "unitMXN": 189.0,
-          "lineMXN": 189.0,
+          "unitMXN": 83.0,
+          "lineMXN": 83.0,
           "state": "bought"
         },
         {
-          "id": "harina-moram-sin-gluten-350-g",
-          "es": "Harina Moram Sin Gluten 350 g",
-          "en": "Gluten-free flour, 350 g — bought as the almond flour",
+          "id": "leche-de-coco-thai",
+          "es": "Leche de Coco Thai",
+          "en": "Coconut milk, tinned",
           "cat": "pantry",
           "q": 1,
-          "unitMXN": 209.0,
-          "lineMXN": 209.0,
-          "state": "bought"
-        },
-        {
-          "id": "avena-granvita-natural",
-          "es": "Avena Granvita Natural",
-          "en": "Oats — Granvita",
-          "cat": "pantry",
-          "q": 1,
-          "unitMXN": 152.0,
-          "lineMXN": 152.0,
-          "state": "bought"
-        },
-        {
-          "id": "quinoa",
-          "es": "Quinoa",
-          "en": "Quinoa — brand varies",
-          "cat": "pantry",
-          "q": 1,
-          "unitMXN": 74.0,
-          "lineMXN": 74.0,
-          "state": "bought"
-        },
-        {
-          "id": "granola-miel-de-agave",
-          "es": "Granola Miel de Agave",
-          "en": "Agave granola, 310 g",
-          "cat": "pantry",
-          "q": 1,
-          "unitMXN": 104.0,
-          "lineMXN": 104.0,
+          "unitMXN": 44.5,
+          "lineMXN": 44.5,
           "state": "bought"
         },
         {
@@ -77,38 +47,18 @@
           "en": "Nut butter",
           "cat": "pantry",
           "q": 1,
-          "unitMXN": 188.0,
-          "lineMXN": 188.0,
+          "unitMXN": 145.0,
+          "lineMXN": 145.0,
           "state": "bought"
         },
         {
-          "id": "barra-lindt-70-100-g",
-          "es": "Barra Lindt 70% 100 g",
-          "en": "Lindt 70% bar, 100 g",
-          "cat": "snacks",
-          "q": 1,
-          "unitMXN": 119.0,
-          "lineMXN": 119.0,
-          "state": "bought"
-        },
-        {
-          "id": "cacao-okko-polvo-org-nico",
-          "es": "Cacao Okko Polvo Orgánico",
-          "en": "Organic cacao powder",
+          "id": "cacao-culto-polvo",
+          "es": "Cacao Culto Polvo",
+          "en": "Cacao powder — Culto",
           "cat": "pantry",
           "q": 1,
-          "unitMXN": 129.0,
-          "lineMXN": 129.0,
-          "state": "bought"
-        },
-        {
-          "id": "jarabe-aires-del-campo-org-nico-236-ml",
-          "es": "Jarabe Aires del Campo Orgánico 236 ml",
-          "en": "Organic maple syrup, 236 ml",
-          "cat": "pantry",
-          "q": 1,
-          "unitMXN": 200.0,
-          "lineMXN": 200.0,
+          "unitMXN": 105.0,
+          "lineMXN": 105.0,
           "state": "bought"
         },
         {
@@ -122,43 +72,23 @@
           "state": "bought"
         },
         {
-          "id": "crema-barney-almendra",
-          "es": "Crema Barney Almendra",
-          "en": "Almond butter — Barney",
+          "id": "jarabe-de-agave",
+          "es": "Jarabe de Agave",
+          "en": "Agave syrup",
           "cat": "pantry",
           "q": 1,
-          "unitMXN": 278.0,
-          "lineMXN": 278.0,
+          "unitMXN": 84.0,
+          "lineMXN": 84.0,
           "state": "bought"
         },
         {
-          "id": "paprika-simply-organic-48-g",
-          "es": "Paprika Simply Organic 48 g",
-          "en": "Paprika, 48 g",
-          "cat": "pantry",
+          "id": "barra-lindt-70-100-g",
+          "es": "Barra Lindt 70% 100 g",
+          "en": "Lindt 70% bar, 100 g",
+          "cat": "snacks",
           "q": 1,
-          "unitMXN": 59.0,
-          "lineMXN": 59.0,
-          "state": "bought"
-        },
-        {
-          "id": "aceite-de-oliva",
-          "es": "Aceite de Oliva",
-          "en": "Olive oil — the regular bottle (Carbonell)",
-          "cat": "pantry",
-          "q": 1,
-          "unitMXN": 85.0,
-          "lineMXN": 85.0,
-          "state": "bought"
-        },
-        {
-          "id": "levadura-nutricional-bragg",
-          "es": "Levadura Nutricional Bragg",
-          "en": "Nutritional yeast — Bragg",
-          "cat": "pantry",
-          "q": 1,
-          "unitMXN": 289.0,
-          "lineMXN": 289.0,
+          "unitMXN": 119.0,
+          "lineMXN": 119.0,
           "state": "bought"
         },
         {
@@ -172,13 +102,13 @@
           "state": "bought"
         },
         {
-          "id": "sazonador-para-carne",
-          "es": "Sazonador para Carne",
-          "en": "Meat seasoning",
+          "id": "aceite-de-oliva",
+          "es": "Aceite de Oliva",
+          "en": "Olive oil — the regular bottle (Carbonell)",
           "cat": "pantry",
           "q": 1,
-          "unitMXN": 62.0,
-          "lineMXN": 62.0,
+          "unitMXN": 85.0,
+          "lineMXN": 85.0,
           "state": "bought"
         },
         {
@@ -186,19 +116,9 @@
           "es": "Papa Chips",
           "en": "Crisps — flavour varies",
           "cat": "snacks",
-          "q": 1,
-          "unitMXN": 61.0,
-          "lineMXN": 61.0,
-          "state": "bought"
-        },
-        {
-          "id": "papa-chips",
-          "es": "Papa Chips",
-          "en": "Crisps — flavour varies",
-          "cat": "snacks",
-          "q": 1,
-          "unitMXN": 61.0,
-          "lineMXN": 61.0,
+          "q": 2,
+          "unitMXN": 55.5,
+          "lineMXN": 111.0,
           "state": "bought"
         },
         {
@@ -212,33 +132,13 @@
           "state": "bought"
         },
         {
-          "id": "semillas-de-ch-a",
-          "es": "Semillas de Chía",
-          "en": "Chia seeds — brand varies",
+          "id": "jitomate-pelado-cirio-800-g",
+          "es": "Jitomate Pelado Cirio 800 g",
+          "en": "Peeled tomatoes, tinned — Cirio, 800 g",
           "cat": "pantry",
           "q": 1,
-          "unitMXN": 105.0,
-          "lineMXN": 105.0,
-          "state": "bought"
-        },
-        {
-          "id": "frijoles-refritos-isadora",
-          "es": "Frijoles Refritos Isadora",
-          "en": "Refried beans",
-          "cat": "protein",
-          "q": 1,
-          "unitMXN": 17.0,
-          "lineMXN": 17.0,
-          "state": "bought"
-        },
-        {
-          "id": "frijol-entero-la-sierra",
-          "es": "Frijol Entero La Sierra",
-          "en": "Whole black beans",
-          "cat": "protein",
-          "q": 1,
-          "unitMXN": 16.0,
-          "lineMXN": 16.0,
+          "unitMXN": 83.0,
+          "lineMXN": 83.0,
           "state": "bought"
         },
         {
@@ -247,117 +147,41 @@
           "en": "Paper towels",
           "cat": "home",
           "q": 1,
-          "unitMXN": 29.0,
-          "lineMXN": 29.0,
+          "unitMXN": 25.5,
+          "lineMXN": 25.5,
           "state": "bought"
         },
         {
-          "id": "crema-dental-sensodyne-2-pack",
-          "es": "Crema Dental Sensodyne 2-pack",
-          "en": "Sensodyne toothpaste — twin pack",
-          "cat": "care",
-          "q": 1,
-          "unitMXN": 146.0,
-          "lineMXN": 146.0,
+          "id": "vino-espumoso-masc",
+          "es": "Vino Espumoso Masc",
+          "en": "Non-alcoholic sparkling wine — till prints the brand truncated",
+          "cat": "drinks",
+          "q": 2,
+          "unitMXN": 179.0,
+          "lineMXN": 358.0,
           "state": "bought"
         },
         {
-          "id": "bloqueador-sun-bloc",
-          "es": "Bloqueador Sun Bloc",
-          "en": "Sunscreen — Sun Bloc",
-          "cat": "care",
-          "q": 1,
-          "unitMXN": 595.0,
-          "lineMXN": 595.0,
-          "state": "bought"
-        },
-        {
-          "id": "advil-200-mg-24-grageas",
-          "es": "Advil 200 mg 24 grageas",
-          "en": "Advil, 200 mg x24",
-          "cat": "care",
-          "q": 1,
-          "unitMXN": 100.0,
-          "lineMXN": 100.0,
-          "state": "bought"
-        },
-        {
-          "id": "huevo-mi-tierra-libre-de-jaula",
-          "es": "Huevo Mi Tierra Libre de Jaula",
-          "en": "Cage-free eggs — Mi Tierra",
+          "id": "huevo-mi-tierra-libre-de-jaula-6-pz",
+          "es": "Huevo Mi Tierra Libre de Jaula 6 pz",
+          "en": "Cage-free eggs, 6 ct — Mi Tierra",
           "cat": "protein",
           "q": 1,
-          "unitMXN": 70.0,
-          "lineMXN": 70.0,
+          "unitMXN": 37.5,
+          "lineMXN": 37.5,
           "state": "bought"
         },
         {
-          "id": "salm-n-atl-ntico",
-          "es": "Salmón Atlántico",
-          "en": "Atlantic salmon",
-          "cat": "protein",
-          "q": 1,
-          "unitMXN": 329.0,
-          "lineMXN": 329.0,
-          "state": "bought"
-        },
-        {
-          "id": "ciruela-pasa-c-h",
-          "es": "Ciruela Pasa C/H",
-          "en": "Prunes, stone-in",
-          "cat": "pantry",
-          "q": 1,
-          "unitMXN": 51.25,
-          "lineMXN": 51.25,
-          "state": "bought",
-          "kg": 0.205,
-          "rate": 250.0
-        },
-        {
-          "id": "nuez-mitad",
-          "es": "Nuez Mitad",
-          "en": "Pecan halves",
-          "cat": "pantry",
-          "q": 1,
-          "unitMXN": 118.0,
-          "lineMXN": 118.0,
-          "state": "bought",
-          "kg": 0.2,
-          "rate": 590.0
-        },
-        {
-          "id": "girasol-garapi-ado",
-          "es": "Girasol Garapiñado",
-          "en": "Candied sunflower seeds",
-          "cat": "pantry",
-          "q": 1,
-          "unitMXN": 52.0,
-          "lineMXN": 52.0,
-          "state": "bought",
-          "kg": 0.2,
-          "rate": 260.0
-        },
-        {
-          "id": "cilantro-rollo",
-          "es": "Cilantro Rollo",
-          "en": "Coriander, bunch",
+          "id": "pl-tano-chiapas-tabasco",
+          "es": "Plátano Chiapas/Tabasco",
+          "en": "Banana — 14 Nov was one bundle weighed as two bags",
           "cat": "produce",
           "q": 1,
-          "unitMXN": 8.32,
-          "lineMXN": 8.32,
-          "state": "bought"
-        },
-        {
-          "id": "ajo-granel",
-          "es": "Ajo Granel",
-          "en": "Loose garlic",
-          "cat": "produce",
-          "q": 1,
-          "unitMXN": 7.2,
-          "lineMXN": 7.2,
+          "unitMXN": 25.62,
+          "lineMXN": 25.62,
           "state": "bought",
-          "kg": 0.06,
-          "rate": 120.0
+          "kg": 1.22,
+          "rate": 21.0
         },
         {
           "id": "tomate-saladette",
@@ -365,21 +189,35 @@
           "en": "Roma tomato",
           "cat": "produce",
           "q": 1,
-          "unitMXN": 17.15,
-          "lineMXN": 17.15,
+          "unitMXN": 30.84,
+          "lineMXN": 30.84,
           "state": "bought",
-          "kg": 0.43,
-          "rate": 39.9
+          "kg": 0.515,
+          "rate": 59.9
         },
         {
-          "id": "champi-n-montebello",
-          "es": "Champiñón Montebello",
-          "en": "Button mushrooms — Montebello",
+          "id": "lim-n-s-semilla",
+          "es": "Limón s/semilla",
+          "en": "Seedless lime (green)",
           "cat": "produce",
           "q": 1,
-          "unitMXN": 149.0,
-          "lineMXN": 149.0,
-          "state": "bought"
+          "unitMXN": 10.17,
+          "lineMXN": 10.17,
+          "state": "bought",
+          "kg": 0.3,
+          "rate": 33.9
+        },
+        {
+          "id": "ciruela-pasa-s-h",
+          "es": "Ciruela Pasa S/H",
+          "en": "Prunes, pitted",
+          "cat": "pantry",
+          "q": 1,
+          "unitMXN": 61.09,
+          "lineMXN": 61.09,
+          "state": "bought",
+          "kg": 0.205,
+          "rate": 298.0
         },
         {
           "id": "cebolla-blanca",
@@ -387,20 +225,20 @@
           "en": "White onion",
           "cat": "produce",
           "q": 1,
-          "unitMXN": 13.72,
-          "lineMXN": 13.72,
+          "unitMXN": 12.32,
+          "lineMXN": 12.32,
           "state": "bought",
           "kg": 0.28,
-          "rate": 49.0
+          "rate": 44.0
         },
         {
-          "id": "ar-ndanos-jumbo",
-          "es": "Arándanos Jumbo",
-          "en": "Blueberries — jumbo punnet",
+          "id": "champi-n-y-cremini-500-g",
+          "es": "Champiñón y Cremini 500 g",
+          "en": "Mushroom & cremini punnet, 500 g",
           "cat": "produce",
           "q": 1,
-          "unitMXN": 129.0,
-          "lineMXN": 129.0,
+          "unitMXN": 76.46,
+          "lineMXN": 76.46,
           "state": "bought"
         },
         {
@@ -409,23 +247,45 @@
           "en": "Hass avocado",
           "cat": "produce",
           "q": 1,
-          "unitMXN": 22.98,
-          "lineMXN": 22.98,
+          "unitMXN": 31.36,
+          "lineMXN": 31.36,
           "state": "bought",
-          "kg": 0.49,
-          "rate": 46.9
+          "kg": 0.64,
+          "rate": 49.0
         },
         {
-          "id": "pl-tano-chiapas-tabasco",
-          "es": "Plátano Chiapas/Tabasco",
-          "en": "Banana",
+          "id": "papa-blanca-alpha",
+          "es": "Papa Blanca Alpha",
+          "en": "White potatoes",
           "cat": "produce",
           "q": 1,
-          "unitMXN": 45.57,
-          "lineMXN": 45.57,
+          "unitMXN": 44.24,
+          "lineMXN": 44.24,
           "state": "bought",
-          "kg": 2.17,
-          "rate": 21.0
+          "kg": 0.79,
+          "rate": 56.0
+        },
+        {
+          "id": "cilantro-rollo",
+          "es": "Cilantro Rollo",
+          "en": "Coriander, bunch",
+          "cat": "produce",
+          "q": 1,
+          "unitMXN": 7.9,
+          "lineMXN": 7.9,
+          "state": "bought"
+        },
+        {
+          "id": "pera-mantequilla-anjou",
+          "es": "Pera Mantequilla/Anjou",
+          "en": "Anjou pear",
+          "cat": "produce",
+          "q": 1,
+          "unitMXN": 36.13,
+          "lineMXN": 36.13,
+          "state": "bought",
+          "kg": 0.485,
+          "rate": 74.5
         },
         {
           "id": "espinaca-earthbound-farm",
@@ -435,16 +295,6 @@
           "q": 1,
           "unitMXN": 159.9,
           "lineMXN": 159.9,
-          "state": "bought"
-        },
-        {
-          "id": "sanissimo-ma-z-360-g",
-          "es": "Sanissimo Maíz 360 g",
-          "en": "Corn crackers — Sanissimo, 360 g",
-          "cat": "snacks",
-          "q": 1,
-          "unitMXN": 72.5,
-          "lineMXN": 72.5,
           "state": "bought"
         },
         {
@@ -458,13 +308,13 @@
           "state": "bought"
         },
         {
-          "id": "queso-noche-buena-manchego-rebanado-400-g",
-          "es": "Queso Noche Buena Manchego Rebanado 400 g",
-          "en": "Sliced manchego, 400 g",
+          "id": "violife-im",
+          "es": "Violife Im",
+          "en": "Vegan cheese — till prints the name truncated",
           "cat": "chilled",
           "q": 1,
-          "unitMXN": 99.0,
-          "lineMXN": 99.0,
+          "unitMXN": 133.0,
+          "lineMXN": 133.0,
           "state": "bought"
         },
         {
@@ -473,9 +323,11 @@
           "en": "Corn tortillas, 500 g",
           "cat": "bakery",
           "q": 1,
-          "unitMXN": 13.0,
-          "lineMXN": 13.0,
-          "state": "bought"
+          "unitMXN": 13.37,
+          "lineMXN": 13.37,
+          "state": "bought",
+          "kg": 0.955,
+          "rate": 14.0
         },
         {
           "id": "pollo-rostizado",
@@ -488,59 +340,43 @@
           "state": "bought"
         },
         {
-          "id": "molde-para-hornear",
-          "es": "Molde para Hornear",
-          "en": "Loaf tin",
-          "cat": "oneoff",
+          "id": "cinta-3m",
+          "es": "Cinta 3M",
+          "en": "Packing tape — 3M",
+          "cat": "home",
           "q": 1,
-          "unitMXN": 89.0,
-          "lineMXN": 89.0,
+          "unitMXN": 79.0,
+          "lineMXN": 79.0,
           "state": "bought"
         },
         {
-          "id": "30-de-descuento-en-art-culos-de-cocina",
-          "es": "30% de descuento en artículos de cocina",
-          "en": "30% kitchenware promotion",
-          "cat": "oneoff",
+          "id": "20-de-descuento-en-adhesivos",
+          "es": "20% de descuento en adhesivos",
+          "en": "20% adhesives promotion",
+          "cat": "home",
           "q": 1,
-          "unitMXN": -26.7,
-          "lineMXN": -26.7,
+          "unitMXN": -15.8,
+          "lineMXN": -15.8,
           "state": "bought"
         }
       ],
-      "listed": 5170.79,
-      "receiptTotal": 5170.79,
+      "listed": 2395.0,
+      "receiptTotal": 2395.0,
       "offList": 0,
-      "bought": 48,
+      "bought": 33,
       "skipped": 0,
-      "planned": 48,
-      "totalUSD": 260.82
+      "planned": 33,
+      "totalUSD": 120.86
     }
   },
   "removeTrips": [],
   "removeItems": [
-    "almond-flour-wzjp",
-    "baking-power-xxf8",
-    "coco-power-r7dt",
-    "cocobar-siyk",
-    "lined-loaf-pan-8399",
-    "white-onion-1u5o",
-    "pecans-2xdt",
-    "cilantro-5bjq",
-    "black-beans-ju22",
-    "paprika-obsn",
-    "chicken-seasoning-oyh7"
+    "canned-tomotos-ni8e",
+    "coconut-milk-canned-nz2i",
+    "6-pack-of-eggs-7sqy",
+    "non-alcohol-champagne-vqfr",
+    "packing-tape-rmpc",
+    "flour-1lmv"
   ],
-  "catalogue": {
-    "crema-dental-sensodyne": {
-      "p": 145.0,
-      "hist": [
-        {
-          "d": "2026-11-14",
-          "p": 145.0,
-          "shop": "chedraui"
-        }
-      ]
-    }
-  }
+  "catalogue": {}
 }
