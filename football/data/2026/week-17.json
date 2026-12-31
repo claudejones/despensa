@@ -1,0 +1,2601 @@
+{
+  "schemaVersion": 1,
+  "season": 2026,
+  "week": 17,
+  "status": "refreshed-open",
+  "researchVersion": "2026-12-31-week17-thursday-1",
+  "dataVersion": "2026-12-31-week17-thursday-1",
+  "researchedAt": "2026-12-31T08:06:44-05:00",
+  "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+  "recordsCheckedAt": "2026-12-31T08:03:33-05:00",
+  "games": [
+    {
+      "id": "bal-cin",
+      "kickoff": "2026-12-31T20:15:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873156",
+      "venue": "Paycor Stadium",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:36-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873156"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "Cincinnati Bengals: 3 wins in last 5; latest W 41-23 @ Indianapolis Colts.",
+            "Baltimore Ravens: 1 wins in last 5; latest W 23-20 OT vs Cleveland Browns."
+          ],
+          "sourceIds": [
+            "thu17-401873156"
+          ],
+          "asOf": "2026-12-31T08:03:36-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Both teams missing important defenders; final inactives pending",
+          "details": [
+            "Cincinnati rules out Dax Hill, Cedric Johnson, Shemar Stewart, Dalton Risner and Swayze Bozeman. Burrow (ribs), Brown (ankle), Perine (knee) and Young (ribs) have no final designation; Wednesday was a walkthrough estimate.",
+            "Baltimore rules out Hamilton, Humphrey, Awuzie and Stanley; its own report says Wiggins cleared to return and Hawkins placed on injured reserve.",
+            "Source discrepancy: Cincinnati-hosted Baltimore table lists Wiggins Out and omits Out for Humphrey and Stanley. Baltimore own December 30 report and the designation summary agree on the four ruled out; final game-day inactive list still pending."
+          ],
+          "sourceIds": [
+            "thu17-bengals",
+            "thu17-ravens"
+          ],
+          "asOf": "2026-12-31T08:06:44-05:00"
+        },
+        {
+          "category": "matchup",
+          "summary": "Qualitative edge to Cincinnati passing; Baltimore rushing and pressure are counters",
+          "details": [
+            "NFL capsule: Cincinnati averages 265.1 passing yards (1st), 27.9 points and converts 47.4% of third downs. Baltimore allows 225.3 passing yards and loses three secondary veterans.",
+            "Baltimore averages 124.1 rushing yards; Cincinnati allows 128.9. Henry has 966 rushing yards and 13 rushing touchdowns; this is a credible counter to the Cincinnati lean.",
+            "Baltimore has 44 defensive sacks; Cincinnati has allowed 30. Risner absence adds protection uncertainty. Jacoby Brissett is the quarterback discussed in the official scouting report and capsule; final starters are unconfirmed.",
+            "Inference: favor Cincinnati passing efficiency against depleted coverage, with low confidence because of divisional variance, Cincinnati absences and unverified weather."
+          ],
+          "sourceIds": [
+            "thu17-caps.pdf",
+            "thu17-ravens",
+            "thu17-preview",
+            "thu17-bengals"
+          ],
+          "asOf": "2026-12-31T08:06:44-05:00"
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "Baltimore Ravens YES bid/ask $0.16/$0.17; captured 2026-12-31T08:07:00-05:00.",
+            "Cincinnati Bengals YES bid/ask $0.83/$0.84; captured 2026-12-31T08:07:00-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-26DEC31BALCIN-BAL",
+            "thu17-KXNFLGAME-26DEC31BALCIN-CIN"
+          ],
+          "asOf": "2026-12-31T08:07:00-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Earlier meeting favored Cincinnati; historical results are context only",
+          "details": [
+            "NFL capsule records Cincinnati 35\u201313 at Baltimore on October 25, 2026. Baltimore leads the regular-season series 33\u201328; away teams won four of the last five.",
+            "Latest verified games: Baltimore beat Cleveland 23\u201320 in overtime; Cincinnati beat Indianapolis 41\u201323. These facts do not supply a calibrated probability."
+          ],
+          "sourceIds": [
+            "thu17-caps.pdf"
+          ],
+          "asOf": "2026-12-31T08:06:44-05:00"
+        }
+      ],
+      "availability": [
+        {
+          "team": "Cincinnati Bengals",
+          "name": "Dax Hill",
+          "position": "CB",
+          "status": "Out",
+          "note": "Concussion/shoulder",
+          "sourceIds": [
+            "thu17-bengals"
+          ],
+          "asOf": "2026-12-31T08:03:31-05:00"
+        },
+        {
+          "team": "Cincinnati Bengals",
+          "name": "Cedric Johnson",
+          "position": "DE",
+          "status": "Out",
+          "note": "Shoulder",
+          "sourceIds": [
+            "thu17-bengals"
+          ],
+          "asOf": "2026-12-31T08:03:31-05:00"
+        },
+        {
+          "team": "Cincinnati Bengals",
+          "name": "Shemar Stewart",
+          "position": "DE",
+          "status": "Out",
+          "note": "Knee",
+          "sourceIds": [
+            "thu17-bengals"
+          ],
+          "asOf": "2026-12-31T08:03:31-05:00"
+        },
+        {
+          "team": "Cincinnati Bengals",
+          "name": "Dalton Risner",
+          "position": "G",
+          "status": "Out",
+          "note": "Illness/knee in designation summary; table lists illness",
+          "sourceIds": [
+            "thu17-bengals"
+          ],
+          "asOf": "2026-12-31T08:03:31-05:00"
+        },
+        {
+          "team": "Cincinnati Bengals",
+          "name": "Swayze Bozeman",
+          "position": "LB",
+          "status": "Out",
+          "note": "Neck",
+          "sourceIds": [
+            "thu17-bengals"
+          ],
+          "asOf": "2026-12-31T08:03:31-05:00"
+        },
+        {
+          "team": "Cincinnati Bengals",
+          "name": "Joe Burrow",
+          "position": "QB",
+          "status": "No game designation",
+          "note": "Ribs; full participation in estimated Wednesday walkthrough report; final inactives pending",
+          "sourceIds": [
+            "thu17-bengals"
+          ],
+          "asOf": "2026-12-31T08:03:31-05:00"
+        },
+        {
+          "team": "Cincinnati Bengals",
+          "name": "Chase Brown",
+          "position": "HB",
+          "status": "No game designation",
+          "note": "Ankle; full participation in estimated Wednesday walkthrough report; final inactives pending",
+          "sourceIds": [
+            "thu17-bengals"
+          ],
+          "asOf": "2026-12-31T08:03:31-05:00"
+        },
+        {
+          "team": "Cincinnati Bengals",
+          "name": "Samaje Perine",
+          "position": "HB",
+          "status": "No game designation",
+          "note": "Knee; full participation in estimated Wednesday walkthrough report; final inactives pending",
+          "sourceIds": [
+            "thu17-bengals"
+          ],
+          "asOf": "2026-12-31T08:03:31-05:00"
+        },
+        {
+          "team": "Cincinnati Bengals",
+          "name": "Colbie Young",
+          "position": "WR",
+          "status": "No game designation",
+          "note": "Ribs; full participation in estimated Wednesday walkthrough report; final inactives pending",
+          "sourceIds": [
+            "thu17-bengals"
+          ],
+          "asOf": "2026-12-31T08:03:31-05:00"
+        },
+        {
+          "team": "Baltimore Ravens",
+          "name": "Kyle Hamilton",
+          "position": "S",
+          "status": "Out",
+          "note": "Groin",
+          "sourceIds": [
+            "thu17-ravens"
+          ],
+          "asOf": "2026-12-31T08:03:32-05:00"
+        },
+        {
+          "team": "Baltimore Ravens",
+          "name": "Marlon Humphrey",
+          "position": "CB",
+          "status": "Out",
+          "note": "Stinger; Baltimore own report overrides conflicting opponent table",
+          "sourceIds": [
+            "thu17-ravens"
+          ],
+          "asOf": "2026-12-31T08:03:32-05:00"
+        },
+        {
+          "team": "Baltimore Ravens",
+          "name": "Chidobe Awuzie",
+          "position": "CB",
+          "status": "Out",
+          "note": "Neck",
+          "sourceIds": [
+            "thu17-ravens"
+          ],
+          "asOf": "2026-12-31T08:03:32-05:00"
+        },
+        {
+          "team": "Baltimore Ravens",
+          "name": "Ronnie Stanley",
+          "position": "OT",
+          "status": "Out",
+          "note": "Ankle; Baltimore own report overrides conflicting opponent table",
+          "sourceIds": [
+            "thu17-ravens"
+          ],
+          "asOf": "2026-12-31T08:03:32-05:00"
+        },
+        {
+          "team": "Baltimore Ravens",
+          "name": "Nate Wiggins",
+          "position": "CB",
+          "status": "Cleared to return",
+          "note": "Concussion; Baltimore own report conflicts with opponent table; final inactives pending",
+          "sourceIds": [
+            "thu17-ravens"
+          ],
+          "asOf": "2026-12-31T08:03:32-05:00"
+        },
+        {
+          "team": "Baltimore Ravens",
+          "name": "Jaylinn Hawkins",
+          "position": "S",
+          "status": "Injured reserve",
+          "note": "Back; per Baltimore report",
+          "sourceIds": [
+            "thu17-ravens"
+          ],
+          "asOf": "2026-12-31T08:03:32-05:00"
+        }
+      ],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable"
+      ],
+      "home": {
+        "id": "cincinnati-bengals",
+        "name": "Cincinnati Bengals",
+        "record": "10-5-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cin.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "baltimore-ravens",
+        "name": "Baltimore Ravens",
+        "record": "5-9-1",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/bal.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "researchReviewedAt": "2026-12-31T08:06:44-05:00"
+    },
+    {
+      "id": "wsh-jax",
+      "kickoff": "2027-01-02T16:30:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873160",
+      "venue": "EverBank Stadium",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:36-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873160"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "Jacksonville Jaguars: 4 wins in last 5; latest W 30-24 @ Dallas Cowboys.",
+            "Washington Commanders: 3 wins in last 5; latest W 17-10 @ Minnesota Vikings."
+          ],
+          "sourceIds": [
+            "thu17-401873160"
+          ],
+          "asOf": "2026-12-31T08:03:36-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Availability research pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "matchup",
+          "summary": "Detailed matchup review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "Washington Commanders YES bid/ask $0.25/$0.27; captured 2026-12-31T08:07:00-05:00.",
+            "Jacksonville Jaguars YES bid/ask $0.73/$0.74; captured 2026-12-31T08:07:00-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-27JAN02WASJAC-WAS",
+            "thu17-KXNFLGAME-27JAN02WASJAC-JAC"
+          ],
+          "asOf": "2026-12-31T08:07:00-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Head-to-head review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        }
+      ],
+      "availability": [],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable",
+        "Full availability and matchup research pending; no independent pick published yet"
+      ],
+      "home": {
+        "id": "jacksonville-jaguars",
+        "name": "Jacksonville Jaguars",
+        "record": "11-4-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/jax.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "washington-commanders",
+        "name": "Washington Commanders",
+        "record": "7-7-1",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/wsh.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      }
+    },
+    {
+      "id": "kc-lac",
+      "kickoff": "2027-01-02T20:00:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873158",
+      "venue": "SoFi Stadium",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:36-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873158"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "Los Angeles Chargers: 2 wins in last 5; latest W 22-20 @ Miami Dolphins.",
+            "Kansas City Chiefs: 2 wins in last 5; latest W 20-9 vs San Francisco 49ers."
+          ],
+          "sourceIds": [
+            "thu17-401873158"
+          ],
+          "asOf": "2026-12-31T08:03:36-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Availability research pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "matchup",
+          "summary": "Detailed matchup review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "Kansas City Chiefs YES bid/ask $0.78/$0.79; captured 2026-12-31T08:07:00-05:00.",
+            "Los Angeles Chargers YES bid/ask $0.21/$0.22; captured 2026-12-31T08:07:00-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-27JAN02KCLAC-KC",
+            "thu17-KXNFLGAME-27JAN02KCLAC-LAC"
+          ],
+          "asOf": "2026-12-31T08:07:00-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Head-to-head review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        }
+      ],
+      "availability": [],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable",
+        "Full availability and matchup research pending; no independent pick published yet"
+      ],
+      "home": {
+        "id": "los-angeles-chargers",
+        "name": "Los Angeles Chargers",
+        "record": "3-12-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lac.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "kansas-city-chiefs",
+        "name": "Kansas City Chiefs",
+        "record": "10-5-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/kc.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      }
+    },
+    {
+      "id": "no-atl",
+      "kickoff": "2027-01-03T13:00:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873164",
+      "venue": "Mercedes-Benz Stadium",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:36-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873164"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "Atlanta Falcons: 1 wins in last 5; latest L 26-9 vs Tampa Bay Buccaneers.",
+            "New Orleans Saints: 2 wins in last 5; latest W 41-16 vs Arizona Cardinals."
+          ],
+          "sourceIds": [
+            "thu17-401873164"
+          ],
+          "asOf": "2026-12-31T08:03:36-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Availability research pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "matchup",
+          "summary": "Detailed matchup review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "New Orleans Saints YES bid/ask $0.56/$0.57; captured 2026-12-31T08:07:00-05:00.",
+            "Atlanta Falcons YES bid/ask $0.44/$0.45; captured 2026-12-31T08:07:00-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-27JAN03NOATL-NO",
+            "thu17-KXNFLGAME-27JAN03NOATL-ATL"
+          ],
+          "asOf": "2026-12-31T08:07:00-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Head-to-head review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        }
+      ],
+      "availability": [],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable",
+        "Full availability and matchup research pending; no independent pick published yet"
+      ],
+      "home": {
+        "id": "atlanta-falcons",
+        "name": "Atlanta Falcons",
+        "record": "4-11-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/atl.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "new-orleans-saints",
+        "name": "New Orleans Saints",
+        "record": "5-10-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/no.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      }
+    },
+    {
+      "id": "ind-cle",
+      "kickoff": "2027-01-03T13:00:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873162",
+      "venue": "Huntington Bank Field",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:36-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873162"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "Cleveland Browns: 2 wins in last 5; latest L 23-20 OT @ Baltimore Ravens.",
+            "Indianapolis Colts: 1 wins in last 5; latest L 41-23 vs Cincinnati Bengals."
+          ],
+          "sourceIds": [
+            "thu17-401873162"
+          ],
+          "asOf": "2026-12-31T08:03:36-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Availability research pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "matchup",
+          "summary": "Detailed matchup review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "Indianapolis Colts YES bid/ask $0.28/$0.29; captured 2026-12-31T08:07:02-05:00.",
+            "Cleveland Browns YES bid/ask $0.71/$0.72; captured 2026-12-31T08:07:02-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-27JAN03INDCLE-IND",
+            "thu17-KXNFLGAME-27JAN03INDCLE-CLE"
+          ],
+          "asOf": "2026-12-31T08:07:02-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Head-to-head review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        }
+      ],
+      "availability": [],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable",
+        "Full availability and matchup research pending; no independent pick published yet"
+      ],
+      "home": {
+        "id": "cleveland-browns",
+        "name": "Cleveland Browns",
+        "record": "8-7-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/cle.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "indianapolis-colts",
+        "name": "Indianapolis Colts",
+        "record": "4-11-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ind.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      }
+    },
+    {
+      "id": "nyg-dal",
+      "kickoff": "2027-01-03T13:00:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873165",
+      "venue": "AT&T Stadium",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:36-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873165"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "Dallas Cowboys: 1 wins in last 5; latest L 30-24 vs Jacksonville Jaguars.",
+            "New York Giants: 2 wins in last 5; latest L 17-10 @ Detroit Lions."
+          ],
+          "sourceIds": [
+            "thu17-401873165"
+          ],
+          "asOf": "2026-12-31T08:03:36-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Availability research pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "matchup",
+          "summary": "Detailed matchup review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "New York Giants YES bid/ask $0.41/$0.42; captured 2026-12-31T08:07:03-05:00.",
+            "Dallas Cowboys YES bid/ask $0.58/$0.59; captured 2026-12-31T08:07:03-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-27JAN03NYGDAL-NYG",
+            "thu17-KXNFLGAME-27JAN03NYGDAL-DAL"
+          ],
+          "asOf": "2026-12-31T08:07:03-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Head-to-head review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        }
+      ],
+      "availability": [],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable",
+        "Full availability and matchup research pending; no independent pick published yet"
+      ],
+      "home": {
+        "id": "dallas-cowboys",
+        "name": "Dallas Cowboys",
+        "record": "5-10-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/dal.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "new-york-giants",
+        "name": "New York Giants",
+        "record": "8-6-1",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyg.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      }
+    },
+    {
+      "id": "pit-ten",
+      "kickoff": "2027-01-03T13:00:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873166",
+      "venue": "Nissan Stadium",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:36-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873166"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "Tennessee Titans: 2 wins in last 5; latest L 16-10 @ Las Vegas Raiders.",
+            "Pittsburgh Steelers: 2 wins in last 5; latest L 16-6 vs Carolina Panthers."
+          ],
+          "sourceIds": [
+            "thu17-401873166"
+          ],
+          "asOf": "2026-12-31T08:03:36-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Availability research pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "matchup",
+          "summary": "Detailed matchup review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "Pittsburgh Steelers YES bid/ask $0.56/$0.57; captured 2026-12-31T08:07:03-05:00.",
+            "Tennessee Titans YES bid/ask $0.44/$0.45; captured 2026-12-31T08:07:02-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-27JAN03PITTEN-PIT",
+            "thu17-KXNFLGAME-27JAN03PITTEN-TEN"
+          ],
+          "asOf": "2026-12-31T08:07:03-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Head-to-head review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        }
+      ],
+      "availability": [],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable",
+        "Full availability and matchup research pending; no independent pick published yet"
+      ],
+      "home": {
+        "id": "tennessee-titans",
+        "name": "Tennessee Titans",
+        "record": "3-12-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ten.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "pittsburgh-steelers",
+        "name": "Pittsburgh Steelers",
+        "record": "8-6-1",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/pit.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      }
+    },
+    {
+      "id": "buf-mia",
+      "kickoff": "2027-01-03T13:00:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873161",
+      "venue": "Hard Rock Stadium",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:36-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873161"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "Miami Dolphins: 0 wins in last 5; latest L 22-20 vs Los Angeles Chargers.",
+            "Buffalo Bills: 4 wins in last 5; latest W 24-20 @ Denver Broncos."
+          ],
+          "sourceIds": [
+            "thu17-401873161"
+          ],
+          "asOf": "2026-12-31T08:03:36-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Availability research pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "matchup",
+          "summary": "Detailed matchup review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "Buffalo Bills YES bid/ask $0.91/$0.92; captured 2026-12-31T08:07:03-05:00.",
+            "Miami Dolphins YES bid/ask $0.08/$0.09; captured 2026-12-31T08:07:02-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-27JAN03BUFMIA-BUF",
+            "thu17-KXNFLGAME-27JAN03BUFMIA-MIA"
+          ],
+          "asOf": "2026-12-31T08:07:03-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Head-to-head review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        }
+      ],
+      "availability": [],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable",
+        "Full availability and matchup research pending; no independent pick published yet"
+      ],
+      "home": {
+        "id": "miami-dolphins",
+        "name": "Miami Dolphins",
+        "record": "1-14-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/mia.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "buffalo-bills",
+        "name": "Buffalo Bills",
+        "record": "13-2-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/buf.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      }
+    },
+    {
+      "id": "min-nyj",
+      "kickoff": "2027-01-03T13:00:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873163",
+      "venue": "MetLife Stadium",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:39-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873163"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "New York Jets: 4 wins in last 5; latest W 34-0 vs New England Patriots.",
+            "Minnesota Vikings: 3 wins in last 5; latest L 17-10 vs Washington Commanders."
+          ],
+          "sourceIds": [
+            "thu17-401873163"
+          ],
+          "asOf": "2026-12-31T08:03:39-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Availability research pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "matchup",
+          "summary": "Detailed matchup review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "Minnesota Vikings YES bid/ask $0.66/$0.67; captured 2026-12-31T08:07:05-05:00.",
+            "New York Jets YES bid/ask $0.34/$0.35; captured 2026-12-31T08:07:05-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-27JAN03MINNYJ-MIN",
+            "thu17-KXNFLGAME-27JAN03MINNYJ-NYJ"
+          ],
+          "asOf": "2026-12-31T08:07:05-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Head-to-head review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        }
+      ],
+      "availability": [],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable",
+        "Full availability and matchup research pending; no independent pick published yet"
+      ],
+      "home": {
+        "id": "new-york-jets",
+        "name": "New York Jets",
+        "record": "6-9-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/nyj.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "minnesota-vikings",
+        "name": "Minnesota Vikings",
+        "record": "10-5-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/min.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      }
+    },
+    {
+      "id": "lar-tb",
+      "kickoff": "2027-01-03T13:00:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873159",
+      "venue": "Raymond James Stadium",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:39-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873159"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "Tampa Bay Buccaneers: 3 wins in last 5; latest W 26-9 @ Atlanta Falcons.",
+            "Los Angeles Rams: 2 wins in last 5; latest L 20-13 @ Seattle Seahawks."
+          ],
+          "sourceIds": [
+            "thu17-401873159"
+          ],
+          "asOf": "2026-12-31T08:03:39-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Availability research pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "matchup",
+          "summary": "Detailed matchup review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "Los Angeles Rams YES bid/ask $0.65/$0.66; captured 2026-12-31T08:07:05-05:00.",
+            "Tampa Bay Buccaneers YES bid/ask $0.35/$0.36; captured 2026-12-31T08:07:05-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-27JAN03LARTB-LAR",
+            "thu17-KXNFLGAME-27JAN03LARTB-TB"
+          ],
+          "asOf": "2026-12-31T08:07:05-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Head-to-head review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        }
+      ],
+      "availability": [],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable",
+        "Full availability and matchup research pending; no independent pick published yet"
+      ],
+      "home": {
+        "id": "tampa-bay-buccaneers",
+        "name": "Tampa Bay Buccaneers",
+        "record": "6-9-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/tb.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "los-angeles-rams",
+        "name": "Los Angeles Rams",
+        "record": "8-7-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lar.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      }
+    },
+    {
+      "id": "sea-car",
+      "kickoff": "2027-01-03T13:00:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873167",
+      "venue": "Bank of America Stadium",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:39-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873167"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "Carolina Panthers: 4 wins in last 5; latest W 16-6 @ Pittsburgh Steelers.",
+            "Seattle Seahawks: 4 wins in last 5; latest W 20-13 vs Los Angeles Rams."
+          ],
+          "sourceIds": [
+            "thu17-401873167"
+          ],
+          "asOf": "2026-12-31T08:03:39-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Availability research pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "matchup",
+          "summary": "Detailed matchup review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "Seattle Seahawks YES bid/ask $0.64/$0.65; captured 2026-12-31T08:07:05-05:00.",
+            "Carolina Panthers YES bid/ask $0.34/$0.35; captured 2026-12-31T08:07:05-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-27JAN03SEACAR-SEA",
+            "thu17-KXNFLGAME-27JAN03SEACAR-CAR"
+          ],
+          "asOf": "2026-12-31T08:07:05-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Head-to-head review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        }
+      ],
+      "availability": [],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable",
+        "Full availability and matchup research pending; no independent pick published yet"
+      ],
+      "home": {
+        "id": "carolina-panthers",
+        "name": "Carolina Panthers",
+        "record": "9-6-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/car.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "seattle-seahawks",
+        "name": "Seattle Seahawks",
+        "record": "10-5-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sea.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      }
+    },
+    {
+      "id": "lv-ari",
+      "kickoff": "2027-01-03T16:05:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873168",
+      "venue": "State Farm Stadium",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:39-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873168"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "Arizona Cardinals: 1 wins in last 5; latest L 41-16 @ New Orleans Saints.",
+            "Las Vegas Raiders: 2 wins in last 5; latest W 16-10 vs Tennessee Titans."
+          ],
+          "sourceIds": [
+            "thu17-401873168"
+          ],
+          "asOf": "2026-12-31T08:03:39-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Availability research pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "matchup",
+          "summary": "Detailed matchup review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "Las Vegas Raiders YES bid/ask $0.71/$0.72; captured 2026-12-31T08:07:05-05:00.",
+            "Arizona Cardinals YES bid/ask $0.29/$0.30; captured 2026-12-31T08:07:05-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-27JAN03LVARI-LV",
+            "thu17-KXNFLGAME-27JAN03LVARI-ARI"
+          ],
+          "asOf": "2026-12-31T08:07:05-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Head-to-head review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        }
+      ],
+      "availability": [],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable",
+        "Full availability and matchup research pending; no independent pick published yet"
+      ],
+      "home": {
+        "id": "arizona-cardinals",
+        "name": "Arizona Cardinals",
+        "record": "4-11-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ari.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "las-vegas-raiders",
+        "name": "Las Vegas Raiders",
+        "record": "6-9-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/lv.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      }
+    },
+    {
+      "id": "det-chi",
+      "kickoff": "2027-01-03T16:25:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873169",
+      "venue": "Soldier Field",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:39-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873169"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "Chicago Bears: 4 wins in last 5; latest W 21-19 vs Green Bay Packers.",
+            "Detroit Lions: 4 wins in last 5; latest W 17-10 vs New York Giants."
+          ],
+          "sourceIds": [
+            "thu17-401873169"
+          ],
+          "asOf": "2026-12-31T08:03:39-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Availability research pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "matchup",
+          "summary": "Detailed matchup review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "Detroit Lions YES bid/ask $0.31/$0.32; captured 2026-12-31T08:07:08-05:00.",
+            "Chicago Bears YES bid/ask $0.68/$0.69; captured 2026-12-31T08:07:08-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-27JAN03DETCHI-DET",
+            "thu17-KXNFLGAME-27JAN03DETCHI-CHI"
+          ],
+          "asOf": "2026-12-31T08:07:08-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Head-to-head review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        }
+      ],
+      "availability": [],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable",
+        "Full availability and matchup research pending; no independent pick published yet"
+      ],
+      "home": {
+        "id": "chicago-bears",
+        "name": "Chicago Bears",
+        "record": "12-3-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/chi.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "detroit-lions",
+        "name": "Detroit Lions",
+        "record": "12-3-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/det.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      }
+    },
+    {
+      "id": "phi-sf",
+      "kickoff": "2027-01-03T16:25:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873170",
+      "venue": "Levi's Stadium",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:39-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873170"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "San Francisco 49ers: 4 wins in last 5; latest L 20-9 @ Kansas City Chiefs.",
+            "Philadelphia Eagles: 1 wins in last 5; latest L 17-13 vs Houston Texans."
+          ],
+          "sourceIds": [
+            "thu17-401873170"
+          ],
+          "asOf": "2026-12-31T08:03:39-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Availability research pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "matchup",
+          "summary": "Detailed matchup review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "Philadelphia Eagles YES bid/ask $0.08/$0.09; captured 2026-12-31T08:07:08-05:00.",
+            "San Francisco 49ers YES bid/ask $0.92/$0.93; captured 2026-12-31T08:07:08-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-27JAN03PHISF-PHI",
+            "thu17-KXNFLGAME-27JAN03PHISF-SF"
+          ],
+          "asOf": "2026-12-31T08:07:08-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Head-to-head review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        }
+      ],
+      "availability": [],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable",
+        "Full availability and matchup research pending; no independent pick published yet"
+      ],
+      "home": {
+        "id": "san-francisco-49ers",
+        "name": "San Francisco 49ers",
+        "record": "13-2-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/sf.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "philadelphia-eagles",
+        "name": "Philadelphia Eagles",
+        "record": "4-11-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/phi.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      }
+    },
+    {
+      "id": "den-ne",
+      "kickoff": "2027-01-03T20:20:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873157",
+      "venue": "Gillette Stadium",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:39-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873157"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "New England Patriots: 3 wins in last 5; latest L 34-0 @ New York Jets.",
+            "Denver Broncos: 3 wins in last 5; latest L 24-20 vs Buffalo Bills."
+          ],
+          "sourceIds": [
+            "thu17-401873157"
+          ],
+          "asOf": "2026-12-31T08:03:39-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Availability research pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "matchup",
+          "summary": "Detailed matchup review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "Denver Broncos YES bid/ask $0.58/$0.59; captured 2026-12-31T08:07:08-05:00.",
+            "New England Patriots YES bid/ask $0.42/$0.43; captured 2026-12-31T08:07:08-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-27JAN03DENNE-DEN",
+            "thu17-KXNFLGAME-27JAN03DENNE-NE"
+          ],
+          "asOf": "2026-12-31T08:07:08-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Head-to-head review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        }
+      ],
+      "availability": [],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable",
+        "Full availability and matchup research pending; no independent pick published yet"
+      ],
+      "home": {
+        "id": "new-england-patriots",
+        "name": "New England Patriots",
+        "record": "8-7-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/ne.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "denver-broncos",
+        "name": "Denver Broncos",
+        "record": "11-4-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/den.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      }
+    },
+    {
+      "id": "hou-gb",
+      "kickoff": "2027-01-04T20:15:00-05:00",
+      "status": "scheduled",
+      "espnEventId": "401873171",
+      "venue": "Lambeau Field",
+      "neutralSite": false,
+      "verifiedAt": "2026-12-31T08:03:39-05:00",
+      "scheduleCheckedAt": "2026-12-31T08:03:32-05:00",
+      "sourceIds": [
+        "thu17-score",
+        "thu17-schedule",
+        "thu17-401873171"
+      ],
+      "insights": [
+        {
+          "category": "form",
+          "summary": "Recent results; not adjusted for opponent strength",
+          "details": [
+            "Green Bay Packers: 2 wins in last 5; latest L 21-19 @ Chicago Bears.",
+            "Houston Texans: 2 wins in last 5; latest W 17-13 @ Philadelphia Eagles."
+          ],
+          "sourceIds": [
+            "thu17-401873171"
+          ],
+          "asOf": "2026-12-31T08:03:39-05:00"
+        },
+        {
+          "category": "injuries",
+          "summary": "Availability research pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "matchup",
+          "summary": "Detailed matchup review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        },
+        {
+          "category": "market",
+          "summary": "Timestamped contract quotes; not model probabilities or guaranteed execution",
+          "details": [
+            "Houston Texans YES bid/ask $0.37/$0.38; captured 2026-12-31T08:07:08-05:00.",
+            "Green Bay Packers YES bid/ask $0.63/$0.64; captured 2026-12-31T08:07:08-05:00.",
+            "Fees and order-book depth unverified. No executable combo quote; no recommendation or expected value is claimed."
+          ],
+          "sourceIds": [
+            "thu17-KXNFLGAME-27JAN04HOUGB-HOU",
+            "thu17-KXNFLGAME-27JAN04HOUGB-GB"
+          ],
+          "asOf": "2026-12-31T08:07:08-05:00"
+        },
+        {
+          "category": "history",
+          "summary": "Head-to-head review pending",
+          "details": [
+            "Unavailable in this preliminary Thursday preparation; do not infer a pick or probability."
+          ],
+          "sourceIds": []
+        }
+      ],
+      "availability": [],
+      "researchLimitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable",
+        "Full availability and matchup research pending; no independent pick published yet"
+      ],
+      "home": {
+        "id": "green-bay-packers",
+        "name": "Green Bay Packers",
+        "record": "8-7-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/gb.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      },
+      "away": {
+        "id": "houston-texans",
+        "name": "Houston Texans",
+        "record": "6-9-0",
+        "logo": "https://a.espncdn.com/i/teamlogos/nfl/500/scoreboard/hou.png",
+        "recordAsOf": "2026-12-31T08:03:33-05:00",
+        "recordSource": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000"
+      }
+    }
+  ],
+  "predictions": [
+    {
+      "gameId": "bal-cin",
+      "kind": "qualitative-research-lean",
+      "winner": "Cincinnati Bengals",
+      "probability": null,
+      "validated": false,
+      "researchReviewed": true,
+      "calibrated": false,
+      "frozenAt": "2026-12-31T08:06:44-05:00",
+      "modelVersion": "source-based-qualitative-v1",
+      "confidence": "Low",
+      "summary": "Cincinnati lean: strong passing efficiency meets a Baltimore secondary missing Hamilton, Humphrey and Awuzie. Baltimore rushing and pass rush, Cincinnati absences and unresolved game-day information limit confidence.",
+      "supportingEvidence": [
+        "Cincinnati leads NFL in passing yards per game and ranks second on third downs, per NFL capsule.",
+        "Baltimore own report rules out three secondary veterans and left tackle Stanley."
+      ],
+      "opposingEvidence": [
+        "Baltimore rushing production faces Cincinnati run defense allowing 128.9 yards per game.",
+        "Baltimore has 44 sacks; Cincinnati is without Risner, Hill, Johnson and Stewart.",
+        "Away teams won four of the last five meetings; team injury tables conflict and final inactives/weather remain unverified."
+      ],
+      "sourceIds": [
+        "thu17-caps.pdf",
+        "thu17-bengals",
+        "thu17-ravens",
+        "thu17-preview"
+      ],
+      "limitations": [
+        "Final inactives and confirmed starting lineups pending",
+        "Weather, roof status and opponent-adjusted strength unverified",
+        "Calibrated win probabilities and executable combo quotes unavailable"
+      ]
+    }
+  ],
+  "comboCandidates": [],
+  "sources": [
+    {
+      "id": "thu17-score",
+      "title": "score",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/scoreboard?dates=2026&seasontype=2&week=17&limit=1000",
+      "retrievedAt": "2026-12-31T08:03:33-05:00"
+    },
+    {
+      "id": "thu17-schedule",
+      "title": "schedule",
+      "url": "https://www.nfl.com/schedules/2026/by-week/week-17",
+      "retrievedAt": "2026-12-31T08:03:32-05:00"
+    },
+    {
+      "id": "thu17-bengals",
+      "title": "bengals",
+      "url": "https://www.bengals.com/news/week-17-2026-injury-report-ravens-bengals",
+      "retrievedAt": "2026-12-31T08:03:31-05:00"
+    },
+    {
+      "id": "thu17-ravens",
+      "title": "ravens",
+      "url": "https://www.baltimoreravens.com/news/injury-report-ravens-bengals-kyle-hamilton-marlon-humphrey-2026",
+      "retrievedAt": "2026-12-31T08:03:32-05:00"
+    },
+    {
+      "id": "thu17-preview",
+      "title": "preview",
+      "url": "https://www.bengals.com/news/scouting-report-week-17-2026-baltimore-ravens",
+      "retrievedAt": "2026-12-31T08:03:31-05:00"
+    },
+    {
+      "id": "thu17-caps.pdf",
+      "title": "caps.pdf",
+      "url": "https://media.nfl.com/content/dam/communications/football-communications/2026/capsules/Week%2017%20Capsules.pdf",
+      "retrievedAt": "2026-12-31T08:03:32-05:00"
+    },
+    {
+      "id": "thu17-401873156",
+      "title": "401873156",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873156",
+      "retrievedAt": "2026-12-31T08:03:36-05:00"
+    },
+    {
+      "id": "thu17-401873160",
+      "title": "401873160",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873160",
+      "retrievedAt": "2026-12-31T08:03:36-05:00"
+    },
+    {
+      "id": "thu17-401873158",
+      "title": "401873158",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873158",
+      "retrievedAt": "2026-12-31T08:03:36-05:00"
+    },
+    {
+      "id": "thu17-401873164",
+      "title": "401873164",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873164",
+      "retrievedAt": "2026-12-31T08:03:36-05:00"
+    },
+    {
+      "id": "thu17-401873162",
+      "title": "401873162",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873162",
+      "retrievedAt": "2026-12-31T08:03:36-05:00"
+    },
+    {
+      "id": "thu17-401873165",
+      "title": "401873165",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873165",
+      "retrievedAt": "2026-12-31T08:03:36-05:00"
+    },
+    {
+      "id": "thu17-401873166",
+      "title": "401873166",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873166",
+      "retrievedAt": "2026-12-31T08:03:36-05:00"
+    },
+    {
+      "id": "thu17-401873161",
+      "title": "401873161",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873161",
+      "retrievedAt": "2026-12-31T08:03:36-05:00"
+    },
+    {
+      "id": "thu17-401873163",
+      "title": "401873163",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873163",
+      "retrievedAt": "2026-12-31T08:03:39-05:00"
+    },
+    {
+      "id": "thu17-401873159",
+      "title": "401873159",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873159",
+      "retrievedAt": "2026-12-31T08:03:39-05:00"
+    },
+    {
+      "id": "thu17-401873167",
+      "title": "401873167",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873167",
+      "retrievedAt": "2026-12-31T08:03:39-05:00"
+    },
+    {
+      "id": "thu17-401873168",
+      "title": "401873168",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873168",
+      "retrievedAt": "2026-12-31T08:03:39-05:00"
+    },
+    {
+      "id": "thu17-401873169",
+      "title": "401873169",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873169",
+      "retrievedAt": "2026-12-31T08:03:39-05:00"
+    },
+    {
+      "id": "thu17-401873170",
+      "title": "401873170",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873170",
+      "retrievedAt": "2026-12-31T08:03:39-05:00"
+    },
+    {
+      "id": "thu17-401873157",
+      "title": "401873157",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873157",
+      "retrievedAt": "2026-12-31T08:03:39-05:00"
+    },
+    {
+      "id": "thu17-401873171",
+      "title": "401873171",
+      "url": "https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event=401873171",
+      "retrievedAt": "2026-12-31T08:03:39-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-26DEC31BALCIN-BAL",
+      "title": "Kalshi full-game winner contract: Baltimore Ravens",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC31BALCIN-BAL",
+      "retrievedAt": "2026-12-31T08:07:00-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-26DEC31BALCIN-CIN",
+      "title": "Kalshi full-game winner contract: Cincinnati Bengals",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC31BALCIN-CIN",
+      "retrievedAt": "2026-12-31T08:07:00-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN02WASJAC-WAS",
+      "title": "Kalshi full-game winner contract: Washington Commanders",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN02WASJAC-WAS",
+      "retrievedAt": "2026-12-31T08:07:00-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN02WASJAC-JAC",
+      "title": "Kalshi full-game winner contract: Jacksonville Jaguars",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN02WASJAC-JAC",
+      "retrievedAt": "2026-12-31T08:07:00-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN02KCLAC-KC",
+      "title": "Kalshi full-game winner contract: Kansas City Chiefs",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN02KCLAC-KC",
+      "retrievedAt": "2026-12-31T08:07:00-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN02KCLAC-LAC",
+      "title": "Kalshi full-game winner contract: Los Angeles Chargers",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN02KCLAC-LAC",
+      "retrievedAt": "2026-12-31T08:07:00-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03NOATL-NO",
+      "title": "Kalshi full-game winner contract: New Orleans Saints",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03NOATL-NO",
+      "retrievedAt": "2026-12-31T08:07:00-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03NOATL-ATL",
+      "title": "Kalshi full-game winner contract: Atlanta Falcons",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03NOATL-ATL",
+      "retrievedAt": "2026-12-31T08:07:00-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03INDCLE-IND",
+      "title": "Kalshi full-game winner contract: Indianapolis Colts",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03INDCLE-IND",
+      "retrievedAt": "2026-12-31T08:07:02-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03INDCLE-CLE",
+      "title": "Kalshi full-game winner contract: Cleveland Browns",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03INDCLE-CLE",
+      "retrievedAt": "2026-12-31T08:07:02-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03NYGDAL-NYG",
+      "title": "Kalshi full-game winner contract: New York Giants",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03NYGDAL-NYG",
+      "retrievedAt": "2026-12-31T08:07:03-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03NYGDAL-DAL",
+      "title": "Kalshi full-game winner contract: Dallas Cowboys",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03NYGDAL-DAL",
+      "retrievedAt": "2026-12-31T08:07:03-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03PITTEN-PIT",
+      "title": "Kalshi full-game winner contract: Pittsburgh Steelers",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03PITTEN-PIT",
+      "retrievedAt": "2026-12-31T08:07:03-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03PITTEN-TEN",
+      "title": "Kalshi full-game winner contract: Tennessee Titans",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03PITTEN-TEN",
+      "retrievedAt": "2026-12-31T08:07:02-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03BUFMIA-BUF",
+      "title": "Kalshi full-game winner contract: Buffalo Bills",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03BUFMIA-BUF",
+      "retrievedAt": "2026-12-31T08:07:03-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03BUFMIA-MIA",
+      "title": "Kalshi full-game winner contract: Miami Dolphins",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03BUFMIA-MIA",
+      "retrievedAt": "2026-12-31T08:07:02-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03MINNYJ-MIN",
+      "title": "Kalshi full-game winner contract: Minnesota Vikings",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03MINNYJ-MIN",
+      "retrievedAt": "2026-12-31T08:07:05-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03MINNYJ-NYJ",
+      "title": "Kalshi full-game winner contract: New York Jets",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03MINNYJ-NYJ",
+      "retrievedAt": "2026-12-31T08:07:05-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03LARTB-LAR",
+      "title": "Kalshi full-game winner contract: Los Angeles Rams",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03LARTB-LAR",
+      "retrievedAt": "2026-12-31T08:07:05-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03LARTB-TB",
+      "title": "Kalshi full-game winner contract: Tampa Bay Buccaneers",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03LARTB-TB",
+      "retrievedAt": "2026-12-31T08:07:05-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03SEACAR-SEA",
+      "title": "Kalshi full-game winner contract: Seattle Seahawks",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03SEACAR-SEA",
+      "retrievedAt": "2026-12-31T08:07:05-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03SEACAR-CAR",
+      "title": "Kalshi full-game winner contract: Carolina Panthers",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03SEACAR-CAR",
+      "retrievedAt": "2026-12-31T08:07:05-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03LVARI-LV",
+      "title": "Kalshi full-game winner contract: Las Vegas Raiders",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03LVARI-LV",
+      "retrievedAt": "2026-12-31T08:07:05-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03LVARI-ARI",
+      "title": "Kalshi full-game winner contract: Arizona Cardinals",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03LVARI-ARI",
+      "retrievedAt": "2026-12-31T08:07:05-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03DETCHI-DET",
+      "title": "Kalshi full-game winner contract: Detroit Lions",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03DETCHI-DET",
+      "retrievedAt": "2026-12-31T08:07:08-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03DETCHI-CHI",
+      "title": "Kalshi full-game winner contract: Chicago Bears",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03DETCHI-CHI",
+      "retrievedAt": "2026-12-31T08:07:08-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03PHISF-PHI",
+      "title": "Kalshi full-game winner contract: Philadelphia Eagles",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03PHISF-PHI",
+      "retrievedAt": "2026-12-31T08:07:08-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03PHISF-SF",
+      "title": "Kalshi full-game winner contract: San Francisco 49ers",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03PHISF-SF",
+      "retrievedAt": "2026-12-31T08:07:08-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03DENNE-DEN",
+      "title": "Kalshi full-game winner contract: Denver Broncos",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03DENNE-DEN",
+      "retrievedAt": "2026-12-31T08:07:08-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN03DENNE-NE",
+      "title": "Kalshi full-game winner contract: New England Patriots",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03DENNE-NE",
+      "retrievedAt": "2026-12-31T08:07:08-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN04HOUGB-HOU",
+      "title": "Kalshi full-game winner contract: Houston Texans",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN04HOUGB-HOU",
+      "retrievedAt": "2026-12-31T08:07:08-05:00"
+    },
+    {
+      "id": "thu17-KXNFLGAME-27JAN04HOUGB-GB",
+      "title": "Kalshi full-game winner contract: Green Bay Packers",
+      "url": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN04HOUGB-GB",
+      "retrievedAt": "2026-12-31T08:07:08-05:00"
+    }
+  ],
+  "marketSnapshots": [
+    {
+      "gameId": "bal-cin",
+      "team": "Baltimore Ravens",
+      "ticker": "KXNFLGAME-26DEC31BALCIN-BAL",
+      "retrievedAt": "2026-12-31T08:07:00-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC31BALCIN-BAL",
+      "rulesPrimary": "If Baltimore wins the Baltimore vs Cincinnati Pro Football game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Baltimore vs Cincinnati Pro Football game originally scheduled for Dec 31, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.16,
+      "yesAsk": 0.17,
+      "noBid": 0.83,
+      "noAsk": 0.84
+    },
+    {
+      "gameId": "bal-cin",
+      "team": "Cincinnati Bengals",
+      "ticker": "KXNFLGAME-26DEC31BALCIN-CIN",
+      "retrievedAt": "2026-12-31T08:07:00-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-26DEC31BALCIN-CIN",
+      "rulesPrimary": "If Cincinnati wins the Baltimore vs Cincinnati Pro Football game originally scheduled for Dec 31, 2026, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Baltimore vs Cincinnati Pro Football game originally scheduled for Dec 31, 2026. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.83,
+      "yesAsk": 0.84,
+      "noBid": 0.16,
+      "noAsk": 0.17
+    },
+    {
+      "gameId": "wsh-jax",
+      "team": "Washington Commanders",
+      "ticker": "KXNFLGAME-27JAN02WASJAC-WAS",
+      "retrievedAt": "2026-12-31T08:07:00-05:00",
+      "apiUpdatedTime": "2026-12-23T02:06:00.808823Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN02WASJAC-WAS",
+      "rulesPrimary": "If Washington wins the Washington vs Jacksonville Pro Football game originally scheduled for Jan 2, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Washington vs Jacksonville Pro Football game originally scheduled for Jan 2, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.25,
+      "yesAsk": 0.27,
+      "noBid": 0.73,
+      "noAsk": 0.75
+    },
+    {
+      "gameId": "wsh-jax",
+      "team": "Jacksonville Jaguars",
+      "ticker": "KXNFLGAME-27JAN02WASJAC-JAC",
+      "retrievedAt": "2026-12-31T08:07:00-05:00",
+      "apiUpdatedTime": "2026-12-23T02:06:00.808823Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN02WASJAC-JAC",
+      "rulesPrimary": "If Jacksonville wins the Washington vs Jacksonville Pro Football game originally scheduled for Jan 2, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Washington vs Jacksonville Pro Football game originally scheduled for Jan 2, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.73,
+      "yesAsk": 0.74,
+      "noBid": 0.26,
+      "noAsk": 0.27
+    },
+    {
+      "gameId": "kc-lac",
+      "team": "Kansas City Chiefs",
+      "ticker": "KXNFLGAME-27JAN02KCLAC-KC",
+      "retrievedAt": "2026-12-31T08:07:00-05:00",
+      "apiUpdatedTime": "2026-12-23T02:06:00.808823Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN02KCLAC-KC",
+      "rulesPrimary": "If Kansas City wins the Kansas City vs Los Angeles C Pro Football game originally scheduled for Jan 2, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Kansas City vs Los Angeles C Pro Football game originally scheduled for Jan 2, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.78,
+      "yesAsk": 0.79,
+      "noBid": 0.21,
+      "noAsk": 0.22
+    },
+    {
+      "gameId": "kc-lac",
+      "team": "Los Angeles Chargers",
+      "ticker": "KXNFLGAME-27JAN02KCLAC-LAC",
+      "retrievedAt": "2026-12-31T08:07:00-05:00",
+      "apiUpdatedTime": "2026-12-23T02:06:00.808823Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN02KCLAC-LAC",
+      "rulesPrimary": "If Los Angeles C wins the Kansas City vs Los Angeles C Pro Football game originally scheduled for Jan 2, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Kansas City vs Los Angeles C Pro Football game originally scheduled for Jan 2, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.21,
+      "yesAsk": 0.22,
+      "noBid": 0.78,
+      "noAsk": 0.79
+    },
+    {
+      "gameId": "no-atl",
+      "team": "New Orleans Saints",
+      "ticker": "KXNFLGAME-27JAN03NOATL-NO",
+      "retrievedAt": "2026-12-31T08:07:00-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03NOATL-NO",
+      "rulesPrimary": "If New Orleans wins the New Orleans vs Atlanta Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the New Orleans vs Atlanta Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.56,
+      "yesAsk": 0.57,
+      "noBid": 0.43,
+      "noAsk": 0.44
+    },
+    {
+      "gameId": "no-atl",
+      "team": "Atlanta Falcons",
+      "ticker": "KXNFLGAME-27JAN03NOATL-ATL",
+      "retrievedAt": "2026-12-31T08:07:00-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03NOATL-ATL",
+      "rulesPrimary": "If Atlanta wins the New Orleans vs Atlanta Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the New Orleans vs Atlanta Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.44,
+      "yesAsk": 0.45,
+      "noBid": 0.55,
+      "noAsk": 0.56
+    },
+    {
+      "gameId": "ind-cle",
+      "team": "Indianapolis Colts",
+      "ticker": "KXNFLGAME-27JAN03INDCLE-IND",
+      "retrievedAt": "2026-12-31T08:07:02-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03INDCLE-IND",
+      "rulesPrimary": "If Indianapolis wins the Indianapolis vs Cleveland Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Indianapolis vs Cleveland Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.28,
+      "yesAsk": 0.29,
+      "noBid": 0.71,
+      "noAsk": 0.72
+    },
+    {
+      "gameId": "ind-cle",
+      "team": "Cleveland Browns",
+      "ticker": "KXNFLGAME-27JAN03INDCLE-CLE",
+      "retrievedAt": "2026-12-31T08:07:02-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03INDCLE-CLE",
+      "rulesPrimary": "If Cleveland wins the Indianapolis vs Cleveland Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Indianapolis vs Cleveland Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.71,
+      "yesAsk": 0.72,
+      "noBid": 0.28,
+      "noAsk": 0.29
+    },
+    {
+      "gameId": "nyg-dal",
+      "team": "New York Giants",
+      "ticker": "KXNFLGAME-27JAN03NYGDAL-NYG",
+      "retrievedAt": "2026-12-31T08:07:03-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03NYGDAL-NYG",
+      "rulesPrimary": "If New York G wins the New York G vs Dallas Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the New York G vs Dallas Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.41,
+      "yesAsk": 0.42,
+      "noBid": 0.58,
+      "noAsk": 0.59
+    },
+    {
+      "gameId": "nyg-dal",
+      "team": "Dallas Cowboys",
+      "ticker": "KXNFLGAME-27JAN03NYGDAL-DAL",
+      "retrievedAt": "2026-12-31T08:07:03-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03NYGDAL-DAL",
+      "rulesPrimary": "If Dallas wins the New York G vs Dallas Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the New York G vs Dallas Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.58,
+      "yesAsk": 0.59,
+      "noBid": 0.41,
+      "noAsk": 0.42
+    },
+    {
+      "gameId": "pit-ten",
+      "team": "Pittsburgh Steelers",
+      "ticker": "KXNFLGAME-27JAN03PITTEN-PIT",
+      "retrievedAt": "2026-12-31T08:07:03-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03PITTEN-PIT",
+      "rulesPrimary": "If Pittsburgh wins the Pittsburgh vs Tennessee Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Pittsburgh vs Tennessee Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.56,
+      "yesAsk": 0.57,
+      "noBid": 0.43,
+      "noAsk": 0.44
+    },
+    {
+      "gameId": "pit-ten",
+      "team": "Tennessee Titans",
+      "ticker": "KXNFLGAME-27JAN03PITTEN-TEN",
+      "retrievedAt": "2026-12-31T08:07:02-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03PITTEN-TEN",
+      "rulesPrimary": "If Tennessee wins the Pittsburgh vs Tennessee Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Pittsburgh vs Tennessee Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.44,
+      "yesAsk": 0.45,
+      "noBid": 0.55,
+      "noAsk": 0.56
+    },
+    {
+      "gameId": "buf-mia",
+      "team": "Buffalo Bills",
+      "ticker": "KXNFLGAME-27JAN03BUFMIA-BUF",
+      "retrievedAt": "2026-12-31T08:07:03-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03BUFMIA-BUF",
+      "rulesPrimary": "If Buffalo wins the Buffalo vs Miami Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Buffalo vs Miami Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.91,
+      "yesAsk": 0.92,
+      "noBid": 0.08,
+      "noAsk": 0.09
+    },
+    {
+      "gameId": "buf-mia",
+      "team": "Miami Dolphins",
+      "ticker": "KXNFLGAME-27JAN03BUFMIA-MIA",
+      "retrievedAt": "2026-12-31T08:07:02-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03BUFMIA-MIA",
+      "rulesPrimary": "If Miami wins the Buffalo vs Miami Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Buffalo vs Miami Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.08,
+      "yesAsk": 0.09,
+      "noBid": 0.91,
+      "noAsk": 0.92
+    },
+    {
+      "gameId": "min-nyj",
+      "team": "Minnesota Vikings",
+      "ticker": "KXNFLGAME-27JAN03MINNYJ-MIN",
+      "retrievedAt": "2026-12-31T08:07:05-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03MINNYJ-MIN",
+      "rulesPrimary": "If Minnesota wins the Minnesota vs New York J Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Minnesota vs New York J Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.66,
+      "yesAsk": 0.67,
+      "noBid": 0.33,
+      "noAsk": 0.34
+    },
+    {
+      "gameId": "min-nyj",
+      "team": "New York Jets",
+      "ticker": "KXNFLGAME-27JAN03MINNYJ-NYJ",
+      "retrievedAt": "2026-12-31T08:07:05-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03MINNYJ-NYJ",
+      "rulesPrimary": "If New York J wins the Minnesota vs New York J Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Minnesota vs New York J Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.34,
+      "yesAsk": 0.35,
+      "noBid": 0.65,
+      "noAsk": 0.66
+    },
+    {
+      "gameId": "lar-tb",
+      "team": "Los Angeles Rams",
+      "ticker": "KXNFLGAME-27JAN03LARTB-LAR",
+      "retrievedAt": "2026-12-31T08:07:05-05:00",
+      "apiUpdatedTime": "2026-12-23T02:06:00.808823Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03LARTB-LAR",
+      "rulesPrimary": "If Los Angeles R wins the Los Angeles R vs Tampa Bay Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Los Angeles R vs Tampa Bay Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.65,
+      "yesAsk": 0.66,
+      "noBid": 0.34,
+      "noAsk": 0.35
+    },
+    {
+      "gameId": "lar-tb",
+      "team": "Tampa Bay Buccaneers",
+      "ticker": "KXNFLGAME-27JAN03LARTB-TB",
+      "retrievedAt": "2026-12-31T08:07:05-05:00",
+      "apiUpdatedTime": "2026-12-23T02:06:00.808823Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03LARTB-TB",
+      "rulesPrimary": "If Tampa Bay wins the Los Angeles R vs Tampa Bay Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Los Angeles R vs Tampa Bay Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.35,
+      "yesAsk": 0.36,
+      "noBid": 0.64,
+      "noAsk": 0.65
+    },
+    {
+      "gameId": "sea-car",
+      "team": "Seattle Seahawks",
+      "ticker": "KXNFLGAME-27JAN03SEACAR-SEA",
+      "retrievedAt": "2026-12-31T08:07:05-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03SEACAR-SEA",
+      "rulesPrimary": "If Seattle wins the Seattle vs Carolina Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Seattle vs Carolina Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.64,
+      "yesAsk": 0.65,
+      "noBid": 0.35,
+      "noAsk": 0.36
+    },
+    {
+      "gameId": "sea-car",
+      "team": "Carolina Panthers",
+      "ticker": "KXNFLGAME-27JAN03SEACAR-CAR",
+      "retrievedAt": "2026-12-31T08:07:05-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03SEACAR-CAR",
+      "rulesPrimary": "If Carolina wins the Seattle vs Carolina Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Seattle vs Carolina Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.34,
+      "yesAsk": 0.35,
+      "noBid": 0.65,
+      "noAsk": 0.66
+    },
+    {
+      "gameId": "lv-ari",
+      "team": "Las Vegas Raiders",
+      "ticker": "KXNFLGAME-27JAN03LVARI-LV",
+      "retrievedAt": "2026-12-31T08:07:05-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03LVARI-LV",
+      "rulesPrimary": "If Las Vegas wins the Las Vegas vs Arizona Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Las Vegas vs Arizona Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.71,
+      "yesAsk": 0.72,
+      "noBid": 0.28,
+      "noAsk": 0.29
+    },
+    {
+      "gameId": "lv-ari",
+      "team": "Arizona Cardinals",
+      "ticker": "KXNFLGAME-27JAN03LVARI-ARI",
+      "retrievedAt": "2026-12-31T08:07:05-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03LVARI-ARI",
+      "rulesPrimary": "If Arizona wins the Las Vegas vs Arizona Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Las Vegas vs Arizona Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.29,
+      "yesAsk": 0.3,
+      "noBid": 0.7,
+      "noAsk": 0.71
+    },
+    {
+      "gameId": "det-chi",
+      "team": "Detroit Lions",
+      "ticker": "KXNFLGAME-27JAN03DETCHI-DET",
+      "retrievedAt": "2026-12-31T08:07:08-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03DETCHI-DET",
+      "rulesPrimary": "If Detroit wins the Detroit vs Chicago Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Detroit vs Chicago Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.31,
+      "yesAsk": 0.32,
+      "noBid": 0.68,
+      "noAsk": 0.69
+    },
+    {
+      "gameId": "det-chi",
+      "team": "Chicago Bears",
+      "ticker": "KXNFLGAME-27JAN03DETCHI-CHI",
+      "retrievedAt": "2026-12-31T08:07:08-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03DETCHI-CHI",
+      "rulesPrimary": "If Chicago wins the Detroit vs Chicago Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Detroit vs Chicago Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.68,
+      "yesAsk": 0.69,
+      "noBid": 0.31,
+      "noAsk": 0.32
+    },
+    {
+      "gameId": "phi-sf",
+      "team": "Philadelphia Eagles",
+      "ticker": "KXNFLGAME-27JAN03PHISF-PHI",
+      "retrievedAt": "2026-12-31T08:07:08-05:00",
+      "apiUpdatedTime": "2026-12-22T18:01:22.730163Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03PHISF-PHI",
+      "rulesPrimary": "If Philadelphia wins the Philadelphia vs San Francisco Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Philadelphia vs San Francisco Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.08,
+      "yesAsk": 0.09,
+      "noBid": 0.91,
+      "noAsk": 0.92
+    },
+    {
+      "gameId": "phi-sf",
+      "team": "San Francisco 49ers",
+      "ticker": "KXNFLGAME-27JAN03PHISF-SF",
+      "retrievedAt": "2026-12-31T08:07:08-05:00",
+      "apiUpdatedTime": "2026-12-22T18:01:22.730163Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03PHISF-SF",
+      "rulesPrimary": "If San Francisco wins the Philadelphia vs San Francisco Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Philadelphia vs San Francisco Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.92,
+      "yesAsk": 0.93,
+      "noBid": 0.07,
+      "noAsk": 0.08
+    },
+    {
+      "gameId": "den-ne",
+      "team": "Denver Broncos",
+      "ticker": "KXNFLGAME-27JAN03DENNE-DEN",
+      "retrievedAt": "2026-12-31T08:07:08-05:00",
+      "apiUpdatedTime": "2026-12-23T02:06:00.808823Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03DENNE-DEN",
+      "rulesPrimary": "If Denver wins the Denver vs New England Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Denver vs New England Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.58,
+      "yesAsk": 0.59,
+      "noBid": 0.41,
+      "noAsk": 0.42
+    },
+    {
+      "gameId": "den-ne",
+      "team": "New England Patriots",
+      "ticker": "KXNFLGAME-27JAN03DENNE-NE",
+      "retrievedAt": "2026-12-31T08:07:08-05:00",
+      "apiUpdatedTime": "2026-12-23T02:06:00.808823Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03DENNE-NE",
+      "rulesPrimary": "If New England wins the Denver vs New England Pro Football game originally scheduled for Jan 3, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Denver vs New England Pro Football game originally scheduled for Jan 3, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.42,
+      "yesAsk": 0.43,
+      "noBid": 0.57,
+      "noAsk": 0.58
+    },
+    {
+      "gameId": "hou-gb",
+      "team": "Houston Texans",
+      "ticker": "KXNFLGAME-27JAN04HOUGB-HOU",
+      "retrievedAt": "2026-12-31T08:07:08-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN04HOUGB-HOU",
+      "rulesPrimary": "If Houston wins the Houston vs Green Bay Pro Football game originally scheduled for Jan 4, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Houston vs Green Bay Pro Football game originally scheduled for Jan 4, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.37,
+      "yesAsk": 0.38,
+      "noBid": 0.62,
+      "noAsk": 0.63
+    },
+    {
+      "gameId": "hou-gb",
+      "team": "Green Bay Packers",
+      "ticker": "KXNFLGAME-27JAN04HOUGB-GB",
+      "retrievedAt": "2026-12-31T08:07:08-05:00",
+      "apiUpdatedTime": "2026-12-22T05:05:00.804293Z",
+      "marketStatus": "active",
+      "sourceUrl": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN04HOUGB-GB",
+      "rulesPrimary": "If Green Bay wins the Houston vs Green Bay Pro Football game originally scheduled for Jan 4, 2027, then the market resolves to Yes.",
+      "rulesSecondary": "The following market refers to the team who wins the Houston vs Green Bay Pro Football game originally scheduled for Jan 4, 2027. If the game ends in a tie, the market will resolve to $0.50 for each team. If the game is postponed but begins within 48 hours from its originally scheduled start time, the market will remain open and resolve based on the official final result. If the game is not started within 48 hours, the market will resolve to a fair price.\n\nKalshi is not affiliated, associated, authorized, endorsed by, or in any way officially connected with the Governing League. All trademarks, logos, and brand names are the property of their respective owners.",
+      "executableNow": false,
+      "depthVerified": false,
+      "feesIncluded": false,
+      "yesBid": 0.63,
+      "yesAsk": 0.64,
+      "noBid": 0.36,
+      "noAsk": 0.37
+    }
+  ],
+  "coverage": {
+    "totalWeekGames": 16,
+    "upcomingGames": 16,
+    "completedGames": 0,
+    "liveGames": 0,
+    "byeTeams": [],
+    "scope": "Thursday pregame research; full Week 17 schedule and recent form prepared. Other 15 games await complete pregame research."
+  },
+  "researchQuality": {
+    "status": "Thursday researched; remaining slate preliminary",
+    "limitations": [
+      "Final inactives and confirmed starting lineups pending",
+      "Weather, roof status and opponent-adjusted strength unverified",
+      "Calibrated win probabilities and executable combo quotes unavailable",
+      "Bengals-hosted Ravens table conflicts with Baltimore own report; Baltimore report used for its final designations",
+      "Saturday January 2 games start at 16:30 and 20:00 Cancun; included in upcoming weekend preparation, no schedule changes"
+    ],
+    "activeQuotesRefreshed": 32,
+    "missingQuotes": [],
+    "comboStatus": "No candidates published: only Thursday has a reviewed independent lean; executable combo pricing unavailable"
+  },
+  "notes": "2026 regular season Week 17 spans December 31, 2026\u2013January 4, 2027. Week 16 and all prior public history retained unchanged; no week closed. No betting transactions. No calibrated probabilities or executable combo payouts.",
+  "marketsCheckedAt": "2026-12-31T08:07:08-05:00"
+}
