@@ -6021,6 +6021,580 @@
       "archivedAt": "2026-12-31T08:07:46-05:00",
       "archiveMode": "prospective",
       "researchVersion": "2026-12-31-week17-thursday-1"
+    },
+    {
+      "id": "2026:17:single:wsh-jax",
+      "kind": "single",
+      "title": "Jacksonville Jaguars",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Jacksonville scoring efficiency and run defense can constrain Washington; Thomas absence and Washington turnover margin are counterweights.",
+      "legs": [
+        {
+          "gameId": "wsh-jax",
+          "team": "Jacksonville Jaguars",
+          "side": "YES",
+          "kickoff": "2027-01-02T16:30:00-05:00",
+          "record": "11-4-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN02WASJAC-JAC",
+        "capturedAt": "2027-01-02T08:04:14-05:00",
+        "price": 0.74,
+        "payout": 2.7027027027027026,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:single:kc-lac",
+      "kind": "single",
+      "title": "Kansas City Chiefs",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Kansas City protection and scoring defense support the lean; divisional variance, Worthy absence and kicking availability limit confidence.",
+      "legs": [
+        {
+          "gameId": "kc-lac",
+          "team": "Kansas City Chiefs",
+          "side": "YES",
+          "kickoff": "2027-01-02T20:00:00-05:00",
+          "record": "10-5-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN02KCLAC-KC",
+        "capturedAt": "2027-01-02T08:04:14-05:00",
+        "price": 0.78,
+        "payout": 2.564102564102564,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:single:no-atl",
+      "kind": "single",
+      "title": "New Orleans Saints",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "New Orleans scoring and third-down production support the lean; its weak run defense and Atlanta previous head-to-head win are counters.",
+      "legs": [
+        {
+          "gameId": "no-atl",
+          "team": "New Orleans Saints",
+          "side": "YES",
+          "kickoff": "2027-01-03T13:00:00-05:00",
+          "record": "5-10-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03NOATL-NO",
+        "capturedAt": "2027-01-02T08:04:14-05:00",
+        "price": 0.55,
+        "payout": 3.6363636363636362,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:single:ind-cle",
+      "kind": "single",
+      "title": "Cleveland Browns",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Cleveland defense and home record support the lean; poor protection and Indianapolis clean designation report are risks.",
+      "legs": [
+        {
+          "gameId": "ind-cle",
+          "team": "Cleveland Browns",
+          "side": "YES",
+          "kickoff": "2027-01-03T13:00:00-05:00",
+          "record": "8-7-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03INDCLE-CLE",
+        "capturedAt": "2027-01-02T08:04:17-05:00",
+        "price": 0.73,
+        "payout": 2.73972602739726,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:single:nyg-dal",
+      "kind": "single",
+      "title": "Dallas Cowboys",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Dallas passing production and home venue provide a narrow edge with McCarthy out; Lamb doubtful and Dallas run defense are substantial risks.",
+      "legs": [
+        {
+          "gameId": "nyg-dal",
+          "team": "Dallas Cowboys",
+          "side": "YES",
+          "kickoff": "2027-01-03T13:00:00-05:00",
+          "record": "5-10-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03NYGDAL-DAL",
+        "capturedAt": "2027-01-02T08:04:17-05:00",
+        "price": 0.59,
+        "payout": 3.3898305084745766,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:single:pit-ten",
+      "kind": "single",
+      "title": "Pittsburgh Steelers",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Pittsburgh defense faces Tennessee weak scoring defense; Steelers low offensive output and Rudolph absence limit confidence.",
+      "legs": [
+        {
+          "gameId": "pit-ten",
+          "team": "Pittsburgh Steelers",
+          "side": "YES",
+          "kickoff": "2027-01-03T13:00:00-05:00",
+          "record": "8-6-1"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03PITTEN-PIT",
+        "capturedAt": "2027-01-02T08:04:17-05:00",
+        "price": 0.58,
+        "payout": 3.4482758620689657,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:single:buf-mia",
+      "kind": "single",
+      "title": "Buffalo Bills",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Buffalo season performance and earlier divisional win support the lean; receiver/tight-end injuries and road divisional variance remain risks.",
+      "legs": [
+        {
+          "gameId": "buf-mia",
+          "team": "Buffalo Bills",
+          "side": "YES",
+          "kickoff": "2027-01-03T13:00:00-05:00",
+          "record": "13-2-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03BUFMIA-BUF",
+        "capturedAt": "2027-01-02T08:04:17-05:00",
+        "price": 0.91,
+        "payout": 2.1978021978021975,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:single:min-nyj",
+      "kind": "single",
+      "title": "Minnesota Vikings",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Minnesota scoring defense and pressure support the lean; offensive-line uncertainty and Jets defense keep confidence low.",
+      "legs": [
+        {
+          "gameId": "min-nyj",
+          "team": "Minnesota Vikings",
+          "side": "YES",
+          "kickoff": "2027-01-03T13:00:00-05:00",
+          "record": "10-5-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03MINNYJ-MIN",
+        "capturedAt": "2027-01-02T08:04:20-05:00",
+        "price": 0.66,
+        "payout": 3.0303030303030303,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:single:lar-tb",
+      "kind": "single",
+      "title": "Los Angeles Rams",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Rams balanced offense and defense support a narrow lean; Adams and Garrett absences plus Tampa takeaway production are counters.",
+      "legs": [
+        {
+          "gameId": "lar-tb",
+          "team": "Los Angeles Rams",
+          "side": "YES",
+          "kickoff": "2027-01-03T13:00:00-05:00",
+          "record": "8-7-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03LARTB-LAR",
+        "capturedAt": "2027-01-02T08:04:20-05:00",
+        "price": 0.65,
+        "payout": 3.0769230769230766,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:single:sea-car",
+      "kind": "single",
+      "title": "Seattle Seahawks",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Seattle defensive efficiency is the edge; Carolina scoring and takeaway production plus Seattle secondary absences create upset risk.",
+      "legs": [
+        {
+          "gameId": "sea-car",
+          "team": "Seattle Seahawks",
+          "side": "YES",
+          "kickoff": "2027-01-03T13:00:00-05:00",
+          "record": "10-5-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03SEACAR-SEA",
+        "capturedAt": "2027-01-02T08:04:20-05:00",
+        "price": 0.66,
+        "payout": 3.0303030303030303,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:single:lv-ari",
+      "kind": "single",
+      "title": "Las Vegas Raiders",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Las Vegas passing and scoring production support the lean; its poor defense and multiple concussion absences make this fragile.",
+      "legs": [
+        {
+          "gameId": "lv-ari",
+          "team": "Las Vegas Raiders",
+          "side": "YES",
+          "kickoff": "2027-01-03T16:05:00-05:00",
+          "record": "6-9-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03LVARI-LV",
+        "capturedAt": "2027-01-02T08:04:20-05:00",
+        "price": 0.7,
+        "payout": 2.857142857142857,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:single:det-chi",
+      "kind": "single",
+      "title": "Chicago Bears",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Chicago home venue and Detroit extensive secondary/tackle absences support a narrow lean; Detroit total offense and pass rush are strong counters.",
+      "legs": [
+        {
+          "gameId": "det-chi",
+          "team": "Chicago Bears",
+          "side": "YES",
+          "kickoff": "2027-01-03T16:25:00-05:00",
+          "record": "12-3-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03DETCHI-CHI",
+        "capturedAt": "2027-01-02T08:04:23-05:00",
+        "price": 0.69,
+        "payout": 2.8985507246376816,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:single:phi-sf",
+      "kind": "single",
+      "title": "San Francisco 49ers",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "San Francisco season efficiency advantage supports the lean; McCaffrey, Evans, Samuel and Puni absences materially weaken the baseline.",
+      "legs": [
+        {
+          "gameId": "phi-sf",
+          "team": "San Francisco 49ers",
+          "side": "YES",
+          "kickoff": "2027-01-03T16:25:00-05:00",
+          "record": "13-2-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03PHISF-SF",
+        "capturedAt": "2027-01-02T08:04:23-05:00",
+        "price": 0.93,
+        "payout": 2.150537634408602,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:single:den-ne",
+      "kind": "single",
+      "title": "Denver Broncos",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Denver protection and New England quarterback uncertainty support the lean; Denver limited rushing and its own line absences are risks.",
+      "legs": [
+        {
+          "gameId": "den-ne",
+          "team": "Denver Broncos",
+          "side": "YES",
+          "kickoff": "2027-01-03T20:20:00-05:00",
+          "record": "11-4-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN03DENNE-DEN",
+        "capturedAt": "2027-01-02T08:04:23-05:00",
+        "price": 0.57,
+        "payout": 3.5087719298245617,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:single:hou-gb",
+      "kind": "single",
+      "title": "Green Bay Packers",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "rationale": "Green Bay passing production and home venue support a narrow preliminary lean; Houston defense and unresolved Jacobs availability are counters.",
+      "legs": [
+        {
+          "gameId": "hou-gb",
+          "team": "Green Bay Packers",
+          "side": "YES",
+          "kickoff": "2027-01-04T20:15:00-05:00",
+          "record": "8-7-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": {
+        "source": "https://api.elections.kalshi.com/trade-api/v2/markets/KXNFLGAME-27JAN04HOUGB-GB",
+        "capturedAt": "2027-01-02T08:04:23-05:00",
+        "price": 0.64,
+        "payout": 3.125,
+        "method": "Fractional $2 price benchmark; before trading costs"
+      },
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:combo:A2",
+      "kind": "combo",
+      "title": "Week 17 A research candidate",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "A",
+      "legs": [
+        {
+          "gameId": "buf-mia",
+          "team": "Buffalo Bills",
+          "side": "YES",
+          "kickoff": "2027-01-03T13:00:00-05:00",
+          "record": "13-2-0"
+        },
+        {
+          "gameId": "phi-sf",
+          "team": "San Francisco 49ers",
+          "side": "YES",
+          "kickoff": "2027-01-03T16:25:00-05:00",
+          "record": "13-2-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:combo:B1",
+      "kind": "combo",
+      "title": "Week 17 B research candidate",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "B",
+      "legs": [
+        {
+          "gameId": "min-nyj",
+          "team": "Minnesota Vikings",
+          "side": "YES",
+          "kickoff": "2027-01-03T13:00:00-05:00",
+          "record": "10-5-0"
+        },
+        {
+          "gameId": "sea-car",
+          "team": "Seattle Seahawks",
+          "side": "YES",
+          "kickoff": "2027-01-03T13:00:00-05:00",
+          "record": "10-5-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:combo:C1",
+      "kind": "combo",
+      "title": "Week 17 C research candidate",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "C",
+      "legs": [
+        {
+          "gameId": "wsh-jax",
+          "team": "Jacksonville Jaguars",
+          "side": "YES",
+          "kickoff": "2027-01-02T16:30:00-05:00",
+          "record": "11-4-0"
+        },
+        {
+          "gameId": "kc-lac",
+          "team": "Kansas City Chiefs",
+          "side": "YES",
+          "kickoff": "2027-01-02T20:00:00-05:00",
+          "record": "10-5-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
+    },
+    {
+      "id": "2026:17:combo:E1",
+      "kind": "combo",
+      "title": "Week 17 E research candidate",
+      "publishedAt": "2027-01-02T08:04:00-05:00",
+      "model": "source-based-qualitative-v1",
+      "strategy": "E",
+      "legs": [
+        {
+          "gameId": "phi-sf",
+          "team": "Philadelphia Eagles",
+          "side": "NO",
+          "kickoff": "2027-01-03T16:25:00-05:00",
+          "record": "4-11-0"
+        },
+        {
+          "gameId": "buf-mia",
+          "team": "Miami Dolphins",
+          "side": "NO",
+          "kickoff": "2027-01-03T13:00:00-05:00",
+          "record": "1-14-0"
+        }
+      ],
+      "season": 2026,
+      "week": 17,
+      "stake": 2,
+      "quote": null,
+      "archivedAt": "2027-01-02T08:04:56-05:00",
+      "archiveMode": "prospective",
+      "researchVersion": "2027-01-02-week17-weekend-1"
     }
   ]
 }

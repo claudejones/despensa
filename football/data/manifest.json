@@ -95,14 +95,14 @@
     "17": {
       "path": "2026/week-17.json",
       "status": "refreshed-open",
-      "researchVersion": "2026-12-31-week17-thursday-1",
-      "dataVersion": "2026-12-31-week17-thursday-1"
+      "researchVersion": "2027-01-02-week17-weekend-1",
+      "dataVersion": "2027-01-02-week17-weekend-1"
     }
   },
-  "lastSuccessfulPublication": "2026-12-31T08:07:46-05:00",
-  "notice": "Week 17 Thursday: Baltimore\u2013Cincinnati researched with a low-confidence Cincinnati lean; all 16 games, records and 32 contract quotes prepared. Other games await full research. Week 16 and original archived picks/prices preserved; no week closed.",
-  "scoresCheckedAt": "2026-12-27T23:00:28-05:00",
-  "marketsCheckedAt": "2026-12-31T08:07:08-05:00",
-  "recordsCheckedAt": "2026-12-31T08:03:33-05:00",
-  "scheduleCheckedAt": "2026-12-31T08:03:32-05:00"
+  "lastSuccessfulPublication": "2027-01-02T08:04:56-05:00",
+  "notice": "Week 17 weekend: all 15 remaining games researched, 30 active quotes, five unpriced candidates. Thursday result verified; original pick/prices retained. Final inactives and Monday designations pending; week remains open.",
+  "scoresCheckedAt": "2027-01-02T08:02:14-05:00",
+  "marketsCheckedAt": "2027-01-02T08:04:23-05:00",
+  "recordsCheckedAt": "2027-01-02T08:02:14-05:00",
+  "scheduleCheckedAt": "2027-01-02T08:02:13-05:00"
 }
